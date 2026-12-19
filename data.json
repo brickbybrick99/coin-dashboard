@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:07:58.062Z",
+  "updated": "2026-12-19T21:37:34.358Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -10,8 +10,14 @@
     "price": 28118.25,
     "chg": 8.2
   },
-  "altseason": 67,
+  "altseason": 65,
   "news": [
+    {
+      "title": "[뉴욕 코인시황] 미 증시 반등·ETF 순유입…비트코인 4만7000달러 회복",
+      "link": "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797715758000
+    },
     {
       "title": "미 PCE·GDP 발표 뒤 비트코인 파생상품 잇단 만기",
       "link": "https://www.blockmedia.co.kr/archives/1181558?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181546?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797708649000
-    },
-    {
-      "title": "차기 대선 루비오·밴스 32% 접전…달러 패권 무기로 뜰 스테이블코인",
-      "link": "https://www.blockmedia.co.kr/archives/1181543?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797707918000
     },
     {
       "title": "Digital security has a memory problem",
