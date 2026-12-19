@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:40:43.376Z",
+  "updated": "2026-12-19T21:07:58.062Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -12,6 +12,18 @@
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "미 PCE·GDP 발표 뒤 비트코인 파생상품 잇단 만기",
+      "link": "https://www.blockmedia.co.kr/archives/1181558?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797713904000
+    },
+    {
+      "title": "맥글론 “S&P500 20% 하락세 길어지면 비트코인 1만달러 가능”(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1181556?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797713154000
+    },
     {
       "title": "젠슨 황 복귀, 엿새 사이 무슨 일이 있었나",
       "link": "https://www.blockmedia.co.kr/archives/1181554?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181543?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797707918000
-    },
-    {
-      "title": "코인베이스 “해킹당하지 않았다”⋯외부 업체 보안 사고",
-      "link": "https://www.blockmedia.co.kr/archives/1181506?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797674745000
-    },
-    {
-      "title": "[인터뷰] 천정희 교수, AI 암호공격 ‘신속대응’ 중요⋯비트코인 · 금융권 방패 준비해야",
-      "link": "https://www.blockmedia.co.kr/archives/1181501?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797674225000
     },
     {
       "title": "Digital security has a memory problem",
