@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:40:26.402Z",
+  "updated": "2026-12-19T20:06:46.987Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "엑스알피 0.79달러⋯0.80달러 회복이 첫 관문",
+      "link": "https://www.blockmedia.co.kr/archives/1181548?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797709678000
+    },
     {
       "title": "미국 디지털자산주 20곳, 올해 낙폭 중간값 45%",
       "link": "https://www.blockmedia.co.kr/archives/1181546?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181389?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797630748000
-    },
-    {
-      "title": "[뉴욕 금·채권·달러] 연준 추가 인상 전망에 달러 반등…금 3651.11",
-      "link": "https://www.blockmedia.co.kr/archives/1181387?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797630508000
     },
     {
       "title": "Digital security has a memory problem",
