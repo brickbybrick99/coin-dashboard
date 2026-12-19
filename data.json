@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:04:44.520Z",
+  "updated": "2026-12-19T19:40:26.402Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -10,8 +10,20 @@
     "price": 28118.25,
     "chg": 8.2
   },
-  "altseason": 65,
+  "altseason": 67,
   "news": [
+    {
+      "title": "미국 디지털자산주 20곳, 올해 낙폭 중간값 45%",
+      "link": "https://www.blockmedia.co.kr/archives/1181546?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797708649000
+    },
+    {
+      "title": "차기 대선 루비오·밴스 32% 접전…달러 패권 무기로 뜰 스테이블코인",
+      "link": "https://www.blockmedia.co.kr/archives/1181543?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797707918000
+    },
     {
       "title": "코인베이스 “해킹당하지 않았다”⋯외부 업체 보안 사고",
       "link": "https://www.blockmedia.co.kr/archives/1181506?utm_source=general&utm_medium=rss",
@@ -47,18 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181387?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797630508000
-    },
-    {
-      "title": "[뉴욕증시 마감] 미 소비심리 개선 속 3대 지수 사흘째 상승…보안주 강세",
-      "link": "https://www.blockmedia.co.kr/archives/1181382?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797628293000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 일 금리 1.5% 인상에 출렁인 코인시장…BTC, 4.6만달러 저항",
-      "link": "https://www.blockmedia.co.kr/archives/1181377?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797627676000
     },
     {
       "title": "Digital security has a memory problem",
