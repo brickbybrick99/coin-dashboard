@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:06:46.987Z",
+  "updated": "2026-12-19T20:40:43.376Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -12,6 +12,24 @@
   },
   "altseason": 67,
   "news": [
+    {
+      "title": "젠슨 황 복귀, 엿새 사이 무슨 일이 있었나",
+      "link": "https://www.blockmedia.co.kr/archives/1181554?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797712491000
+    },
+    {
+      "title": "오픈AI·앤트로픽·구글서 AI 안전 인력 최소 24명 떠나",
+      "link": "https://www.blockmedia.co.kr/archives/1181552?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797711569000
+    },
+    {
+      "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1181550?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797710916000
+    },
     {
       "title": "엑스알피 0.79달러⋯0.80달러 회복이 첫 관문",
       "link": "https://www.blockmedia.co.kr/archives/1181548?utm_source=general&utm_medium=rss",
@@ -41,24 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181501?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797674225000
-    },
-    {
-      "title": "비트코인 4만7000달러 회복⋯14일간의 극단적 공포 진정",
-      "link": "https://www.blockmedia.co.kr/archives/1181492?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797668871000
-    },
-    {
-      "title": "비트코인 현물 ETF 6일 만에 순유입 전환…1255만달러 유입",
-      "link": "https://www.blockmedia.co.kr/archives/1181479?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797663957000
-    },
-    {
-      "title": "앤트로픽 12.78% 상승…월가 “2031년 매출 1조달러 돌파 가능”",
-      "link": "https://www.blockmedia.co.kr/archives/1181389?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797630748000
     },
     {
       "title": "Digital security has a memory problem",
