@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:51:18.887Z",
+  "updated": "2026-12-20T23:27:32.821Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 28118.25,
-    "chg": 9.2
+    "price": 28166.25,
+    "chg": 9.39
   },
   "kospi": {
     "close": 5150.48,
     "chg": 1.7,
     "date": "12/18 마감"
   },
-  "altseason": 65,
+  "altseason": 59,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "[코인시황] 비트코인, 6% 급등 후 숨 고르기…조정 딛고 5만달러 재도전할까",
+      "link": "https://www.blockmedia.co.kr/archives/1181644?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797809019000
+    },
     {
       "title": "[뉴욕 코인시황] 비트코인 4만7000달러 못 지켰다…매수세 실종에 공포지수 ‘5’",
       "link": "https://www.blockmedia.co.kr/archives/1181615?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181582?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797748823000
-    },
-    {
-      "title": "비트코인 하루 새 10만BTC 거래소 이탈…1년 최대, 60%는 단 10건에 집중",
-      "link": "https://www.blockmedia.co.kr/archives/1181575?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797745929000
     },
     {
       "title": "Digital security has a memory problem",
