@@ -30,11 +30,12 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 /* 상단 풀사이즈 배너 */
 .banner {
   width: 100%;
+  height: auto;
+  max-height: 190px;
   aspect-ratio: 3 / 1;
-  max-height: 290px; /* 260px~310px 사이로 취향 조절 */
-  background: #050608 url("./banner.jpg") 50% 35% / cover no-repeat;
+  background: #050608 url("./banner.jpg") center / contain no-repeat;
+  border-radius: 14px;
 }
-
 .grid{display:grid;grid-template-columns:1.65fr 1fr;gap:16px;align-items:start}
 @media(max-width:860px){.grid{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
