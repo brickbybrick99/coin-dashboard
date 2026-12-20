@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:11:36.503Z",
+  "updated": "2026-12-20T19:45:17.442Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -15,7 +15,7 @@
     "chg": 1.7,
     "date": "12/18 마감"
   },
-  "altseason": 65,
+  "altseason": 67,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
