@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:40:15.447Z",
+  "updated": "2026-12-20T10:12:07.647Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "[코인 크라임] 울릉도 앞바다서 발견된 ‘150조 보물선’?…수천명 울린 코인 사기의 전말",
+      "link": "https://www.blockmedia.co.kr/archives/1181445?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797760821000
+    },
     {
       "title": "프랑스 하원, 디지털자산 과세안 3개 ‘급제동’… 투자자 숨통 트이나",
       "link": "https://www.blockmedia.co.kr/archives/1181570?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797715758000
-    },
-    {
-      "title": "미 PCE·GDP 발표 뒤 비트코인 파생상품 잇단 만기",
-      "link": "https://www.blockmedia.co.kr/archives/1181558?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797713904000
     },
     {
       "title": "Digital security has a memory problem",
