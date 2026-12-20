@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>1000_bsv 코인 대시보드</title>
+<title>BbB 코인 대시보드</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Great+Vibes&display=swap">
 <style>
 :root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
@@ -13,7 +13,9 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 .wrap{max-width:1100px;margin:0 auto;padding:12px 16px 40px}
 
 /* 1시 방향 옛날 네이버 블로그 감성 한 줄 BGM 바 */
-.bgm-top-row{display:flex;justify-content:flex-end;margin-bottom:8px;position:relative;z-index:40}
+.bgm-top-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;position:relative;z-index:40}
+.today-badge{display:inline-flex;align-items:center;gap:5px;background:#121722;border:1px solid #2a3448;border-radius:6px;padding:4px 9px;font-size:11px;color:#cbd5e1;white-space:nowrap}
+.today-badge b{color:#ffd166;font-weight:700}
 .blog-bgm{display:inline-flex;align-items:center;gap:6px;background:#121722;border:1px solid #2a3448;border-radius:6px;padding:4px 9px;font-size:11px;max-width:100%}
 .blog-bgm button{background:#1b2232;color:#dce4f2;border:1px solid #313d56;border-radius:4px;padding:2px 6px;font-size:10px;line-height:1.2;cursor:pointer;flex-shrink:0}
 .blog-bgm button:hover{border-color:var(--acc);color:#fff}
@@ -25,8 +27,8 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 .bgm-pop button:hover{background:#1b2334;color:#fff}
 .bgm-pop button.active{color:#ffb74d;font-weight:700}
 
-/* 상단 풀사이즈 배너 (각인 글자 세로 중앙 정렬 + 원래 크기 비율) */
-.banner{position:relative;width:100%;height:clamp(140px,18vw,195px);border-radius:14px;border:1px solid #3a455c;margin-bottom:16px;overflow:hidden;background:#14110d url("./banner.jpg") center 46% / cover no-repeat}
+/* 상단 풀사이즈 배너 */
+.banner{position:relative;width:100%;height:clamp(145px,20vw,210px);border-radius:14px;border:1px solid #3a455c;margin-bottom:16px;overflow:hidden;background:#050608 url("./banner.jpg") center / contain no-repeat}
 .banner h1,.banner::after{display:none !important}
 
 .grid{display:grid;grid-template-columns:1.65fr 1fr;gap:16px;align-items:start}
@@ -57,6 +59,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 .gauge .lbl{text-align:center;font-size:13px;color:var(--mut)}
 .metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
 .m-box{background:#0f141f;border:1px solid #1f2738;border-radius:10px;padding:10px}
+.m-box.span-2{grid-column:1 / -1}
 .m-box .k{font-size:11px;color:var(--mut)}
 .m-box .v{font-size:14px;font-weight:700;margin-top:2px}
 .up{color:var(--grn)}.dn{color:var(--red)}.fl{color:var(--mut)}
@@ -64,6 +67,14 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 .link{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--tx);text-decoration:none}
 .link:hover{border-color:var(--acc)}
 .link small{color:var(--mut)}
+
+/* 기준금리 카드 */
+.rates-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rate-box{background:#0f141f;border:1px solid #1f2738;border-radius:10px;padding:10px;text-align:center}
+.rate-box .cty{font-size:11px;color:var(--mut)}
+.rate-box .val{font-size:16px;font-weight:800;margin-top:3px;color:#ffd166}
+.rate-box .sub{font-size:10px;color:var(--mut);margin-top:2px}
+
 /* 히트맵(24시간) 트리맵 스타일 */
 .hm-title{margin:0 0 10px;font-size:16px;font-weight:800}
 .hm-tabs{display:inline-flex;background:#101520;border:1px solid #232c3e;border-radius:12px;padding:3px;gap:2px;margin-bottom:10px;flex-wrap:wrap}
@@ -79,9 +90,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 .tm-row2>.tm-tile{flex:1}
 .tm-mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;flex:1.1;min-height:0}
 .tm-mini{border-radius:3px;padding:3px;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center;color:rgba(255,255,255,.9);border:1px solid rgba(0,0,0,.25)}
-.bgm-top-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;position:relative;z-index:40}
-.today-badge{display:inline-flex;align-items:center;gap:5px;background:#121722;border:1px solid #2a3448;border-radius:6px;padding:4px 9px;font-size:11px;color:#cbd5e1;white-space:nowrap}
-.today-badge b{color:#ffd166;font-weight:700}</style>
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -148,16 +157,41 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
         <div class="k">알트코인지수</div>
         <div class="v" id="altIdx"><span class="fl">피드 대기</span></div>
       </div>
+      <div class="m-box span-2">
+        <div class="k">코스피 마감 지수</div>
+        <div class="v" id="kospiClose"><span class="fl">피드 대기</span></div>
+      </div>
     </div>
   </section>
 
   <div class="links">
-    <a class="link" href="https://www.youtube.com/@1000bsv" target="_blank" rel="noopener"><b>▶ 유튜브 바로가기</b><small>1000bsv 유튜브</small></a>
-    <a class="link" href="https://x.com/bsv0608" target="_blank" rel="noopener"><b>𝕏 트위터 바로가기</b><small>@bsv0608</small></a>
+    <a class="link" href="https://www.youtube.com/@99brickbybrick" target="_blank" rel="noopener"><b>▶ 유튜브 바로가기</b><small>BbB 유튜브</small></a>
+    <a class="link" href="https://x.com/99BrickbyBrick" target="_blank" rel="noopener"><b>𝕏 트위터 바로가기</b><small>@99BrickbyBrick</small></a>
     <a class="link" href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" target="_blank" rel="noopener"><b>🏦 FED 금리확률</b><small>FedWatch</small></a>
     <a class="link" href="https://www.coinglass.com/ko/pro/futures/LiquidationMap" target="_blank" rel="noopener"><b>🔥 코인글라스</b><small>청산맵 · 펀딩비</small></a>
-    <a class="link" href="https://coingeek.com" target="_blank" rel="noopener"><b>📰 Coingeek</b><small>BSV 뉴스</small></a>
   </div>
+
+  <section class="card">
+    <h2>주요국 기준금리</h2>
+    <div class="rates-grid">
+      <div class="rate-box">
+        <div class="cty">🇺🇸 미국 (Fed)</div>
+        <div class="val" id="rateUS">--</div>
+        <div class="sub" id="rateUSMeta">자동 연동 대기</div>
+      </div>
+      <div class="rate-box">
+        <div class="cty">🇰🇷 한국 (BOK)</div>
+        <div class="val" id="rateKR">--</div>
+        <div class="sub" id="rateKRMeta">자동 연동 대기</div>
+      </div>
+      <div class="rate-box">
+        <div class="cty">🇯🇵 일본 (BOJ)</div>
+        <div class="val" id="rateJP">--</div>
+        <div class="sub" id="rateJPMeta">자동 연동 대기</div>
+      </div>
+    </div>
+    <div class="note" id="rateUpdated">data.json 또는 공개 피드 기준으로 반영됩니다.</div>
+  </section>
 
   <section class="card">
     <h2 class="hm-title">히트맵(24시간)</h2>
@@ -175,7 +209,6 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 
 <script>
 var T={jobs:["고용지표","#b794f6"],cpi:["CPI","#f7b731"],ppi:["PPI","#5ee27a"],pce:["PCE","#4da3ff"],fomc:["FOMC","#ef5350"],boj:["BOJ","#ff6fa5"],etc:["GDP·소매판매","#9aa3b5"]};
-/* 미국 현지(동부) 날짜·시각 기준 입력 → 한국시간은 자동 변환 (출처: BLS·BEA·Census·연준) */
 var R="08:30",F="14:00";
 var RAW=[
 ["2026-11-06","jobs","고용보고서",R],["2026-11-10","cpi","CPI",R],["2026-11-13","ppi","PPI",R],["2026-11-17","etc","소매판매",R],["2026-11-18","fomc","FOMC 의사록",F],["2026-11-25","etc","GDP",R],["2026-11-25","pce","PCE",R],
@@ -193,7 +226,6 @@ var RAW=[
 ["2027-11-05","jobs","고용보고서",R],["2027-11-10","cpi","CPI",R],["2027-11-12","ppi","PPI",R],["2027-11-16","etc","소매판매",R],["2027-11-17","fomc","FOMC 금리결정",F],["2027-11-24","etc","GDP",R],["2027-11-24","pce","PCE",R],
 ["2027-12-03","jobs","고용보고서",R],["2027-12-08","fomc","FOMC 의사록",F],["2027-12-10","cpi","CPI",R],["2027-12-15","ppi","PPI",R],["2027-12-15","etc","소매판매",R],["2027-12-22","etc","GDP",R],["2027-12-22","pce","PCE",R]
 ];
-/* 일본은행(BOJ) 금리결정일 — 일본 현지 날짜(=한국 날짜), 발표는 통상 정오 전후 */
 var BOJ=["2026-12-18","2027-01-22","2027-03-18","2027-04-28","2027-06-11","2027-07-22","2027-09-22","2027-10-29","2027-12-17"];
 function nthSun(y,m,n){var d=new Date(Date.UTC(y,m,1)),c=0;while(true){if(d.getUTCDay()==0&&++c==n)return d.getUTCDate();d.setUTCDate(d.getUTCDate()+1)}}
 function isDST(y,m,d){var a=Date.UTC(y,2,nthSun(y,2,2)),b=Date.UTC(y,10,nthSun(y,10,1)),t=Date.UTC(y,m-1,d);return t>=a&&t<b}
@@ -234,7 +266,6 @@ document.getElementById("today").onclick=function(){cy=now.getFullYear();cm=now.
 document.getElementById("legend").innerHTML=Object.keys(T).map(function(k){return'<span><i style="background:'+T[k][1]+'"></i>'+T[k][0]+"</span>"}).join("");
 render();
 
-/* 공포탐욕지수 게이지 (alternative.me API 직접 연동) */
 function mapFngLabel(v){
   if(v<25)return"극단적 공포";
   if(v<45)return"공포";
@@ -281,6 +312,25 @@ function fmtPct(p){
   return{txt:s,cls:p>0?"up":p<0?"dn":"fl"};
 }
 
+function renderRates(rates, updatedText){
+  if(!rates)return;
+  if(rates.us){
+    document.getElementById("rateUS").textContent=rates.us.rate||"--";
+    document.getElementById("rateUSMeta").textContent=rates.us.date||"기준금리";
+  }
+  if(rates.kr){
+    document.getElementById("rateKR").textContent=rates.kr.rate||"--";
+    document.getElementById("rateKRMeta").textContent=rates.kr.date||"기준금리";
+  }
+  if(rates.jp){
+    document.getElementById("rateJP").textContent=rates.jp.rate||"--";
+    document.getElementById("rateJPMeta").textContent=rates.jp.date||"기준금리";
+  }
+  if(updatedText){
+    document.getElementById("rateUpdated").textContent=updatedText;
+  }
+}
+
 /* 히트맵(24시간) 데이터 & 트리맵 렌더러 */
 var hmMode="vol";
 var HM_ITEMS=[
@@ -325,16 +375,12 @@ function renderTreemap(){
   var btc=bySym.BTC,eth=bySym.ETH;
 
   var btcTile=document.createElement("div");
-  btcTile.className="tm-tile";
-  btcTile.style.flex="1.45";
-  btcTile.style.background=tileColor(btc.chg,hmMode);
+  btcTile.className="tm-tile";btcTile.style.flex="1.45";btcTile.style.background=tileColor(btc.chg,hmMode);
   btcTile.innerHTML='<div class="tm-sym" style="font-size:36px">BTC</div><div class="tm-val" style="font-size:20px">'+metricLabel(btc,hmMode)+"</div>";
   left.appendChild(btcTile);
 
   var ethTile=document.createElement("div");
-  ethTile.className="tm-tile";
-  ethTile.style.flex="1";
-  ethTile.style.background=tileColor(eth.chg,hmMode);
+  ethTile.className="tm-tile";ethTile.style.flex="1";ethTile.style.background=tileColor(eth.chg,hmMode);
   ethTile.innerHTML='<div class="tm-sym" style="font-size:26px">ETH</div><div class="tm-val" style="font-size:15px">'+metricLabel(eth,hmMode)+"</div>";
   left.appendChild(ethTile);
 
@@ -342,9 +388,7 @@ function renderTreemap(){
   ["SOL","ZEC"].forEach(function(sym){
     var it=bySym[sym];
     var t=document.createElement("div");
-    t.className="tm-tile";
-    t.style.flex="1.15";
-    t.style.background=tileColor(it.chg,hmMode);
+    t.className="tm-tile";t.style.flex="1.15";t.style.background=tileColor(it.chg,hmMode);
     t.innerHTML='<div class="tm-sym" style="font-size:15px">'+sym+'</div><div class="tm-val" style="font-size:11px">'+metricLabel(it,hmMode)+"</div>";
     right.appendChild(t);
   });
@@ -353,8 +397,7 @@ function renderTreemap(){
   ["XRP","SOXL"].forEach(function(sym){
     var it=bySym[sym];
     var t=document.createElement("div");
-    t.className="tm-tile";
-    t.style.background=tileColor(it.chg,hmMode);
+    t.className="tm-tile";t.style.background=tileColor(it.chg,hmMode);
     t.innerHTML='<div class="tm-sym" style="font-size:11px">'+sym+"</div>";
     pairRow.appendChild(t);
   });
@@ -364,8 +407,7 @@ function renderTreemap(){
   ["HYPE","XAU"].forEach(function(sym){
     var it=bySym[sym];
     var t=document.createElement("div");
-    t.className="tm-tile";
-    t.style.background=tileColor(it.chg,hmMode);
+    t.className="tm-tile";t.style.background=tileColor(it.chg,hmMode);
     t.innerHTML='<div class="tm-sym" style="font-size:10px">'+sym+"</div>";
     pairRow2.appendChild(t);
   });
@@ -375,9 +417,7 @@ function renderTreemap(){
   ["NEAR","DOG","NVD","BNB","SKHYN","SP5"].forEach(function(sym){
     var it=bySym[sym];
     var m=document.createElement("div");
-    m.className="tm-mini";
-    m.style.background=tileColor(it.chg,hmMode);
-    m.textContent=sym;
+    m.className="tm-mini";m.style.background=tileColor(it.chg,hmMode);m.textContent=sym;
     miniGrid.appendChild(m);
   });
   right.appendChild(miniGrid);
@@ -453,7 +493,14 @@ function refreshMarkets(){
 
 function loadData(){
   fetchWithTimeout("data.json?"+Date.now(),5000).then(function(d){
-    if(!d)return;
+    if(!d){
+      renderRates({
+        us:{rate:"--",date:"피드 대기"},
+        kr:{rate:"--",date:"피드 대기"},
+        jp:{rate:"--",date:"피드 대기"}
+      },"data.json에서 금리/코스피 피드를 확인하세요.");
+      return;
+    }
     if(d.fng&&typeof d.fng.value==="number"){
       gauge(d.fng.value,mapFngLabel(d.fng.value));
     }
@@ -461,8 +508,16 @@ function loadData(){
       var nc=fmtPct(d.nasdaq.chg);
       document.getElementById("nqPrice").innerHTML=Number(d.nasdaq.price).toLocaleString("en-US",{maximumFractionDigits:2})+' <span class="'+nc.cls+'">'+nc.txt+"</span>";
     }
+    if(d.kospi&&d.kospi.close!=null){
+      var kc=fmtPct(d.kospi.chg);
+      var dateTxt=d.kospi.date?' <small style="color:var(--mut);font-weight:500">('+d.kospi.date+')</small>':"";
+      document.getElementById("kospiClose").innerHTML=Number(d.kospi.close).toLocaleString("ko-KR",{maximumFractionDigits:2})+' <span class="'+kc.cls+'">'+kc.txt+"</span>"+dateTxt;
+    }
     if(d.altseason!=null){
       document.getElementById("altIdx").textContent=String(d.altseason);
+    }
+    if(d.rates){
+      renderRates(d.rates,d.rates.updatedAt?("최종 반영: "+d.rates.updatedAt):"data.json 기준 자동 반영됨");
     }
     if(d.news&&d.news.length){
       var box=document.getElementById("newslist");box.textContent="";
@@ -482,7 +537,7 @@ refreshAlternativeFng();setInterval(refreshAlternativeFng,300000);
 refreshMarkets();setInterval(refreshMarkets,30000);
 loadData();setInterval(loadData,300000);
 
-/* 1시 방향 옛날 네이버 블로그 감성 한 줄 BGM 플레이어 (입장 시 정지 상태 대기) */
+/* 미니 BGM 플레이어 */
 var PLAYLIST=[
   {title:"NCS Track 01",src:"bgm/track1.mp3"},
   {title:"NCS Track 02",src:"bgm/track2.mp3"},
@@ -501,14 +556,10 @@ function syncPlaylistUI(){
     btn.type="button";
     btn.className=(!isStopped&&idx===curTrack?"active":"");
     btn.textContent=(idx+1)+". "+tr.title;
-    btn.onclick=function(){
-      listEl.classList.remove("open");
-      playTrack(idx);
-    };
+    btn.onclick=function(){listEl.classList.remove("open");playTrack(idx);};
     listEl.appendChild(btn);
   });
 }
-
 function playTrack(idx){
   curTrack=(idx+PLAYLIST.length)%PLAYLIST.length;
   isStopped=false;
@@ -521,68 +572,41 @@ function playTrack(idx){
     titleEl.textContent="♪ "+PLAYLIST[curTrack].title+" (파일 확인)";
   });
 }
-
 playBtn.onclick=function(){
   if(isStopped||!player.src){playTrack(curTrack);return;}
   if(player.paused){
-    player.play().then(function(){
-      playBtn.textContent="❚❚";
-      titleEl.textContent="♪ "+PLAYLIST[curTrack].title;
-    }).catch(function(){});
+    player.play().then(function(){playBtn.textContent="❚❚";titleEl.textContent="♪ "+PLAYLIST[curTrack].title;}).catch(function(){});
   }else{
-    player.pause();
-    playBtn.textContent="▶";
-    titleEl.textContent="♪ "+PLAYLIST[curTrack].title+" (일시정지)";
+    player.pause();playBtn.textContent="▶";titleEl.textContent="♪ "+PLAYLIST[curTrack].title+" (일시정지)";
   }
 };
-
 document.getElementById("bgmStop").onclick=function(){
-  player.pause();
-  player.currentTime=0;
-  isStopped=true;
-  playBtn.textContent="▶";
-  titleEl.textContent="♪ "+PLAYLIST[curTrack].title+" (정지됨)";
-  syncPlaylistUI();
+  player.pause();player.currentTime=0;isStopped=true;playBtn.textContent="▶";
+  titleEl.textContent="♪ "+PLAYLIST[curTrack].title+" (정지됨)";syncPlaylistUI();
 };
-
-titleEl.onclick=function(e){
-  e.stopPropagation();
-  listEl.classList.toggle("open");
-};
+titleEl.onclick=function(e){e.stopPropagation();listEl.classList.toggle("open");};
 document.addEventListener("click",function(){listEl.classList.remove("open");});
-
-player.addEventListener("ended",function(){
-  if(!isStopped)playTrack(curTrack+1);
-});
-
+player.addEventListener("ended",function(){if(!isStopped)playTrack(curTrack+1);});
 syncPlaylistUI();
+
 function setTodayVisits(count) {
   var el = document.getElementById("todayVisits");
   if (!el) return;
   var n = Number(count);
   el.innerHTML = "Today <b>" + (isFinite(n) && n >= 0 ? Math.floor(n) : "--") + "</b>";
 }
-
 (function loadTodayVisits() {
   var kstDate = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10).replace(/-/g, "");
   var url1 = "https://api.counterapi.dev/v1/1000bsv-dashboard/today-" + kstDate + "/up";
   var url2 = "https://abacus.jasoncameron.dev/hit/1000bsv-dashboard/today-" + kstDate;
-
   fetch(url1)
     .then(function(r) { if (!r.ok) throw new Error(); return r.json(); })
-    .then(function(d) {
-      if (d && typeof d.count === "number") setTodayVisits(d.count);
-      else throw new Error();
-    })
+    .then(function(d) { if (d && typeof d.count === "number") setTodayVisits(d.count); else throw new Error(); })
     .catch(function() {
       fetch(url2)
         .then(function(r) { if (!r.ok) throw new Error(); return r.json(); })
-        .then(function(d) {
-          if (d && typeof d.value === "number") setTodayVisits(d.value);
-        })
-        .catch(function(err) {
-          console.warn("카운터 API 응답 없음:", err);
-        });
+        .then(function(d) { if (d && typeof d.value === "number") setTodayVisits(d.value); })
+        .catch(function(err) { console.warn("카운터 API 응답 없음:", err); });
     });
 })();
 </script>
