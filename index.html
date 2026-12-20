@@ -27,15 +27,21 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 .bgm-pop button:hover{background:#1b2334;color:#fff}
 .bgm-pop button.active{color:#ffb74d;font-weight:700}
 
-/* 상단 풀사이즈 배너 */
-.banner {
-  width: 100%;
-  height: auto;
-  max-height: 190px;
-  aspect-ratio: 3 / 1;
-  background: #050608 url("./banner.jpg") center / contain no-repeat;
-  border-radius: 14px;
+/* 상단 히어로 행: 좌측 배너(contain) + 우측 주요국 기준금리 가로 카드 */
+.hero-row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:14px;align-items:stretch;margin-bottom:16px}
+@media(max-width:960px){.hero-row{grid-template-columns:1fr}}
+.banner{
+  width:100%;
+  min-height:150px;
+  height:100%;
+  max-height:190px;
+  aspect-ratio:3 / 1;
+  background:#050608 url("./banner.jpg") center / contain no-repeat;
+  border:1px solid var(--line);
+  border-radius:14px;
 }
+.hero-rates{margin-bottom:0;display:flex;flex-direction:column;justify-content:center}
+
 .grid{display:grid;grid-template-columns:1.65fr 1fr;gap:16px;align-items:start}
 @media(max-width:860px){.grid{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
@@ -74,11 +80,11 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
 .link small{color:var(--mut)}
 
 /* 기준금리 카드 */
-.rates-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.rate-box{background:#0f141f;border:1px solid #1f2738;border-radius:10px;padding:10px;text-align:center}
-.rate-box .cty{font-size:11px;color:var(--mut)}
-.rate-box .val{font-size:16px;font-weight:800;margin-top:3px;color:#ffd166}
-.rate-box .sub{font-size:10px;color:var(--mut);margin-top:2px}
+.rates-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rate-box{background:#0f141f;border:1px solid #1f2738;border-radius:10px;padding:9px 8px;text-align:center;min-width:0}
+.rate-box .cty{font-size:11px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rate-box .val{font-size:15px;font-weight:800;margin-top:3px;color:#ffd166;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rate-box .sub{font-size:10px;color:var(--mut);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* 히트맵(24시간) 트리맵 스타일 */
 .hm-title{margin:0 0 10px;font-size:16px;font-weight:800}
@@ -110,7 +116,31 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
   </div>
   <audio id="bgmPlayer" preload="none"></audio>
 
-  <div class="banner"></div>
+  <div class="hero-row">
+    <div class="banner" role="img" aria-label="BbB Brick by Brick Investment"></div>
+    <section class="card hero-rates">
+      <h2>주요국 기준금리</h2>
+      <div class="rates-grid">
+        <div class="rate-box">
+          <div class="cty">🇺🇸 미국 (Fed)</div>
+          <div class="val" id="rateUS">--</div>
+          <div class="sub" id="rateUSMeta">자동 연동 대기</div>
+        </div>
+        <div class="rate-box">
+          <div class="cty">🇰🇷 한국 (BOK)</div>
+          <div class="val" id="rateKR">--</div>
+          <div class="sub" id="rateKRMeta">자동 연동 대기</div>
+        </div>
+        <div class="rate-box">
+          <div class="cty">🇯🇵 일본 (BOJ)</div>
+          <div class="val" id="rateJP">--</div>
+          <div class="sub" id="rateJPMeta">자동 연동 대기</div>
+        </div>
+      </div>
+      <div class="note" id="rateUpdated">data.json 또는 공개 피드 기준으로 반영됩니다.</div>
+    </section>
+  </div>
+
 <div class="grid">
   <div>
   <section class="card">
@@ -175,28 +205,6 @@ body{margin:0;background:var(--bg);color:var(--tx);font-family:"Pretendard","App
     <a class="link" href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" target="_blank" rel="noopener"><b>🏦 FED 금리확률</b><small>FedWatch</small></a>
     <a class="link" href="https://www.coinglass.com/ko/pro/futures/LiquidationMap" target="_blank" rel="noopener"><b>🔥 코인글라스</b><small>청산맵 · 펀딩비</small></a>
   </div>
-
-  <section class="card">
-    <h2>주요국 기준금리</h2>
-    <div class="rates-grid">
-      <div class="rate-box">
-        <div class="cty">🇺🇸 미국 (Fed)</div>
-        <div class="val" id="rateUS">--</div>
-        <div class="sub" id="rateUSMeta">자동 연동 대기</div>
-      </div>
-      <div class="rate-box">
-        <div class="cty">🇰🇷 한국 (BOK)</div>
-        <div class="val" id="rateKR">--</div>
-        <div class="sub" id="rateKRMeta">자동 연동 대기</div>
-      </div>
-      <div class="rate-box">
-        <div class="cty">🇯🇵 일본 (BOJ)</div>
-        <div class="val" id="rateJP">--</div>
-        <div class="sub" id="rateJPMeta">자동 연동 대기</div>
-      </div>
-    </div>
-    <div class="note" id="rateUpdated">data.json 또는 공개 피드 기준으로 반영됩니다.</div>
-  </section>
 
   <section class="card">
     <h2 class="hm-title">히트맵(24시간)</h2>
@@ -606,12 +614,13 @@ function setTodayVisits(count) {
   var url2 = "https://abacus.jasoncameron.dev/hit/1000bsv-dashboard/today-" + kstDate;
   fetch(url1)
     .then(function(r) { if (!r.ok) throw new Error(); return r.json(); })
-    .then(function(d) { if (d && typeof d.count === "number") setTodayVisits(d.count); else throw new Error(); })
-    .catch(function() {
-      fetch(url2)
+    .then(function(d) { if (d && typeof d.count === "number") { setTodayVisits(d.count); throw new Error("DONE"); } throw new Error(); })
+    .catch(function(err) {
+      if (err && err.message === "DONE") return;
+      return fetch(url2)
         .then(function(r) { if (!r.ok) throw new Error(); return r.json(); })
         .then(function(d) { if (d && typeof d.value === "number") setTodayVisits(d.value); })
-        .catch(function(err) { console.warn("카운터 API 응답 없음:", err); });
+        .catch(function() {});
     });
 })();
 </script>
