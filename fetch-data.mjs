@@ -1,4 +1,4 @@
-// 15분마다 자동 실행: 공포탐욕지수 + 나스닥 선물 + 코스피 마감 + 알트코인지수 + 한·미·일 금리 + 코인 기사를 모아서 data.json 으로 저장합니다.
+// 15분마다 자동 실행: 공포탐욕지수 + 나스닥 선물 + 코스피 마감 + 알트코인지수 + 코인 기사를 모으고, 금리는 기존 값 유지(수동 입력 시 갱신)합니다.
 import { readFile, writeFile } from "node:fs/promises";
 
 const FEEDS = [
@@ -92,92 +92,31 @@ async function fetchKospi(fallback) {
   }
 }
 
-async function fetchBisPolicyRate(countryCode) {
-  const url = `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.${countryCode}?lastNObservations=1&format=csv`;
-  const csv = await get(url);
-  const lines = csv.trim().split(/\r?\n/);
-  const headers = lines[0].split(",");
-  const periodIdx = headers.indexOf("TIME_PERIOD");
-  const valIdx = headers.indexOf("OBS_VALUE");
-  if (periodIdx === -1 || valIdx === -1 || lines.length < 2) {
-    throw new Error(`BIS ${countryCode} 파싱 실패`);
-  }
-  const cols = lines[lines.length - 1].split(",");
-  const date = cols[periodIdx];
-  const val = Number(cols[valIdx]);
-  if (!date || !Number.isFinite(val)) throw new Error(`BIS ${countryCode} 값 없음`);
-  return { date, val };
-}
+function resolveRates(fallback) {
+  const kstNow = new Date(Date.now() + 9 * 3600 * 1000);
+  const todayStr = kstNow.toISOString().slice(0, 10);
+  const mdStr = `${kstNow.getUTCMonth() + 1}/${kstNow.getUTCDate()} 반영`;
 
-async function fetchFredLatest(seriesId) {
-  const csv = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${encodeURIComponent(seriesId)}`);
-  const lines = csv.trim().split(/\r?\n/).slice(1);
-  for (let i = lines.length - 1; i >= 0; i--) {
-    const [date, val] = lines[i].split(",");
-    const num = Number(val);
-    if (date && Number.isFinite(num)) return { date, val: num };
-  }
-  throw new Error(`${seriesId} 유효 값 없음`);
-}
-
-async function fetchRates(fallback) {
-  const baseFallback = fallback || {
-    updatedAt: new Date().toISOString().slice(0, 10),
-    us: { rate: "--", date: "연동 대기" },
-    kr: { rate: "--", date: "연동 대기" },
-    jp: { rate: "--", date: "연동 대기" },
+  const current = fallback || {
+    updatedAt: todayStr,
+    us: { rate: "4.00~4.25%", date: "FOMC 기준" },
+    kr: { rate: "3.25%", date: "한은 기준" },
+    jp: { rate: "1.50%", date: "BOJ 기준" },
   };
+
+  const inUs = (process.env.INPUT_US_RATE || "").trim();
+  const inKr = (process.env.INPUT_KR_RATE || "").trim();
+  const inJp = (process.env.INPUT_JP_RATE || "").trim();
+  const hasManual = Boolean(inUs || inKr || inJp);
 
   const next = {
-    updatedAt: new Date().toISOString().slice(0, 10),
-    us: baseFallback.us,
-    kr: baseFallback.kr,
-    jp: baseFallback.jp,
+    updatedAt: hasManual ? todayStr : (current.updatedAt || todayStr),
+    us: inUs ? { rate: inUs, date: `FOMC (${mdStr})` } : current.us,
+    kr: inKr ? { rate: inKr, date: `한은 (${mdStr})` } : current.kr,
+    jp: inJp ? { rate: inJp, date: `BOJ (${mdStr})` } : current.jp,
   };
 
-  try {
-    const us = await fetchBisPolicyRate("US");
-    const lower = Math.max(0, us.val - 0.25);
-    next.us = { rate: `${lower.toFixed(2)}~${us.val.toFixed(2)}%`, date: `BIS ${us.date}` };
-    console.log("OK   미국 기준금리", next.us.rate);
-  } catch (e) {
-    try {
-      const [u, l] = await Promise.all([fetchFredLatest("DFEDTARU"), fetchFredLatest("DFEDTARL")]);
-      next.us = { rate: `${l.val.toFixed(2)}~${u.val.toFixed(2)}%`, date: `FRED ${u.date}` };
-      console.log("OK   미국 기준금리(FRED)", next.us.rate);
-    } catch (e2) {
-      console.log("SKIP 미국 기준금리 -", e.message, "/", e2.message);
-    }
-  }
-
-  try {
-    const kr = await fetchBisPolicyRate("KR");
-    next.kr = { rate: `${kr.val.toFixed(2)}%`, date: `BIS ${kr.date}` };
-    console.log("OK   한국 기준금리", next.kr.rate);
-  } catch (e) {
-    try {
-      const kr = await fetchFredLatest("IRSTCI01KRM156N");
-      next.kr = { rate: `${kr.val.toFixed(2)}%`, date: `FRED ${kr.date}` };
-      console.log("OK   한국 기준금리(FRED)", next.kr.rate);
-    } catch (e2) {
-      console.log("SKIP 한국 기준금리 -", e.message, "/", e2.message);
-    }
-  }
-
-  try {
-    const jp = await fetchBisPolicyRate("JP");
-    next.jp = { rate: `${jp.val.toFixed(2)}%`, date: `BIS ${jp.date}` };
-    console.log("OK   일본 기준금리", next.jp.rate);
-  } catch (e) {
-    try {
-      const jp = await fetchFredLatest("IRSTCI01JPM156N");
-      next.jp = { rate: `${jp.val.toFixed(2)}%`, date: `FRED ${jp.date}` };
-      console.log("OK   일본 기준금리(FRED)", next.jp.rate);
-    } catch (e2) {
-      console.log("SKIP 일본 기준금리 -", e.message, "/", e2.message);
-    }
-  }
-
+  console.log(hasManual ? "OK   기준금리 수동 갱신:" : "KEEP 기준금리 유지:", next.us.rate, "/", next.kr.rate, "/", next.jp.rate);
   return next;
 }
 
@@ -231,7 +170,7 @@ async function main() {
   const nasdaq = await fetchNasdaq(old.nasdaq);
   const kospi = await fetchKospi(old.kospi);
   const altseason = await fetchAltseason(old.altseason);
-  const rates = await fetchRates(old.rates);
+  const rates = resolveRates(old.rates);
 
   await writeFile(
     "data.json",
