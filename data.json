@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:54:21.353Z",
+  "updated": "2026-12-20T13:41:03.857Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "오픈엑소 창립자 “비트코인, 내년 20만달러 도달할 것…금융 시스템 충격 예상”",
+      "link": "https://www.blockmedia.co.kr/archives/1181603?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797771605000
+    },
     {
       "title": "비트코인, 연내 5만달러 돌파 가능성은…”4만6300달러 지지가 분수령”",
       "link": "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181566?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797741967000
-    },
-    {
-      "title": "사토시 추정 110만BTC⋯동결 놓고 논쟁",
-      "link": "https://www.blockmedia.co.kr/archives/1181564?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797717005000
     },
     {
       "title": "Digital security has a memory problem",
