@@ -1,4 +1,4 @@
-// 15분마다 자동 실행: 공포탐욕지수 + 나스닥 선물 + 알트코인지수 + 코인 기사를 모아서 data.json 으로 저장합니다.
+// 15분마다 자동 실행: 공포탐욕지수 + 나스닥 선물 + 코스피 마감 + 알트코인지수 + 한·미·일 금리 + 코인 기사를 모아서 data.json 으로 저장합니다.
 import { readFile, writeFile } from "node:fs/promises";
 
 const FEEDS = [
@@ -54,22 +54,101 @@ async function get(url, extraHeaders = {}) {
   } finally { clearTimeout(t); }
 }
 
+async function fetchYahooQuote(symbol, label) {
+  const raw = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?interval=1d&range=5d`);
+  const j = JSON.parse(raw);
+  const meta = j?.chart?.result?.[0]?.meta;
+  const price = Number(meta?.regularMarketPrice);
+  const prev = Number(meta?.chartPreviousClose ?? meta?.previousClose);
+  if (!Number.isFinite(price)) throw new Error(`${label} 가격 값 없음`);
+  const chg = Number.isFinite(prev) && prev > 0 ? +(((price - prev) / prev) * 100).toFixed(2) : 0;
+  const tsSec = Number(meta?.regularMarketTime);
+  const kst = Number.isFinite(tsSec) ? new Date((tsSec + 9 * 3600) * 1000) : null;
+  const date = kst ? `${kst.getUTCMonth() + 1}/${kst.getUTCDate()} 마감` : "최근 마감";
+  return { price: +price.toFixed(2), chg, date };
+}
+
 async function fetchNasdaq(fallback) {
   try {
-    const raw = await get("https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1d&range=5d");
-    const j = JSON.parse(raw);
-    const meta = j?.chart?.result?.[0]?.meta;
-    const price = Number(meta?.regularMarketPrice);
-    const prev = Number(meta?.chartPreviousClose ?? meta?.previousClose);
-    if (!Number.isFinite(price)) throw new Error("가격 값 없음");
-    const chg = Number.isFinite(prev) && prev > 0 ? +(((price - prev) / prev) * 100).toFixed(2) : 0;
-    const out = { price: +price.toFixed(2), chg };
+    const q = await fetchYahooQuote("NQ=F", "나스닥 선물");
+    const out = { price: q.price, chg: q.chg };
     console.log("OK   나스닥 선물", out.price, out.chg + "%");
     return out;
   } catch (e) {
     console.log("SKIP 나스닥 선물 -", e.message);
     return fallback ?? null;
   }
+}
+
+async function fetchKospi(fallback) {
+  try {
+    const q = await fetchYahooQuote("^KS11", "코스피");
+    const out = { close: q.price, chg: q.chg, date: q.date };
+    console.log("OK   코스피 마감", out.close, out.chg + "%", out.date);
+    return out;
+  } catch (e) {
+    console.log("SKIP 코스피 마감 -", e.message);
+    return fallback ?? null;
+  }
+}
+
+async function fetchFredLatest(seriesId) {
+  const csv = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${encodeURIComponent(seriesId)}`);
+  const lines = csv.trim().split(/\r?\n/).slice(1);
+  for (let i = lines.length - 1; i >= 0; i--) {
+    const [date, val] = lines[i].split(",");
+    const num = Number(val);
+    if (date && Number.isFinite(num)) return { date, val: num };
+  }
+  throw new Error(`${seriesId} 유효 값 없음`);
+}
+
+async function fetchRates(fallback) {
+  const baseFallback = fallback || {
+    updatedAt: new Date().toISOString().slice(0, 10),
+    us: { rate: "--", date: "FRED 대기" },
+    kr: { rate: "--", date: "FRED 대기" },
+    jp: { rate: "--", date: "FRED 대기" },
+  };
+
+  const next = {
+    updatedAt: new Date().toISOString().slice(0, 10),
+    us: baseFallback.us,
+    kr: baseFallback.kr,
+    jp: baseFallback.jp,
+  };
+
+  try {
+    const [usUpper, usLower] = await Promise.all([
+      fetchFredLatest("DFEDTARU"),
+      fetchFredLatest("DFEDTARL"),
+    ]);
+    next.us = {
+      rate: `${usLower.val.toFixed(2)}~${usUpper.val.toFixed(2)}%`,
+      date: `FRED ${usUpper.date}`,
+    };
+    console.log("OK   미국 기준금리", next.us.rate);
+  } catch (e) {
+    console.log("SKIP 미국 기준금리 -", e.message);
+  }
+
+  try {
+    const kr = await fetchFredLatest("IRSTCI01KRM156N");
+    next.kr = { rate: `${kr.val.toFixed(2)}%`, date: `FRED ${kr.date}` };
+    console.log("OK   한국 기준금리", next.kr.rate);
+  } catch (e) {
+    console.log("SKIP 한국 기준금리 -", e.message);
+  }
+
+  try {
+    const jp = await fetchFredLatest("IRSTCI01JPM156N");
+    next.jp = { rate: `${jp.val.toFixed(2)}%`, date: `FRED ${jp.date}` };
+    console.log("OK   일본 기준금리", next.jp.rate);
+  } catch (e) {
+    console.log("SKIP 일본 기준금리 -", e.message);
+  }
+
+  return next;
 }
 
 async function fetchAltseason(fallback) {
@@ -121,13 +200,15 @@ async function main() {
     console.log("OK   공포탐욕지수", fng.value);
   } catch (e) { console.log("SKIP 공포탐욕지수 -", e.message); }
 
-  // 나스닥 선물 & 알트코인지수
+  // 나스닥 선물, 코스피 마감, 알트코인지수, 기준금리
   const nasdaq = await fetchNasdaq(old.nasdaq);
+  const kospi = await fetchKospi(old.kospi);
   const altseason = await fetchAltseason(old.altseason);
+  const rates = await fetchRates(old.rates);
 
   await writeFile(
     "data.json",
-    JSON.stringify({ updated: new Date().toISOString(), fng, nasdaq, altseason, news }, null, 2)
+    JSON.stringify({ updated: new Date().toISOString(), fng, nasdaq, kospi, altseason, rates, news }, null, 2)
   );
 }
 if (process.argv[1] && process.argv[1].endsWith("fetch-data.mjs")) main();
