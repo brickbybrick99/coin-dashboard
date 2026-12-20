@@ -10,7 +10,18 @@
     "price": 28118.25,
     "chg": 9.2
   },
+  "kospi": {
+    "close": 2450.12,
+    "chg": -0.45,
+    "date": "12/18 마감"
+  },
   "altseason": 69,
+  "rates": {
+    "updatedAt": "2026-12-20",
+    "us": { "rate": "3.50~3.75%", "date": "FOMC 기준" },
+    "kr": { "rate": "2.50%", "date": "한은 기준" },
+    "jp": { "rate": "0.50%", "date": "BOJ 기준" }
+  },
   "news": [
     {
       "title": "오픈엑소 창립자 “비트코인, 내년 20만달러 도달할 것…금융 시스템 충격 예상”",
@@ -59,54 +70,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181566?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797741967000
-    },
-    {
-      "title": "Digital security has a memory problem",
-      "link": "https://coingeek.com/digital-security-has-a-memory-problem/",
-      "source": "Coingeek",
-      "ts": 1797588000000
-    },
-    {
-      "title": "Cantor Fitzgerald denies CZ pardon role; SEC sees no evil in onchain lending",
-      "link": "https://coingeek.com/cantor-fitzgerald-denies-cz-pardon-role-sec-sees-no-evil-in-onchain-lending/",
-      "source": "Coingeek",
-      "ts": 1797580800000
-    },
-    {
-      "title": "Japan, S. Korea plan stablecoin test; UK keeps £40B cap",
-      "link": "https://coingeek.com/japan-s-korea-plan-stablecoin-test-uk-keeps-40b-cap/",
-      "source": "Coingeek",
-      "ts": 1797573600000
-    },
-    {
-      "title": "A stablecoin is only as useful as the economy that accepts it",
-      "link": "https://coingeek.com/a-stablecoin-is-only-as-useful-as-the-economy-that-accepts-it/",
-      "source": "Coingeek",
-      "ts": 1797516000000
-    },
-    {
-      "title": "CoinGeek Pulse: 2026 highlights in AI, iGaming, mining",
-      "link": "https://coingeek.com/coingeek-pulse-2026-highlights-in-ai-igaming-mining-video/",
-      "source": "Coingeek",
-      "ts": 1797508800000
-    },
-    {
-      "title": "Tether overtakes ETH in market cap but bad news never far away",
-      "link": "https://coingeek.com/tether-overtakes-eth-in-market-cap-but-bad-news-never-far-away/",
-      "source": "Coingeek",
-      "ts": 1797501600000
-    },
-    {
-      "title": "Hacked off: 2026 a year in crypto crime like none before it",
-      "link": "https://coingeek.com/hacked-off-2026-a-year-in-crypto-crime-like-none-before-it/",
-      "source": "Coingeek",
-      "ts": 1797494400000
-    },
-    {
-      "title": "Cyberattacks hit Czech, UK, Australia as AI fears grow",
-      "link": "https://coingeek.com/cyberattacks-hit-czech-uk-australia-as-ai-fears-grow/",
-      "source": "Coingeek",
-      "ts": 1797487200000
     }
   ]
 }
