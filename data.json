@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:20:59.017Z",
+  "updated": "2026-12-20T09:01:45.227Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "프랑스 하원, 디지털자산 과세안 3개 ‘급제동’… 투자자 숨통 트이나",
+      "link": "https://www.blockmedia.co.kr/archives/1181570?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797757236000
+    },
     {
       "title": "비트코인, 2018년 ‘크리스마스 랠리’ 재현할까…”수요 회복 조짐 포착”",
       "link": "https://www.blockmedia.co.kr/archives/1181587?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181558?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797713904000
-    },
-    {
-      "title": "맥글론 “S&P500 20% 하락세 길어지면 비트코인 1만달러 가능”(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1181556?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797713154000
     },
     {
       "title": "Digital security has a memory problem",
