@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:38:55.373Z",
+  "updated": "2026-12-20T12:07:54.981Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -12,6 +12,12 @@
   },
   "altseason": 69,
   "news": [
+    {
+      "title": "비트코인, 연내 5만달러 돌파 가능성은…”4만6300달러 지지가 분수령”",
+      "link": "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797768037000
+    },
     {
       "title": "[코인 크라임] 울릉도 앞바다서 발견된 ‘150조 보물선’?…수천명 울린 코인 사기의 전말",
       "link": "https://www.blockmedia.co.kr/archives/1181445?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181564?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797717005000
-    },
-    {
-      "title": "[뉴욕 코인시황] 미 증시 반등·ETF 순유입…비트코인 4만7000달러 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797715758000
     },
     {
       "title": "Digital security has a memory problem",
