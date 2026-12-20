@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:33:20.301Z",
+  "updated": "2026-12-20T08:20:59.017Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -10,8 +10,14 @@
     "price": 28118.25,
     "chg": 9.2
   },
-  "altseason": 67,
+  "altseason": 69,
   "news": [
+    {
+      "title": "비트코인, 2018년 ‘크리스마스 랠리’ 재현할까…”수요 회복 조짐 포착”",
+      "link": "https://www.blockmedia.co.kr/archives/1181587?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797752440000
+    },
     {
       "title": "이달 XRP ETF서 ‘역대 최대’ 순유출…자금 빠지는데 가격은 올랐다, 왜?",
       "link": "https://www.blockmedia.co.kr/archives/1181582?utm_source=general&utm_medium=rss",
@@ -53,12 +59,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181556?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797713154000
-    },
-    {
-      "title": "젠슨 황 복귀, 엿새 사이 무슨 일이 있었나",
-      "link": "https://www.blockmedia.co.kr/archives/1181554?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797712491000
     },
     {
       "title": "Digital security has a memory problem",
