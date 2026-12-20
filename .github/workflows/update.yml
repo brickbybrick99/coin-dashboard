@@ -3,6 +3,19 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      us_rate:
+        description: "미국(Fed) 기준금리 (예: 4.00~4.25% / 비워두면 기존 유지)"
+        required: false
+        default: ""
+      kr_rate:
+        description: "한국(BOK) 기준금리 (예: 3.25% / 비워두면 기존 유지)"
+        required: false
+        default: ""
+      jp_rate:
+        description: "일본(BOJ) 기준금리 (예: 1.50% / 비워두면 기존 유지)"
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -14,6 +27,10 @@ jobs:
         with:
           node-version: 20
       - run: node fetch-data.mjs
+        env:
+          INPUT_US_RATE: ${{ github.event.inputs.us_rate }}
+          INPUT_KR_RATE: ${{ github.event.inputs.kr_rate }}
+          INPUT_JP_RATE: ${{ github.event.inputs.jp_rate }}
       - name: save
         run: |
           git config user.name "data-bot"
