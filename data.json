@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:20:14.543Z",
+  "updated": "2026-12-20T15:31:09.720Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -17,18 +17,18 @@
   },
   "altseason": 69,
   "rates": {
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-21",
     "us": {
-      "rate": "3.88~4.13%",
-      "date": "BIS 2026-12-15"
+      "rate": "4.00~4.25%",
+      "date": "FOMC (12/21 반영)"
     },
     "kr": {
       "rate": "3.25%",
-      "date": "BIS 2026-12-07"
+      "date": "한은 (12/21 반영)"
     },
     "jp": {
-      "rate": "0.50%",
-      "date": "BOJ 기준"
+      "rate": "1.50%",
+      "date": "BOJ (12/21 반영)"
     }
   },
   "news": [
