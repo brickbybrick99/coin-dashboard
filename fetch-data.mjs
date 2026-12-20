@@ -109,6 +109,17 @@ async function fetchBisPolicyRate(countryCode) {
   return { date, val };
 }
 
+async function fetchFredLatest(seriesId) {
+  const csv = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${encodeURIComponent(seriesId)}`);
+  const lines = csv.trim().split(/\r?\n/).slice(1);
+  for (let i = lines.length - 1; i >= 0; i--) {
+    const [date, val] = lines[i].split(",");
+    const num = Number(val);
+    if (date && Number.isFinite(num)) return { date, val: num };
+  }
+  throw new Error(`${seriesId} 유효 값 없음`);
+}
+
 async function fetchRates(fallback) {
   const baseFallback = fallback || {
     updatedAt: new Date().toISOString().slice(0, 10),
@@ -127,35 +138,44 @@ async function fetchRates(fallback) {
   try {
     const us = await fetchBisPolicyRate("US");
     const lower = Math.max(0, us.val - 0.25);
-    next.us = {
-      rate: `${lower.toFixed(2)}~${us.val.toFixed(2)}%`,
-      date: `BIS ${us.date}`,
-    };
+    next.us = { rate: `${lower.toFixed(2)}~${us.val.toFixed(2)}%`, date: `BIS ${us.date}` };
     console.log("OK   미국 기준금리", next.us.rate);
   } catch (e) {
-    console.log("SKIP 미국 기준금리 -", e.message);
+    try {
+      const [u, l] = await Promise.all([fetchFredLatest("DFEDTARU"), fetchFredLatest("DFEDTARL")]);
+      next.us = { rate: `${l.val.toFixed(2)}~${u.val.toFixed(2)}%`, date: `FRED ${u.date}` };
+      console.log("OK   미국 기준금리(FRED)", next.us.rate);
+    } catch (e2) {
+      console.log("SKIP 미국 기준금리 -", e.message, "/", e2.message);
+    }
   }
 
   try {
     const kr = await fetchBisPolicyRate("KR");
-    next.kr = {
-      rate: `${kr.val.toFixed(2)}%`,
-      date: `BIS ${kr.date}`,
-    };
+    next.kr = { rate: `${kr.val.toFixed(2)}%`, date: `BIS ${kr.date}` };
     console.log("OK   한국 기준금리", next.kr.rate);
   } catch (e) {
-    console.log("SKIP 한국 기준금리 -", e.message);
+    try {
+      const kr = await fetchFredLatest("IRSTCI01KRM156N");
+      next.kr = { rate: `${kr.val.toFixed(2)}%`, date: `FRED ${kr.date}` };
+      console.log("OK   한국 기준금리(FRED)", next.kr.rate);
+    } catch (e2) {
+      console.log("SKIP 한국 기준금리 -", e.message, "/", e2.message);
+    }
   }
 
   try {
     const jp = await fetchBisPolicyRate("JP");
-    next.jp = {
-      rate: `${jp.val.toFixed(2)}%`,
-      date: `BIS ${jp.date}`,
-    };
+    next.jp = { rate: `${jp.val.toFixed(2)}%`, date: `BIS ${jp.date}` };
     console.log("OK   일본 기준금리", next.jp.rate);
   } catch (e) {
-    console.log("SKIP 일본 기준금리 -", e.message);
+    try {
+      const jp = await fetchFredLatest("IRSTCI01JPM156N");
+      next.jp = { rate: `${jp.val.toFixed(2)}%`, date: `FRED ${jp.date}` };
+      console.log("OK   일본 기준금리(FRED)", next.jp.rate);
+    } catch (e2) {
+      console.log("SKIP 일본 기준금리 -", e.message, "/", e2.message);
+    }
   }
 
   return next;
@@ -168,4 +188,54 @@ async function fetchAltseason(fallback) {
   ];
   for (const url of sources) {
     try {
-      const
+      const html = await get(url);
+      const m = html.match(/(?:Altcoin\s*Season\s*Index|altseason)[^0-9]{0,80}(\d{1,3})/i);
+      if (m) {
+        const val = parseInt(m[1], 10);
+        if (val >= 0 && val <= 100) {
+          console.log("OK   알트코인지수", val);
+          return val;
+        }
+      }
+    } catch (e) {
+      console.log("SKIP 알트코인지수 (" + url + ") -", e.message);
+    }
+  }
+  return fallback ?? null;
+}
+
+async function main() {
+  let old = {};
+  try { old = JSON.parse(await readFile("data.json", "utf8")); } catch {}
+
+  let news = [];
+  for (const f of FEEDS) {
+    try {
+      const items = parseFeed(await get(f.url), f.name);
+      console.log("OK  ", f.name, items.length + "건");
+      news.push(...items);
+    } catch (e) { console.log("SKIP", f.name, "-", e.message); }
+  }
+  const seen = new Set();
+  news = news.sort((a, b) => b.ts - a.ts).filter(n => !seen.has(n.link) && seen.add(n.link)).slice(0, MAX_ITEMS);
+  if (!news.length) news = old.news || [];
+
+  let fng = old.fng || null;
+  try {
+    const j = JSON.parse(await get("https://api.alternative.me/fng/?limit=2"));
+    const d = j.data;
+    fng = { value: +d[0].value, label: d[0].value_classification, ts: +d[0].timestamp * 1000, prev: d[1] ? +d[1].value : null };
+    console.log("OK   공포탐욕지수", fng.value);
+  } catch (e) { console.log("SKIP 공포탐욕지수 -", e.message); }
+
+  const nasdaq = await fetchNasdaq(old.nasdaq);
+  const kospi = await fetchKospi(old.kospi);
+  const altseason = await fetchAltseason(old.altseason);
+  const rates = await fetchRates(old.rates);
+
+  await writeFile(
+    "data.json",
+    JSON.stringify({ updated: new Date().toISOString(), fng, nasdaq, kospi, altseason, rates, news }, null, 2)
+  );
+}
+if (process.argv[1] && process.argv[1].endsWith("fetch-data.mjs")) main();
