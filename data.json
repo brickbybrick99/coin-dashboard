@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:39:19.747Z",
+  "updated": "2026-12-21T03:29:43.997Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28161.5,
-    "chg": 9.37
+    "price": 28238.25,
+    "chg": 9.67
   },
   "kospi": {
-    "close": 5204.15,
-    "chg": 1.42,
+    "close": 5244.28,
+    "chg": 2.2,
     "date": "12/21 마감"
   },
-  "altseason": 63,
+  "altseason": 57,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "보수적이던 아시아의 첫 변화, SGX가 여는 기관 전용 예측시장 – 타이거리서치",
+      "link": "https://www.blockmedia.co.kr/archives/1181708?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797822600000
+    },
     {
       "title": "미 상원, SEC·CFTC 위원 4명 인준…공화당 독주 끝내고 양당 체제로",
       "link": "https://www.blockmedia.co.kr/archives/1181711?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797768037000
-    },
-    {
-      "title": "[코인 크라임] 울릉도 앞바다서 발견된 ‘150조 보물선’?…수천명 울린 코인 사기의 전말",
-      "link": "https://www.blockmedia.co.kr/archives/1181445?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797760821000
     },
     {
       "title": "Digital security has a memory problem",
