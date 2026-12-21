@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:03:35.186Z",
+  "updated": "2026-12-21T01:32:56.990Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28194.75,
-    "chg": 9.5
+    "price": 28039.25,
+    "chg": 8.9
   },
   "kospi": {
-    "close": 5150.48,
-    "chg": 0.37,
-    "date": "12/18 마감"
+    "close": 5183.92,
+    "chg": 1.03,
+    "date": "12/21 마감"
   },
-  "altseason": 59,
+  "altseason": 63,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "[개장시황] 코스피, 美 증시 훈풍에 5200선 출발…코스닥 2%대 강세",
+      "link": "https://www.blockmedia.co.kr/archives/1181649?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797811960000
+    },
     {
       "title": "[코인시황] 비트코인, 6% 급등 후 숨 고르기…조정 딛고 5만달러 재도전할까",
       "link": "https://www.blockmedia.co.kr/archives/1181644?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181587?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797752440000
-    },
-    {
-      "title": "이달 XRP ETF서 ‘역대 최대’ 순유출…자금 빠지는데 가격은 올랐다, 왜?",
-      "link": "https://www.blockmedia.co.kr/archives/1181582?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797748823000
     },
     {
       "title": "Digital security has a memory problem",
