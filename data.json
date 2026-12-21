@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:05:04.258Z",
+  "updated": "2026-12-21T14:09:23.551Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28223,
-    "chg": 7.52
+    "price": 28210.75,
+    "chg": 7.47
   },
   "kospi": {
     "close": 5290.34,
     "chg": 3.1,
     "date": "12/21 마감"
   },
-  "altseason": 59,
+  "altseason": 55,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인으로 산 커피⋯IMF는 왜 물물교환으로 봤나",
+      "link": "https://www.blockmedia.co.kr/archives/1181943?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797860616000
+    },
+    {
+      "title": "스트래티지 1500개·스트라이브 40개⋯비트코인 추가 매입",
+      "link": "https://www.blockmedia.co.kr/archives/1181933?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797859505000
+    },
     {
       "title": "RLUSD 시총 4조원 넘었는데…’XRP 2달러 도달’ 베팅은 고작 15%",
       "link": "https://www.blockmedia.co.kr/archives/1181850?utm_source=general&utm_medium=rss",
@@ -85,18 +97,6 @@
       "link": "https://coingeek.com/2026-summary-and-2027-predictions/",
       "source": "Coingeek",
       "ts": 1797840000000
-    },
-    {
-      "title": "시·노래 짓고 ‘가상 결혼식’까지…오픈AI, 에이전트 돌발행동에 사용 중단",
-      "link": "https://www.blockmedia.co.kr/archives/1181832?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797837732000
-    },
-    {
-      "title": "[마감시황] 코스피, 기관 1조원대 매수에 5290선 회복…현대차 15% 급등",
-      "link": "https://www.blockmedia.co.kr/archives/1181833?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797835114000
     },
     {
       "title": "CBDC tracker 2026: Retail stalls, wholesale advances",
