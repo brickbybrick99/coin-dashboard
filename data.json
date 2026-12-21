@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:11:53.792Z",
+  "updated": "2026-12-21T17:49:42.373Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28037.5,
-    "chg": 6.81
+    "price": 28108.25,
+    "chg": 7.08
   },
   "kospi": {
     "close": 5290.34,
