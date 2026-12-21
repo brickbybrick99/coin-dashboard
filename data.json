@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:27:49.012Z",
+  "updated": "2026-12-21T22:06:11.440Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28179.5,
-    "chg": 7.35
+    "price": 28167.75,
+    "chg": 7.31
   },
   "kospi": {
     "close": 5290.34,
@@ -32,6 +32,24 @@
     }
   },
   "news": [
+    {
+      "title": "‘크리스마스 트리 지표’가 보내는 경고… 美 연말 소비, 지갑 열기 신중해졌다",
+      "link": "https://www.blockmedia.co.kr/archives/1182063?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797890692000
+    },
+    {
+      "title": "[뉴욕 금·채권·달러] 미 PCE 앞두고 10년물 5%↑…달러·금 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1182062?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797889723000
+    },
+    {
+      "title": "모건스탠리 “S&P500 조정 끝났다… 내년 8700까지 강력 랠리”",
+      "link": "https://www.blockmedia.co.kr/archives/1182060?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797889267000
+    },
     {
       "title": "비트코인, ‘양자 컴퓨터’ 해킹 막을까… 개발진, 4단계 방어 전략 착수",
       "link": "https://www.blockmedia.co.kr/archives/1182049?utm_source=general&utm_medium=rss",
@@ -61,24 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182044?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797884658000
-    },
-    {
-      "title": "앤트로픽, 클로드 5.6 두 종 공개⋯가격 유지·사전학습 제한",
-      "link": "https://www.blockmedia.co.kr/archives/1182036?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797883732000
-    },
-    {
-      "title": "솔라나 토큰화 펀드 3종 AAA⋯블랙록·반에크 포함",
-      "link": "https://www.blockmedia.co.kr/archives/1182033?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797882428000
-    },
-    {
-      "title": "젠슨 황, 엔비디아 직원에 사과⋯ “신뢰 되찾겠다”-블롬버그",
-      "link": "https://www.blockmedia.co.kr/archives/1182031?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797881436000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
