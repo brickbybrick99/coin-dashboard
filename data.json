@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:32:56.990Z",
+  "updated": "2026-12-21T02:39:19.747Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28039.25,
-    "chg": 8.9
+    "price": 28161.5,
+    "chg": 9.37
   },
   "kospi": {
-    "close": 5183.92,
-    "chg": 1.03,
+    "close": 5204.15,
+    "chg": 1.42,
     "date": "12/21 마감"
   },
   "altseason": 63,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "미 상원, SEC·CFTC 위원 4명 인준…공화당 독주 끝내고 양당 체제로",
+      "link": "https://www.blockmedia.co.kr/archives/1181711?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797820462000
+    },
+    {
+      "title": "비트코인 암호체계 개편안 ‘웨이스톤’ vs ‘해시스톤’…기존 암호 단독 사용 쟁점",
+      "link": "https://www.blockmedia.co.kr/archives/1181706?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797818439000
+    },
     {
       "title": "[개장시황] 코스피, 美 증시 훈풍에 5200선 출발…코스닥 2%대 강세",
       "link": "https://www.blockmedia.co.kr/archives/1181649?utm_source=general&utm_medium=rss",
@@ -67,18 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181445?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797760821000
-    },
-    {
-      "title": "프랑스 하원, 디지털자산 과세안 3개 ‘급제동’… 투자자 숨통 트이나",
-      "link": "https://www.blockmedia.co.kr/archives/1181570?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797757236000
-    },
-    {
-      "title": "비트코인, 2018년 ‘크리스마스 랠리’ 재현할까…”수요 회복 조짐 포착”",
-      "link": "https://www.blockmedia.co.kr/archives/1181587?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797752440000
     },
     {
       "title": "Digital security has a memory problem",
