@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:23:50.516Z",
+  "updated": "2026-12-21T23:56:40.953Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28255,
-    "chg": 7.64
+    "price": 28226.5,
+    "chg": 7.53
   },
   "kospi": {
     "close": 5290.34,
     "chg": 3.1,
     "date": "12/21 마감"
   },
-  "altseason": 55,
+  "altseason": 65,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "“옥석 가리기 기회 왔다”… 월가 베테랑 가치투자자가 꼽은 ‘저평가 AI 수혜주’ 13선",
+      "link": "https://www.blockmedia.co.kr/archives/1182076?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797897340000
+    },
     {
       "title": "[코인시황] 비트코인, 중동 긴장 고조에 4.5만달러선 위태…美 긴축 우려 확대",
       "link": "https://www.blockmedia.co.kr/archives/1182095?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182062?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797889723000
-    },
-    {
-      "title": "모건스탠리 “S&P500 조정 끝났다… 내년 8700까지 강력 랠리”",
-      "link": "https://www.blockmedia.co.kr/archives/1182060?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797889267000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
