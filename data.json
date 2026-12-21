@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:27:15.293Z",
+  "updated": "2026-12-21T12:10:55.605Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28263.25,
-    "chg": 7.67
+    "price": 28282.5,
+    "chg": 7.75
   },
   "kospi": {
     "close": 5290.34,
     "chg": 3.1,
     "date": "12/21 마감"
   },
-  "altseason": 55,
+  "altseason": 57,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "After 2026, Charles Darwin doubts block reward miner survival",
+      "link": "https://coingeek.com/after-2026-charles-darwin-doubts-block-reward-miner-survival/",
+      "source": "Coingeek",
+      "ts": 1797854400000
+    },
+    {
+      "title": "18년간 미해독된 사토시 110만BTC⋯세일러 “양자 대응, 신중해야” 왜?",
+      "link": "https://www.blockmedia.co.kr/archives/1181796?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797852635000
+    },
     {
       "title": "하이퍼리퀴드, 양자컴퓨터 대비 ‘이중 서명’ 시험…메인넷은 그대로",
       "link": "https://www.blockmedia.co.kr/archives/1181670?utm_source=general&utm_medium=rss",
@@ -87,12 +99,6 @@
       "ts": 1797834135000
     },
     {
-      "title": "비트코인 사상 첫 2년 연속 하락…킬라 “온체인 지표 해석 달라질 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1181807?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797833738000
-    },
-    {
       "title": "CBDC tracker 2026: Retail stalls, wholesale advances",
       "link": "https://coingeek.com/cbdc-tracker-2026-retail-stalls-wholesale-advances/",
       "source": "Coingeek",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/a-stablecoin-is-only-as-useful-as-the-economy-that-accepts-it/",
       "source": "Coingeek",
       "ts": 1797516000000
-    },
-    {
-      "title": "CoinGeek Pulse: 2026 highlights in AI, iGaming, mining",
-      "link": "https://coingeek.com/coingeek-pulse-2026-highlights-in-ai-igaming-mining-video/",
-      "source": "Coingeek",
-      "ts": 1797508800000
     }
   ]
 }
