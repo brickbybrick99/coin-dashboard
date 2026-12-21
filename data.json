@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:09:23.551Z",
+  "updated": "2026-12-21T14:57:54.105Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28210.75,
-    "chg": 7.47
+    "price": 28108,
+    "chg": 7.08
   },
   "kospi": {
     "close": 5290.34,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "비트마인, 이더리움 공급량 5% 확보⋯611만5953개 보유",
+      "link": "https://www.blockmedia.co.kr/archives/1181961?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797862973000
+    },
+    {
+      "title": "엔비디아 주주들, 이사 해임 문턱 완화·로비 지출 공개 요구",
+      "link": "https://www.blockmedia.co.kr/archives/1181953?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797862156000
+    },
     {
       "title": "비트코인으로 산 커피⋯IMF는 왜 물물교환으로 봤나",
       "link": "https://www.blockmedia.co.kr/archives/1181943?utm_source=general&utm_medium=rss",
@@ -79,18 +91,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181874?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797843781000
-    },
-    {
-      "title": "이더리움 현물 ETF, 11주 연속 유출 마침표⋯블랙록이 반전 주도",
-      "link": "https://www.blockmedia.co.kr/archives/1181863?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797841873000
-    },
-    {
-      "title": "애덤 백, 사토시 비트코인 이동 가능성 제기…”사망설·폐기설은 단순 추측”",
-      "link": "https://www.blockmedia.co.kr/archives/1181704?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797841824000
     },
     {
       "title": "2026 summary and 2027 predictions!",
