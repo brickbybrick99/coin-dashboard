@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:51:32.985Z",
+  "updated": "2026-12-21T08:47:19.631Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28295,
-    "chg": 7.79
+    "price": 28275.5,
+    "chg": 7.72
   },
   "kospi": {
     "close": 5290.34,
@@ -32,6 +32,24 @@
     }
   },
   "news": [
+    {
+      "title": "이더리움 현물 ETF, 11주 연속 유출 마침표⋯블랙록이 반전 주도",
+      "link": "https://www.blockmedia.co.kr/archives/1181863?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797841873000
+    },
+    {
+      "title": "애덤 백, 사토시 비트코인 이동 가능성 제기…”사망설·폐기설은 단순 추측”",
+      "link": "https://www.blockmedia.co.kr/archives/1181704?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797841824000
+    },
+    {
+      "title": "2026 summary and 2027 predictions!",
+      "link": "https://coingeek.com/2026-summary-and-2027-predictions/",
+      "source": "Coingeek",
+      "ts": 1797840000000
+    },
     {
       "title": "시·노래 짓고 ‘가상 결혼식’까지…오픈AI, 에이전트 돌발행동에 사용 중단",
       "link": "https://www.blockmedia.co.kr/archives/1181832?utm_source=general&utm_medium=rss",
@@ -75,18 +93,6 @@
       "ts": 1797831025000
     },
     {
-      "title": "코인베이스 CEO “코인 대부분 투기에 불과…통하는 것은 비트코인·AI뿐”",
-      "link": "https://www.blockmedia.co.kr/archives/1181788?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797828631000
-    },
-    {
-      "title": "앱토스 CEO, 솔라나 ‘양자 전환 어렵다’ 저격…솔라나 창업자 “충분히 감당 가능”",
-      "link": "https://www.blockmedia.co.kr/archives/1181775?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797826399000
-    },
-    {
       "title": "Digital security has a memory problem",
       "link": "https://coingeek.com/digital-security-has-a-memory-problem/",
       "source": "Coingeek",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/tether-overtakes-eth-in-market-cap-but-bad-news-never-far-away/",
       "source": "Coingeek",
       "ts": 1797501600000
-    },
-    {
-      "title": "Hacked off: 2026 a year in crypto crime like none before it",
-      "link": "https://coingeek.com/hacked-off-2026-a-year-in-crypto-crime-like-none-before-it/",
-      "source": "Coingeek",
-      "ts": 1797494400000
     }
   ]
 }
