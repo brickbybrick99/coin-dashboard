@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:29:43.997Z",
+  "updated": "2026-12-21T04:28:02.887Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28238.25,
-    "chg": 9.67
+    "price": 28234.25,
+    "chg": 9.65
   },
   "kospi": {
-    "close": 5244.28,
-    "chg": 2.2,
+    "close": 5237.27,
+    "chg": 2.07,
     "date": "12/21 마감"
   },
-  "altseason": 57,
+  "altseason": 65,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "앱토스 CEO, 솔라나 ‘양자 전환 어렵다’ 저격…솔라나 창업자 “충분히 감당 가능”",
+      "link": "https://www.blockmedia.co.kr/archives/1181775?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797826399000
+    },
     {
       "title": "보수적이던 아시아의 첫 변화, SGX가 여는 기관 전용 예측시장 – 타이거리서치",
       "link": "https://www.blockmedia.co.kr/archives/1181708?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181603?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797771605000
-    },
-    {
-      "title": "비트코인, 연내 5만달러 돌파 가능성은…”4만6300달러 지지가 분수령”",
-      "link": "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797768037000
     },
     {
       "title": "Digital security has a memory problem",
