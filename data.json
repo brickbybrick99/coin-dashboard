@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:45:52.079Z",
+  "updated": "2026-12-21T23:23:50.516Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28171,
-    "chg": 7.32
+    "price": 28255,
+    "chg": 7.64
   },
   "kospi": {
     "close": 5290.34,
@@ -33,6 +33,30 @@
   },
   "news": [
     {
+      "title": "[코인시황] 비트코인, 중동 긴장 고조에 4.5만달러선 위태…美 긴축 우려 확대",
+      "link": "https://www.blockmedia.co.kr/archives/1182095?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797895127000
+    },
+    {
+      "title": "[개장 전 시그널] 현대차 무기한 선물 0.8% 상승…22일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1182086?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797893337000
+    },
+    {
+      "title": "[개장 전 시그널] 삼성전자 무기한 선물 1.6% 하락…22일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1182085?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797893243000
+    },
+    {
+      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 1.5% 하락…22일 시초가 방향은",
+      "link": "https://www.blockmedia.co.kr/archives/1182083?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797893146000
+    },
+    {
       "title": "엔비디아 ‘블랙웰’ 중국길 봉쇄… 美 의회, 초당적 AI 수출통제법 통과",
       "link": "https://www.blockmedia.co.kr/archives/1182067?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
@@ -55,30 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182060?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797889267000
-    },
-    {
-      "title": "비트코인, ‘양자 컴퓨터’ 해킹 막을까… 개발진, 4단계 방어 전략 착수",
-      "link": "https://www.blockmedia.co.kr/archives/1182049?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797887716000
-    },
-    {
-      "title": "[뉴욕증시 마감] 1월 금리 인상 확률 85% 속 기술주 강세…다우 225p↑",
-      "link": "https://www.blockmedia.co.kr/archives/1182054?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797887476000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 미 PCE 발표 앞두고 비트코인 4만5000달러 하회",
-      "link": "https://www.blockmedia.co.kr/archives/1182051?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797886710000
-    },
-    {
-      "title": "“비트코인, 장기 추세선보다 70% 낮아…2028년 말 최대 45만달러”",
-      "link": "https://www.blockmedia.co.kr/archives/1182045?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797885084000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
