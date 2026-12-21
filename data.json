@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:27:03.366Z",
+  "updated": "2026-12-21T06:23:23.562Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28224.75,
-    "chg": 7.53
+    "price": 28252.75,
+    "chg": 7.63
   },
   "kospi": {
-    "close": 5287.25,
-    "chg": 3.04,
+    "close": 5304.92,
+    "chg": 3.38,
     "date": "12/21 마감"
   },
   "altseason": 65,
@@ -32,6 +32,36 @@
     }
   },
   "news": [
+    {
+      "title": "기요사키가 SNS에 남긴 수수께끼 메시지 ‘bplist00’…알고보니 ○○",
+      "link": "https://www.blockmedia.co.kr/archives/1181799?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797834135000
+    },
+    {
+      "title": "비트코인 사상 첫 2년 연속 하락…킬라 “온체인 지표 해석 달라질 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1181807?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797833738000
+    },
+    {
+      "title": "CBDC tracker 2026: Retail stalls, wholesale advances",
+      "link": "https://coingeek.com/cbdc-tracker-2026-retail-stalls-wholesale-advances/",
+      "source": "Coingeek",
+      "ts": 1797832800000
+    },
+    {
+      "title": "캔톤 네트워크: 한국 금융기관을 위한 3가지 도입 원칙과 90일 로드맵 – 타이거리서치",
+      "link": "https://www.blockmedia.co.kr/archives/1181755?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797832200000
+    },
+    {
+      "title": "온도 파이낸스, 경영권 분쟁 새 국면에 토큰 13% 급락…4억달러 상속세 부담까지",
+      "link": "https://www.blockmedia.co.kr/archives/1181795?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797831025000
+    },
     {
       "title": "코인베이스 CEO “코인 대부분 투기에 불과…통하는 것은 비트코인·AI뿐”",
       "link": "https://www.blockmedia.co.kr/archives/1181788?utm_source=general&utm_medium=rss",
@@ -55,30 +85,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181711?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797820462000
-    },
-    {
-      "title": "비트코인 암호체계 개편안 ‘웨이스톤’ vs ‘해시스톤’…기존 암호 단독 사용 쟁점",
-      "link": "https://www.blockmedia.co.kr/archives/1181706?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797818439000
-    },
-    {
-      "title": "[개장시황] 코스피, 美 증시 훈풍에 5200선 출발…코스닥 2%대 강세",
-      "link": "https://www.blockmedia.co.kr/archives/1181649?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797811960000
-    },
-    {
-      "title": "[코인시황] 비트코인, 6% 급등 후 숨 고르기…조정 딛고 5만달러 재도전할까",
-      "link": "https://www.blockmedia.co.kr/archives/1181644?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797809019000
-    },
-    {
-      "title": "[뉴욕 코인시황] 비트코인 4만7000달러 못 지켰다…매수세 실종에 공포지수 ‘5’",
-      "link": "https://www.blockmedia.co.kr/archives/1181615?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797799162000
     },
     {
       "title": "Digital security has a memory problem",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/hacked-off-2026-a-year-in-crypto-crime-like-none-before-it/",
       "source": "Coingeek",
       "ts": 1797494400000
-    },
-    {
-      "title": "Cyberattacks hit Czech, UK, Australia as AI fears grow",
-      "link": "https://coingeek.com/cyberattacks-hit-czech-uk-australia-as-ai-fears-grow/",
-      "source": "Coingeek",
-      "ts": 1797487200000
     }
   ]
 }
