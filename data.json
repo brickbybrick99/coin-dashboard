@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:47:38.102Z",
+  "updated": "2026-12-21T21:27:49.012Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28113.25,
-    "chg": 7.1
+    "price": 28179.5,
+    "chg": 7.35
   },
   "kospi": {
     "close": 5290.34,
@@ -32,6 +32,24 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인, ‘양자 컴퓨터’ 해킹 막을까… 개발진, 4단계 방어 전략 착수",
+      "link": "https://www.blockmedia.co.kr/archives/1182049?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797887716000
+    },
+    {
+      "title": "[뉴욕증시 마감] 1월 금리 인상 확률 85% 속 기술주 강세…다우 225p↑",
+      "link": "https://www.blockmedia.co.kr/archives/1182054?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797887476000
+    },
+    {
+      "title": "[뉴욕 코인시황/마감] 미 PCE 발표 앞두고 비트코인 4만5000달러 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1182051?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797886710000
+    },
     {
       "title": "“비트코인, 장기 추세선보다 70% 낮아…2028년 말 최대 45만달러”",
       "link": "https://www.blockmedia.co.kr/archives/1182045?utm_source=general&utm_medium=rss",
@@ -61,24 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182031?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797881436000
-    },
-    {
-      "title": "미 의회 핵심 상임위 4곳 수장 교체⋯디지털자산 입법 불확실성",
-      "link": "https://www.blockmedia.co.kr/archives/1182005?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797880847000
-    },
-    {
-      "title": "CME 비트코인 선물 미결제약정, 이틀 새 9.2% 증가",
-      "link": "https://www.blockmedia.co.kr/archives/1182026?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797880828000
-    },
-    {
-      "title": "문페이, 내년 1월 기업용 스테이블코인 비자 카드 ‘문페이 카드’ 출시",
-      "link": "https://www.blockmedia.co.kr/archives/1182001?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797880673000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
