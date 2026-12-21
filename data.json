@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:28:02.887Z",
+  "updated": "2026-12-21T05:27:03.366Z",
   "fng": {
     "value": 14,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28234.25,
-    "chg": 9.65
+    "price": 28224.75,
+    "chg": 7.53
   },
   "kospi": {
-    "close": 5237.27,
-    "chg": 2.07,
+    "close": 5287.25,
+    "chg": 3.04,
     "date": "12/21 마감"
   },
   "altseason": 65,
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "코인베이스 CEO “코인 대부분 투기에 불과…통하는 것은 비트코인·AI뿐”",
+      "link": "https://www.blockmedia.co.kr/archives/1181788?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797828631000
+    },
     {
       "title": "앱토스 CEO, 솔라나 ‘양자 전환 어렵다’ 저격…솔라나 창업자 “충분히 감당 가능”",
       "link": "https://www.blockmedia.co.kr/archives/1181775?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1181615?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797799162000
-    },
-    {
-      "title": "오픈엑소 창립자 “비트코인, 내년 20만달러 도달할 것…금융 시스템 충격 예상”",
-      "link": "https://www.blockmedia.co.kr/archives/1181603?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797771605000
     },
     {
       "title": "Digital security has a memory problem",
