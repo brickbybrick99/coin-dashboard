@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:52:22.824Z",
+  "updated": "2026-12-22T22:38:25.334Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27623.75,
-    "chg": 0.87
+    "price": 27882.25,
+    "chg": 1.81
   },
   "kospi": {
     "close": 5173.41,
     "chg": 3.26,
     "date": "12/22 마감"
   },
-  "altseason": 67,
+  "altseason": 63,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,58 +33,58 @@
   },
   "news": [
     {
-      "title": "비트코인, 고점 대비 64% 하락⋯옵션 시장 하락 베팅 역대급",
-      "link": "https://www.blockmedia.co.kr/archives/1182453?utm_source=general&utm_medium=rss",
+      "title": "[속보] 비트코인 4만9000달러 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1182569?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797958865000
+      "ts": 1797978329000
     },
     {
-      "title": "스트래티지 장중 3%대 상승⋯피터 시프 “비트코인 팔아 ETF 전환하라”",
-      "link": "https://www.blockmedia.co.kr/archives/1182436?utm_source=general&utm_medium=rss",
+      "title": "비트코인 ‘양자 공포’ 잦아드나… 앤트로픽 연구 공개에 8% 급등, 4만9000달러 눈앞",
+      "link": "https://www.blockmedia.co.kr/archives/1182557?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797955459000
+      "ts": 1797978076000
     },
     {
-      "title": "엔비디아 공백 노린 인텔⋯중국 AI 칩 200만개 약정 확보-로이터",
-      "link": "https://www.blockmedia.co.kr/archives/1182428?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 금·채권·달러] 유가 3%상승에도 미 국채금리 보합⋯금 3594달러로 밀려",
+      "link": "https://www.blockmedia.co.kr/archives/1182552?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797954238000
+      "ts": 1797976752000
     },
     {
-      "title": "비트코인, 반감기 974일째 사상 첫 마이너스⋯28.6% 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1182415?utm_source=general&utm_medium=rss",
+      "title": "비트코인, 4만8000달러 돌파… 24시간 새 7% 급등",
+      "link": "https://www.blockmedia.co.kr/archives/1182550?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797953034000
+      "ts": 1797976595000
     },
     {
-      "title": "미 법무부, 디지털자산 투자 사기 도메인 48개 압수",
-      "link": "https://www.blockmedia.co.kr/archives/1182369?utm_source=general&utm_medium=rss",
+      "title": "피터 시프, 세일러에 경고 “나중에 파산 피하려면 지금 비트코인 팔아라”",
+      "link": "https://www.blockmedia.co.kr/archives/1182543?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797947439000
+      "ts": 1797976280000
     },
     {
-      "title": "반에크, 스테이블코인 준비금 겨냥 토큰화 MMF 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1182367?utm_source=general&utm_medium=rss",
+      "title": "앤트로픽 AI “지캐시, 가장 정교한 암호 기술”… ZEC 20% 급등",
+      "link": "https://www.blockmedia.co.kr/archives/1182521?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797946446000
+      "ts": 1797974544000
     },
     {
-      "title": "비트코인 4분기 45.5% 하락⋯테라 사태 후 최대 낙폭",
-      "link": "https://www.blockmedia.co.kr/archives/1182358?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕증시 마감] 미 PCE 앞두고 칩 수출 규제 부담…나스닥 1.08%↓",
+      "link": "https://www.blockmedia.co.kr/archives/1182532?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797945261000
+      "ts": 1797973997000
+    },
+    {
+      "title": "[뉴욕 코인시황/ 마감] 미 PCE 대기 속 비트코인 5.2%↑…숏 청산 2.58억달러",
+      "link": "https://www.blockmedia.co.kr/archives/1182524?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797973334000
     },
     {
       "title": "SEC wants this to be the Best Crypto Christmas Ever™",
       "link": "https://coingeek.com/sec-wants-this-to-be-the-best-crypto-christmas-ever/",
       "source": "Coingeek",
       "ts": 1797940800000
-    },
-    {
-      "title": "비트코인서 이더리움으로 자금 이동?…고래도 3504BTC 처분해 ETH 매집",
-      "link": "https://www.blockmedia.co.kr/archives/1182261?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797939006000
     },
     {
       "title": "Crypto retail usage a work in progress; Block fined for shoddy AML",
