@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:21:19.348Z",
+  "updated": "2026-12-22T12:03:34.005Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27881.25,
-    "chg": 1.81
+    "price": 27836.25,
+    "chg": 1.65
   },
   "kospi": {
     "close": 5173.41,
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인서 이더리움으로 자금 이동?…고래도 3504BTC 처분해 ETH 매집",
+      "link": "https://www.blockmedia.co.kr/archives/1182261?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797939006000
+    },
     {
       "title": "비트코인, 10년 만의 ‘2년 연속 하락’ 코앞… “4년 주기설도 깨졌다”",
       "link": "https://www.blockmedia.co.kr/archives/1182237?utm_source=general&utm_medium=rss",
@@ -85,12 +91,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182264?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797921737000
-    },
-    {
-      "title": "아이겐레이어, 블록체인 인프라 축소하고 AI에 집중",
-      "link": "https://www.blockmedia.co.kr/archives/1182207?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797921042000
     },
     {
       "title": "EU digital euro to work offline as ECB weighs AI defenses",
