@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:27:59.322Z",
+  "updated": "2026-12-22T16:17:31.701Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27780.75,
-    "chg": 1.44
+    "price": 27719.25,
+    "chg": 1.22
   },
   "kospi": {
     "close": 5173.41,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "스트래티지 장중 3%대 상승⋯피터 시프 “비트코인 팔아 ETF 전환하라”",
+      "link": "https://www.blockmedia.co.kr/archives/1182436?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797955459000
+    },
+    {
+      "title": "엔비디아 공백 노린 인텔⋯중국 AI 칩 200만개 약정 확보-로이터",
+      "link": "https://www.blockmedia.co.kr/archives/1182428?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797954238000
+    },
     {
       "title": "비트코인, 반감기 974일째 사상 첫 마이너스⋯28.6% 하락",
       "link": "https://www.blockmedia.co.kr/archives/1182415?utm_source=general&utm_medium=rss",
@@ -79,18 +91,6 @@
       "link": "https://coingeek.com/crypto-retail-usage-a-work-in-progress-block-fined-for-shoddy-aml/",
       "source": "Coingeek",
       "ts": 1797933600000
-    },
-    {
-      "title": "비트코인 지갑 업체 ‘카사’ 고객 정보 유출… “표적 피싱 공격 주의보”",
-      "link": "https://www.blockmedia.co.kr/archives/1182228?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797930705000
-    },
-    {
-      "title": "[퇴근길시황] 코스피, 美 반도체 수출규제에 2.2% 하락⋯비트코인 4만5000달러 버티기",
-      "link": "https://www.blockmedia.co.kr/archives/1182273?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797928388000
     },
     {
       "title": "AI agents got hands in 2026, then everyone needed paperwork",
