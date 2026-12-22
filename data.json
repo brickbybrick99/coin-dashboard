@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:17:31.701Z",
+  "updated": "2026-12-22T17:13:32.012Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27719.25,
-    "chg": 1.22
+    "price": 27625.25,
+    "chg": 0.87
   },
   "kospi": {
     "close": 5173.41,
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인, 고점 대비 64% 하락⋯옵션 시장 하락 베팅 역대급",
+      "link": "https://www.blockmedia.co.kr/archives/1182453?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797958865000
+    },
     {
       "title": "스트래티지 장중 3%대 상승⋯피터 시프 “비트코인 팔아 ETF 전환하라”",
       "link": "https://www.blockmedia.co.kr/archives/1182436?utm_source=general&utm_medium=rss",
@@ -79,12 +85,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182261?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797939006000
-    },
-    {
-      "title": "비트코인, 10년 만의 ‘2년 연속 하락’ 코앞… “4년 주기설도 깨졌다”",
-      "link": "https://www.blockmedia.co.kr/archives/1182237?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797935409000
     },
     {
       "title": "Crypto retail usage a work in progress; Block fined for shoddy AML",
