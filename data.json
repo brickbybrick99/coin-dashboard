@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:18:15.017Z",
+  "updated": "2026-12-22T05:16:56.752Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 28061.75,
-    "chg": 6.91
+    "price": 28082.75,
+    "chg": 2.55
   },
   "kospi": {
-    "close": 5186.6,
-    "chg": 3.52,
+    "close": 5184.33,
+    "chg": 3.48,
     "date": "12/22 마감"
   },
   "altseason": 67,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인 선물서 엇갈린 월가… 자산운용사 순매수 32% 늘고 헤지펀드 순매도 확대",
+      "link": "https://www.blockmedia.co.kr/archives/1182164?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797915945000
+    },
+    {
+      "title": "온도 파이낸스, 경영권 분쟁 여파 17% 추가 급락…롱 청산·물량 폭탄 우려",
+      "link": "https://www.blockmedia.co.kr/archives/1182190?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797913830000
+    },
     {
       "title": "도지·톤 브릿지 이틀 새 연쇄 해킹… 디지털자산 1000만달러 증발",
       "link": "https://www.blockmedia.co.kr/archives/1182157?utm_source=general&utm_medium=rss",
@@ -67,18 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182121?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797904921000
-    },
-    {
-      "title": "어린이 1인당 304달러씩… 머스크·스페이스X, 최대 200억달러 ‘통 큰 기부’ 시동",
-      "link": "https://www.blockmedia.co.kr/archives/1182117?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797903090000
-    },
-    {
-      "title": "“돈 구하기 경쟁 시작됐다”… 내년 채권 22조달러 물량 폭탄에 고금리 장기화 우려",
-      "link": "https://www.blockmedia.co.kr/archives/1182109?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797900971000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
