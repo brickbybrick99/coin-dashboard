@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:45:58.935Z",
+  "updated": "2026-12-22T02:39:31.492Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 28196.25,
-    "chg": 7.42
+    "price": 28141.5,
+    "chg": 7.21
   },
   "kospi": {
-    "close": 5217.28,
-    "chg": 4.14,
+    "close": 5202.09,
+    "chg": 3.83,
     "date": "12/22 마감"
   },
   "altseason": 65,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인 실현 손실, 2011년 이후 15년 만에 최대… ‘양자 컴퓨터’ 공포에 투매",
+      "link": "https://www.blockmedia.co.kr/archives/1182130?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797906726000
+    },
+    {
+      "title": "“연 5% 美 국채보다 비트코인”… 린 올든이 주목한 ‘순희석률’의 함정",
+      "link": "https://www.blockmedia.co.kr/archives/1182121?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797904921000
+    },
     {
       "title": "어린이 1인당 304달러씩… 머스크·스페이스X, 최대 200억달러 ‘통 큰 기부’ 시동",
       "link": "https://www.blockmedia.co.kr/archives/1182117?utm_source=general&utm_medium=rss",
@@ -67,18 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182086?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797893337000
-    },
-    {
-      "title": "[개장 전 시그널] 삼성전자 무기한 선물 1.6% 하락…22일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1182085?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797893243000
-    },
-    {
-      "title": "[개장 전 시그널] SK하이닉스 무기한 선물 1.5% 하락…22일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1182083?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797893146000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
