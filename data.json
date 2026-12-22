@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:39:31.492Z",
+  "updated": "2026-12-22T03:28:10.958Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 28141.5,
-    "chg": 7.21
+    "price": 28149,
+    "chg": 7.24
   },
   "kospi": {
-    "close": 5202.09,
-    "chg": 3.83,
+    "close": 5188.99,
+    "chg": 3.57,
     "date": "12/22 마감"
   },
-  "altseason": 65,
+  "altseason": 69,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "美 반도체 수출 통제 법안 통과에 아시아 증시 약세… 코스피 2% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1182191?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797909587000
+    },
+    {
+      "title": "비트코인 4만5000달러선 등락… 디지털자산 ‘산타랠리’ 기대감은 여전",
+      "link": "https://www.blockmedia.co.kr/archives/1182137?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797909116000
+    },
     {
       "title": "비트코인 실현 손실, 2011년 이후 15년 만에 최대… ‘양자 컴퓨터’ 공포에 투매",
       "link": "https://www.blockmedia.co.kr/archives/1182130?utm_source=general&utm_medium=rss",
@@ -67,18 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182076?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797897340000
-    },
-    {
-      "title": "[코인시황] 비트코인, 중동 긴장 고조에 4.5만달러선 위태…美 긴축 우려 확대",
-      "link": "https://www.blockmedia.co.kr/archives/1182095?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797895127000
-    },
-    {
-      "title": "[개장 전 시그널] 현대차 무기한 선물 0.8% 상승…22일 시초가 방향은",
-      "link": "https://www.blockmedia.co.kr/archives/1182086?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797893337000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
