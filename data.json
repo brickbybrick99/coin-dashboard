@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:16:56.752Z",
+  "updated": "2026-12-22T06:11:33.712Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 28082.75,
-    "chg": 2.55
+    "price": 28035.5,
+    "chg": 2.37
   },
   "kospi": {
-    "close": 5184.33,
-    "chg": 3.48,
+    "close": 5159.68,
+    "chg": 2.99,
     "date": "12/22 마감"
   },
   "altseason": 67,
@@ -32,6 +32,24 @@
     }
   },
   "news": [
+    {
+      "title": "양자 컴퓨터 공포에 비트코인 160만개 ‘대이동’… 공개키 노출 주소서 빠져나가",
+      "link": "https://www.blockmedia.co.kr/archives/1182188?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797919522000
+    },
+    {
+      "title": "EU digital euro to work offline as ECB weighs AI defenses",
+      "link": "https://coingeek.com/eu-digital-euro-to-work-offline-as-ecb-weighs-ai-defenses/",
+      "source": "Coingeek",
+      "ts": 1797919200000
+    },
+    {
+      "title": "법원, 갤럭시디지털에 비트고 인수 무산에 1억달러 배상 판결",
+      "link": "https://www.blockmedia.co.kr/archives/1182246?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797918604000
+    },
     {
       "title": "비트코인 선물서 엇갈린 월가… 자산운용사 순매수 32% 늘고 헤지펀드 순매도 확대",
       "link": "https://www.blockmedia.co.kr/archives/1182164?utm_source=general&utm_medium=rss",
@@ -67,18 +85,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182137?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797909116000
-    },
-    {
-      "title": "비트코인 실현 손실, 2011년 이후 15년 만에 최대… ‘양자 컴퓨터’ 공포에 투매",
-      "link": "https://www.blockmedia.co.kr/archives/1182130?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797906726000
-    },
-    {
-      "title": "“연 5% 美 국채보다 비트코인”… 린 올든이 주목한 ‘순희석률’의 함정",
-      "link": "https://www.blockmedia.co.kr/archives/1182121?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797904921000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/japan-s-korea-plan-stablecoin-test-uk-keeps-40b-cap/",
       "source": "Coingeek",
       "ts": 1797573600000
-    },
-    {
-      "title": "A stablecoin is only as useful as the economy that accepts it",
-      "link": "https://coingeek.com/a-stablecoin-is-only-as-useful-as-the-economy-that-accepts-it/",
-      "source": "Coingeek",
-      "ts": 1797516000000
     }
   ]
 }
