@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:38:12.979Z",
+  "updated": "2026-12-22T15:27:59.322Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27875.75,
-    "chg": 1.79
+    "price": 27780.75,
+    "chg": 1.44
   },
   "kospi": {
     "close": 5173.41,
     "chg": 3.26,
     "date": "12/22 마감"
   },
-  "altseason": 67,
+  "altseason": 65,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인, 반감기 974일째 사상 첫 마이너스⋯28.6% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1182415?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797953034000
+    },
     {
       "title": "미 법무부, 디지털자산 투자 사기 도메인 48개 압수",
       "link": "https://www.blockmedia.co.kr/archives/1182369?utm_source=general&utm_medium=rss",
@@ -85,12 +91,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182273?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797928388000
-    },
-    {
-      "title": "아서 헤이즈, 알트코인 매도 두 달 만에 강세론…”내년 2월 말까지 롱 포지션 유효”",
-      "link": "https://www.blockmedia.co.kr/archives/1182235?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797926448000
     },
     {
       "title": "AI agents got hands in 2026, then everyone needed paperwork",
