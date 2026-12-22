@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T12:03:34.005Z",
+  "updated": "2026-12-22T13:00:09.108Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27836.25,
-    "chg": 1.65
+    "price": 27789,
+    "chg": 1.47
   },
   "kospi": {
     "close": 5173.41,
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "SEC wants this to be the Best Crypto Christmas Ever™",
+      "link": "https://coingeek.com/sec-wants-this-to-be-the-best-crypto-christmas-ever/",
+      "source": "Coingeek",
+      "ts": 1797940800000
+    },
     {
       "title": "비트코인서 이더리움으로 자금 이동?…고래도 3504BTC 처분해 ETH 매집",
       "link": "https://www.blockmedia.co.kr/archives/1182261?utm_source=general&utm_medium=rss",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/cbdc-tracker-2026-retail-stalls-wholesale-advances/",
       "source": "Coingeek",
       "ts": 1797832800000
-    },
-    {
-      "title": "Digital security has a memory problem",
-      "link": "https://coingeek.com/digital-security-has-a-memory-problem/",
-      "source": "Coingeek",
-      "ts": 1797588000000
     }
   ]
 }
