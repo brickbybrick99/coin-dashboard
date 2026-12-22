@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:57:16.600Z",
+  "updated": "2026-12-22T10:38:20.466Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27876.25,
-    "chg": 1.79
+    "price": 27851.75,
+    "chg": 1.7
   },
   "kospi": {
     "close": 5173.41,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인, 10년 만의 ‘2년 연속 하락’ 코앞… “4년 주기설도 깨졌다”",
+      "link": "https://www.blockmedia.co.kr/archives/1182237?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797935409000
+    },
+    {
+      "title": "Crypto retail usage a work in progress; Block fined for shoddy AML",
+      "link": "https://coingeek.com/crypto-retail-usage-a-work-in-progress-block-fined-for-shoddy-aml/",
+      "source": "Coingeek",
+      "ts": 1797933600000
+    },
     {
       "title": "비트코인 지갑 업체 ‘카사’ 고객 정보 유출… “표적 피싱 공격 주의보”",
       "link": "https://www.blockmedia.co.kr/archives/1182228?utm_source=general&utm_medium=rss",
@@ -81,12 +93,6 @@
       "ts": 1797921042000
     },
     {
-      "title": "양자 컴퓨터 공포에 비트코인 160만개 ‘대이동’… 공개키 노출 주소서 빠져나가",
-      "link": "https://www.blockmedia.co.kr/archives/1182188?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797919522000
-    },
-    {
       "title": "EU digital euro to work offline as ECB weighs AI defenses",
       "link": "https://coingeek.com/eu-digital-euro-to-work-offline-as-ecb-weighs-ai-defenses/",
       "source": "Coingeek",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/digital-security-has-a-memory-problem/",
       "source": "Coingeek",
       "ts": 1797588000000
-    },
-    {
-      "title": "Cantor Fitzgerald denies CZ pardon role; SEC sees no evil in onchain lending",
-      "link": "https://coingeek.com/cantor-fitzgerald-denies-cz-pardon-role-sec-sees-no-evil-in-onchain-lending/",
-      "source": "Coingeek",
-      "ts": 1797580800000
     }
   ]
 }
