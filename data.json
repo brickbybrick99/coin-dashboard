@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:12:10.247Z",
+  "updated": "2026-12-22T08:17:10.460Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27966.75,
-    "chg": 2.12
+    "price": 27906.75,
+    "chg": 1.9
   },
   "kospi": {
     "close": 5173.41,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "아서 헤이즈, 알트코인 매도 두 달 만에 강세론…”내년 2월 말까지 롱 포지션 유효”",
+      "link": "https://www.blockmedia.co.kr/archives/1182235?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797926448000
+    },
+    {
+      "title": "“AI에 고삐 채워야”… 워런 상원의원, 디지털자산 이어 AI 규제 칼 빼든다",
+      "link": "https://www.blockmedia.co.kr/archives/1182225?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797925401000
+    },
     {
       "title": "코인베이스 “수탁 비트코인 92% 양자 공격 방어 가능”…내년 1월 전환 완료",
       "link": "https://www.blockmedia.co.kr/archives/1182220?utm_source=general&utm_medium=rss",
@@ -73,18 +85,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182164?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797915945000
-    },
-    {
-      "title": "온도 파이낸스, 경영권 분쟁 여파 17% 추가 급락…롱 청산·물량 폭탄 우려",
-      "link": "https://www.blockmedia.co.kr/archives/1182190?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797913830000
-    },
-    {
-      "title": "도지·톤 브릿지 이틀 새 연쇄 해킹… 디지털자산 1000만달러 증발",
-      "link": "https://www.blockmedia.co.kr/archives/1182157?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797912310000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
