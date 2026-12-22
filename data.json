@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:33:50.126Z",
+  "updated": "2026-12-22T01:45:58.935Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 28162.5,
-    "chg": 7.29
+    "price": 28196.25,
+    "chg": 7.42
   },
   "kospi": {
-    "close": 5249.85,
-    "chg": 4.79,
+    "close": 5217.28,
+    "chg": 4.14,
     "date": "12/22 마감"
   },
   "altseason": 65,
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "어린이 1인당 304달러씩… 머스크·스페이스X, 최대 200억달러 ‘통 큰 기부’ 시동",
+      "link": "https://www.blockmedia.co.kr/archives/1182117?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797903090000
+    },
+    {
+      "title": "“돈 구하기 경쟁 시작됐다”… 내년 채권 22조달러 물량 폭탄에 고금리 장기화 우려",
+      "link": "https://www.blockmedia.co.kr/archives/1182109?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797900971000
+    },
     {
       "title": "[개장시황] 코스피, 美 반도체 규제 우려에 하락 출발…5200선 등락",
       "link": "https://www.blockmedia.co.kr/archives/1182119?utm_source=general&utm_medium=rss",
@@ -67,18 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182083?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797893146000
-    },
-    {
-      "title": "엔비디아 ‘블랙웰’ 중국길 봉쇄… 美 의회, 초당적 AI 수출통제법 통과",
-      "link": "https://www.blockmedia.co.kr/archives/1182067?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797892023000
-    },
-    {
-      "title": "‘크리스마스 트리 지표’가 보내는 경고… 美 연말 소비, 지갑 열기 신중해졌다",
-      "link": "https://www.blockmedia.co.kr/archives/1182063?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797890692000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
