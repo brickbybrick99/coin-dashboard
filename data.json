@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:28:10.958Z",
+  "updated": "2026-12-22T04:18:15.017Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 28149,
-    "chg": 7.24
+    "price": 28061.75,
+    "chg": 6.91
   },
   "kospi": {
-    "close": 5188.99,
-    "chg": 3.57,
+    "close": 5186.6,
+    "chg": 3.52,
     "date": "12/22 마감"
   },
-  "altseason": 69,
+  "altseason": 67,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,18 @@
     }
   },
   "news": [
+    {
+      "title": "도지·톤 브릿지 이틀 새 연쇄 해킹… 디지털자산 1000만달러 증발",
+      "link": "https://www.blockmedia.co.kr/archives/1182157?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797912310000
+    },
+    {
+      "title": "솔라나 소규모 검증인들 ‘존폐 기로’… “연 271 SOL 투표비, 버티기 힘겹다”",
+      "link": "https://www.blockmedia.co.kr/archives/1182145?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797910459000
+    },
     {
       "title": "美 반도체 수출 통제 법안 통과에 아시아 증시 약세… 코스피 2% 하락",
       "link": "https://www.blockmedia.co.kr/archives/1182191?utm_source=general&utm_medium=rss",
@@ -67,18 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1182109?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797900971000
-    },
-    {
-      "title": "[개장시황] 코스피, 美 반도체 규제 우려에 하락 출발…5200선 등락",
-      "link": "https://www.blockmedia.co.kr/archives/1182119?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797898343000
-    },
-    {
-      "title": "“옥석 가리기 기회 왔다”… 월가 베테랑 가치투자자가 꼽은 ‘저평가 AI 수혜주’ 13선",
-      "link": "https://www.blockmedia.co.kr/archives/1182076?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797897340000
     },
     {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
