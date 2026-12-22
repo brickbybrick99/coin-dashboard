@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:17:10.460Z",
+  "updated": "2026-12-22T09:13:20.462Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 14
   },
   "nasdaq": {
-    "price": 27906.75,
-    "chg": 1.9
+    "price": 27889.25,
+    "chg": 1.84
   },
   "kospi": {
     "close": 5173.41,
     "chg": 3.26,
     "date": "12/22 마감"
   },
-  "altseason": 67,
+  "altseason": 65,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,10 +33,28 @@
   },
   "news": [
     {
+      "title": "비트코인 지갑 업체 ‘카사’ 고객 정보 유출… “표적 피싱 공격 주의보”",
+      "link": "https://www.blockmedia.co.kr/archives/1182228?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797930705000
+    },
+    {
+      "title": "[퇴근길시황] 코스피, 美 반도체 수출규제에 2.2% 하락⋯비트코인 4만5000달러 버티기",
+      "link": "https://www.blockmedia.co.kr/archives/1182273?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1797928388000
+    },
+    {
       "title": "아서 헤이즈, 알트코인 매도 두 달 만에 강세론…”내년 2월 말까지 롱 포지션 유효”",
       "link": "https://www.blockmedia.co.kr/archives/1182235?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1797926448000
+    },
+    {
+      "title": "AI agents got hands in 2026, then everyone needed paperwork",
+      "link": "https://coingeek.com/ai-agents-got-hands-in-2026-then-everyone-needed-paperwork/",
+      "source": "Coingeek",
+      "ts": 1797926400000
     },
     {
       "title": "“AI에 고삐 채워야”… 워런 상원의원, 디지털자산 이어 AI 규제 칼 빼든다",
@@ -75,18 +93,6 @@
       "ts": 1797919200000
     },
     {
-      "title": "법원, 갤럭시디지털에 비트고 인수 무산에 1억달러 배상 판결",
-      "link": "https://www.blockmedia.co.kr/archives/1182246?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797918604000
-    },
-    {
-      "title": "비트코인 선물서 엇갈린 월가… 자산운용사 순매수 32% 늘고 헤지펀드 순매도 확대",
-      "link": "https://www.blockmedia.co.kr/archives/1182164?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797915945000
-    },
-    {
       "title": "After 2026, Charles Darwin doubts block reward miner survival",
       "link": "https://coingeek.com/after-2026-charles-darwin-doubts-block-reward-miner-survival/",
       "source": "Coingeek",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/cantor-fitzgerald-denies-cz-pardon-role-sec-sees-no-evil-in-onchain-lending/",
       "source": "Coingeek",
       "ts": 1797580800000
-    },
-    {
-      "title": "Japan, S. Korea plan stablecoin test; UK keeps £40B cap",
-      "link": "https://coingeek.com/japan-s-korea-plan-stablecoin-test-uk-keeps-40b-cap/",
-      "source": "Coingeek",
-      "ts": 1797573600000
     }
   ]
 }
