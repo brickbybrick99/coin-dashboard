@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:22:47.998Z",
+  "updated": "2026-12-23T16:46:52.167Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27822.5,
-    "chg": 1.65
+    "price": 27948,
+    "chg": 2.11
   },
   "kospi": {
     "close": 5223.44,
     "chg": 3.65,
     "date": "12/23 마감"
   },
-  "altseason": 45,
+  "altseason": 49,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,58 +33,70 @@
   },
   "news": [
     {
-      "title": "[퇴근길시황] 나스닥 내리자 비트코인 5% 반등… 코스피 5220선 회복, 美물가 주목",
-      "link": "https://www.blockmedia.co.kr/archives/1182874?utm_source=general&utm_medium=rss",
+      "title": "트럼프 “대중 반도체법, 무역전쟁 부를 것”⋯거부권은 신중-WSJ",
+      "link": "https://www.blockmedia.co.kr/archives/1183066?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798017206000
+      "ts": 1798042823000
     },
     {
-      "title": "[알쓸코법] 보이스피싱 피해금, 테더로 바꿔주면 공범일까…법원이 무죄를 선고한 이유",
-      "link": "https://www.blockmedia.co.kr/archives/1182870?utm_source=general&utm_medium=rss",
+      "title": "XRP 24시간 새 1.93% 반등⋯바이낸스선 한 달간 19%↓",
+      "link": "https://www.blockmedia.co.kr/archives/1183063?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798016457000
+      "ts": 1798041937000
     },
     {
-      "title": "클로드 발 ‘새로운 공개키 암호체계’ 가능성에 비탈릭, “지나친 기대는 금물”",
-      "link": "https://www.blockmedia.co.kr/archives/1182801?utm_source=general&utm_medium=rss",
+      "title": "UAE 왕실 지원 투자사, 월드리버티 지분 자선신탁에 넘겨",
+      "link": "https://www.blockmedia.co.kr/archives/1183055?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798014905000
+      "ts": 1798041102000
     },
     {
-      "title": "블록비츠 “디지털자산 거래소, 전통 금융시장 가격 발견 기능 확대”",
-      "link": "https://www.blockmedia.co.kr/archives/1182860?utm_source=general&utm_medium=rss",
+      "title": "미국 PCE 발표 뒤 증시 혼조⋯비트코인 4만6000달러대(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1183046?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798013100000
+      "ts": 1798037847000
     },
     {
-      "title": "유니스왑, 바이낸스 이어 세계 2위… 토큰화 주식 거래 66%는 장외 시간에",
-      "link": "https://www.blockmedia.co.kr/archives/1182777?utm_source=general&utm_medium=rss",
+      "title": "미국 3분기 성장률 4.3%⋯투자·소비·정부 지출 견인",
+      "link": "https://www.blockmedia.co.kr/archives/1183032?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798012891000
+      "ts": 1798035686000
+    },
+    {
+      "title": "미 11월 PCE 3.8%로 예상 상회⋯근원 3.4% 부합(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1183029?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798034746000
+    },
+    {
+      "title": "[속보] 비트코인 4만6000달러대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1183021?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798034423000
+    },
+    {
+      "title": "[속보] 미국 11월 PCE 전년 대비 3.8% 상승…예상치 상회",
+      "link": "https://www.blockmedia.co.kr/archives/1182998?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798032892000
+    },
+    {
+      "title": "Fintech Connect Highlights: A shift from technology to product",
+      "link": "https://coingeek.com/fintech-connect-highlights-a-shift-from-technology-to-product-video/",
+      "source": "Coingeek",
+      "ts": 1798027200000
+    },
+    {
+      "title": "Coinbase: We got crypto all wrong but we’re totally on track now",
+      "link": "https://coingeek.com/coinbase-we-got-crypto-all-wrong-but-were-totally-on-track-now/",
+      "source": "Coingeek",
+      "ts": 1798020000000
     },
     {
       "title": "AI in ASEAN: Lessons from 2026 on the future of work",
       "link": "https://coingeek.com/ai-in-asean-lessons-from-2026-on-the-future-of-work/",
       "source": "Coingeek",
       "ts": 1798012800000
-    },
-    {
-      "title": "앤트로픽 연구에 6% 뛴 비트코인… “ETF 유출·25일 옵션 만기 여전”",
-      "link": "https://www.blockmedia.co.kr/archives/1182749?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798011324000
-    },
-    {
-      "title": "AI가 봇 11개 더 고용하고 하루 6만건 결재 요청… 머스크 “인간이 통제하고 있나”",
-      "link": "https://www.blockmedia.co.kr/archives/1182752?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798009033000
-    },
-    {
-      "title": "[마감시황] 코스피, 기관 순매수에 5200선 회복…원전주 강세",
-      "link": "https://www.blockmedia.co.kr/archives/1182861?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798008070000
     },
     {
       "title": "Crypto hacks hit record $9.62B in 2026: CertiK",
@@ -115,18 +127,6 @@
       "link": "https://coingeek.com/eu-digital-euro-to-work-offline-as-ecb-weighs-ai-defenses/",
       "source": "Coingeek",
       "ts": 1797919200000
-    },
-    {
-      "title": "After 2026, Charles Darwin doubts block reward miner survival",
-      "link": "https://coingeek.com/after-2026-charles-darwin-doubts-block-reward-miner-survival/",
-      "source": "Coingeek",
-      "ts": 1797854400000
-    },
-    {
-      "title": "Digital rights need expiration dates, not just ownership records",
-      "link": "https://coingeek.com/digital-rights-need-expiration-dates-not-just-ownership-records/",
-      "source": "Coingeek",
-      "ts": 1797847200000
     }
   ]
 }
