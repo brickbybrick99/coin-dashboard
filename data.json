@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:46:52.167Z",
+  "updated": "2026-12-23T21:42:55.303Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27948,
-    "chg": 2.11
+    "price": 28172,
+    "chg": 2.93
   },
   "kospi": {
     "close": 5223.44,
     "chg": 3.65,
     "date": "12/23 마감"
   },
-  "altseason": 49,
+  "altseason": 57,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "트럼프 “대중 반도체법, 무역전쟁 부를 것”⋯거부권은 신중-WSJ",
-      "link": "https://www.blockmedia.co.kr/archives/1183066?utm_source=general&utm_medium=rss",
+      "title": "‘가성비 괴물’ 클로드 5.6 통했다… 앤트로픽 주가 10% 급등",
+      "link": "https://www.blockmedia.co.kr/archives/1183123?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798042823000
+      "ts": 1798061875000
     },
     {
-      "title": "XRP 24시간 새 1.93% 반등⋯바이낸스선 한 달간 19%↓",
-      "link": "https://www.blockmedia.co.kr/archives/1183063?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕증시 마감] 근원물가 3년래 최고에도 반도체주 반등…다우 5만선 회복",
+      "link": "https://www.blockmedia.co.kr/archives/1183130?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798041937000
+      "ts": 1798060247000
     },
     {
-      "title": "UAE 왕실 지원 투자사, 월드리버티 지분 자선신탁에 넘겨",
-      "link": "https://www.blockmedia.co.kr/archives/1183055?utm_source=general&utm_medium=rss",
+      "title": "비트코인, 양자 공격 막으려다 결제 처리량 93% 급감?…앤트로픽의 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1183118?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798041102000
+      "ts": 1798060161000
     },
     {
-      "title": "미국 PCE 발표 뒤 증시 혼조⋯비트코인 4만6000달러대(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1183046?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 코인시황/마감] 미 근원물가 3.4%…비트코인 5만달러 문턱서 후퇴",
+      "link": "https://www.blockmedia.co.kr/archives/1183126?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798037847000
+      "ts": 1798059706000
     },
     {
-      "title": "미국 3분기 성장률 4.3%⋯투자·소비·정부 지출 견인",
-      "link": "https://www.blockmedia.co.kr/archives/1183032?utm_source=general&utm_medium=rss",
+      "title": "美 SEC·CFTC, 디지털자산 규제 ‘속도전’… 민주당 의회 장악에 ‘역풍’ 직면",
+      "link": "https://www.blockmedia.co.kr/archives/1183114?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798035686000
+      "ts": 1798058324000
     },
     {
-      "title": "미 11월 PCE 3.8%로 예상 상회⋯근원 3.4% 부합(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1183029?utm_source=general&utm_medium=rss",
+      "title": "SC, 7000명 감원 추진 속 디지털자산 은행 5위권 눈앞",
+      "link": "https://www.blockmedia.co.kr/archives/1183113?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798034746000
+      "ts": 1798057416000
     },
     {
-      "title": "[속보] 비트코인 4만6000달러대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1183021?utm_source=general&utm_medium=rss",
+      "title": "지캐시 20% 급등⋯800달러 안착이 관건",
+      "link": "https://www.blockmedia.co.kr/archives/1183110?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798034423000
+      "ts": 1798056721000
     },
     {
-      "title": "[속보] 미국 11월 PCE 전년 대비 3.8% 상승…예상치 상회",
-      "link": "https://www.blockmedia.co.kr/archives/1182998?utm_source=general&utm_medium=rss",
+      "title": "비트코인 ‘산타랠리’ 언급 140% 급증…16년간 상승 확률은 50%",
+      "link": "https://www.blockmedia.co.kr/archives/1183103?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798032892000
+      "ts": 1798053167000
     },
     {
       "title": "Fintech Connect Highlights: A shift from technology to product",
