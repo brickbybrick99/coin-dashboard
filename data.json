@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:55:18.301Z",
+  "updated": "2026-12-23T09:22:47.998Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27656.25,
-    "chg": 0.99
+    "price": 27822.5,
+    "chg": 1.65
   },
   "kospi": {
-    "close": 5197.77,
-    "chg": 3.14,
+    "close": 5223.44,
+    "chg": 3.65,
     "date": "12/23 마감"
   },
   "altseason": 45,
@@ -33,52 +33,64 @@
   },
   "news": [
     {
-      "title": "1년 전 슈퍼컴퓨터서 돌리던 AI, 이제 노트북 한 대면 된다",
-      "link": "https://www.blockmedia.co.kr/archives/1182655?utm_source=general&utm_medium=rss",
+      "title": "[퇴근길시황] 나스닥 내리자 비트코인 5% 반등… 코스피 5220선 회복, 美물가 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1182874?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797994172000
+      "ts": 1798017206000
     },
     {
-      "title": "“돈이 들어오자 안도했다”… AI가 쓴 일기에 철학자도 흔들렸다",
-      "link": "https://www.blockmedia.co.kr/archives/1182605?utm_source=general&utm_medium=rss",
+      "title": "[알쓸코법] 보이스피싱 피해금, 테더로 바꿔주면 공범일까…법원이 무죄를 선고한 이유",
+      "link": "https://www.blockmedia.co.kr/archives/1182870?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797992485000
+      "ts": 1798016457000
     },
     {
-      "title": "이더리움, 양자내성 전환 속도…검증자 암호키부터 교체 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1182652?utm_source=general&utm_medium=rss",
+      "title": "클로드 발 ‘새로운 공개키 암호체계’ 가능성에 비탈릭, “지나친 기대는 금물”",
+      "link": "https://www.blockmedia.co.kr/archives/1182801?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797989597000
+      "ts": 1798014905000
     },
     {
-      "title": "비트코인 고점·약세장 예견한 렉트 캐피털 “2027년 바닥 다진다”…4만6000달러 주목",
-      "link": "https://www.blockmedia.co.kr/archives/1182621?utm_source=general&utm_medium=rss",
+      "title": "블록비츠 “디지털자산 거래소, 전통 금융시장 가격 발견 기능 확대”",
+      "link": "https://www.blockmedia.co.kr/archives/1182860?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797987384000
+      "ts": 1798013100000
     },
     {
-      "title": "[개장시황] 코스피, 美 증시 약세에도 1%대 상승…삼전·닉스 동반 강세",
-      "link": "https://www.blockmedia.co.kr/archives/1182623?utm_source=general&utm_medium=rss",
+      "title": "유니스왑, 바이낸스 이어 세계 2위… 토큰화 주식 거래 66%는 장외 시간에",
+      "link": "https://www.blockmedia.co.kr/archives/1182777?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797984746000
+      "ts": 1798012891000
     },
     {
-      "title": "히바치, 기관용 외환시장 진출 본격화",
-      "link": "https://www.blockmedia.co.kr/archives/1182613?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1797984600000
+      "title": "AI in ASEAN: Lessons from 2026 on the future of work",
+      "link": "https://coingeek.com/ai-in-asean-lessons-from-2026-on-the-future-of-work/",
+      "source": "Coingeek",
+      "ts": 1798012800000
     },
     {
-      "title": "[코인시황] 비트코인, 앤트로픽 양자 보안 연구 공개에 7% 급등…한때 4.9만달러 돌파",
-      "link": "https://www.blockmedia.co.kr/archives/1182595?utm_source=general&utm_medium=rss",
+      "title": "앤트로픽 연구에 6% 뛴 비트코인… “ETF 유출·25일 옵션 만기 여전”",
+      "link": "https://www.blockmedia.co.kr/archives/1182749?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797981099000
+      "ts": 1798011324000
     },
     {
-      "title": "2017년 비트코인 고점 맞힌 마크 다우 “비트코인도 결국 소음과 투기일 뿐”",
-      "link": "https://www.blockmedia.co.kr/archives/1182546?utm_source=general&utm_medium=rss",
+      "title": "AI가 봇 11개 더 고용하고 하루 6만건 결재 요청… 머스크 “인간이 통제하고 있나”",
+      "link": "https://www.blockmedia.co.kr/archives/1182752?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797980755000
+      "ts": 1798009033000
+    },
+    {
+      "title": "[마감시황] 코스피, 기관 순매수에 5200선 회복…원전주 강세",
+      "link": "https://www.blockmedia.co.kr/archives/1182861?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798008070000
+    },
+    {
+      "title": "Crypto hacks hit record $9.62B in 2026: CertiK",
+      "link": "https://coingeek.com/crypto-hacks-hit-record-9-62b-in-2026-certik/",
+      "source": "Coingeek",
+      "ts": 1798005600000
     },
     {
       "title": "SEC wants this to be the Best Crypto Christmas Ever™",
@@ -115,18 +127,6 @@
       "link": "https://coingeek.com/digital-rights-need-expiration-dates-not-just-ownership-records/",
       "source": "Coingeek",
       "ts": 1797847200000
-    },
-    {
-      "title": "2026 summary and 2027 predictions!",
-      "link": "https://coingeek.com/2026-summary-and-2027-predictions/",
-      "source": "Coingeek",
-      "ts": 1797840000000
-    },
-    {
-      "title": "CBDC tracker 2026: Retail stalls, wholesale advances",
-      "link": "https://coingeek.com/cbdc-tracker-2026-retail-stalls-wholesale-advances/",
-      "source": "Coingeek",
-      "ts": 1797832800000
     }
   ]
 }
