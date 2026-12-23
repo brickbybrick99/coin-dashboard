@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-22T22:38:25.334Z",
+  "updated": "2026-12-23T02:55:18.301Z",
   "fng": {
-    "value": 12,
+    "value": 10,
     "label": "Extreme Fear",
-    "ts": 1797897600000,
-    "prev": 14
+    "ts": 1797984000000,
+    "prev": 12
   },
   "nasdaq": {
-    "price": 27882.25,
-    "chg": 1.81
+    "price": 27656.25,
+    "chg": 0.99
   },
   "kospi": {
-    "close": 5173.41,
-    "chg": 3.26,
-    "date": "12/22 마감"
+    "close": 5197.77,
+    "chg": 3.14,
+    "date": "12/23 마감"
   },
-  "altseason": 63,
+  "altseason": 45,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "[속보] 비트코인 4만9000달러 돌파",
-      "link": "https://www.blockmedia.co.kr/archives/1182569?utm_source=general&utm_medium=rss",
+      "title": "1년 전 슈퍼컴퓨터서 돌리던 AI, 이제 노트북 한 대면 된다",
+      "link": "https://www.blockmedia.co.kr/archives/1182655?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797978329000
+      "ts": 1797994172000
     },
     {
-      "title": "비트코인 ‘양자 공포’ 잦아드나… 앤트로픽 연구 공개에 8% 급등, 4만9000달러 눈앞",
-      "link": "https://www.blockmedia.co.kr/archives/1182557?utm_source=general&utm_medium=rss",
+      "title": "“돈이 들어오자 안도했다”… AI가 쓴 일기에 철학자도 흔들렸다",
+      "link": "https://www.blockmedia.co.kr/archives/1182605?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797978076000
+      "ts": 1797992485000
     },
     {
-      "title": "[뉴욕 금·채권·달러] 유가 3%상승에도 미 국채금리 보합⋯금 3594달러로 밀려",
-      "link": "https://www.blockmedia.co.kr/archives/1182552?utm_source=general&utm_medium=rss",
+      "title": "이더리움, 양자내성 전환 속도…검증자 암호키부터 교체 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1182652?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797976752000
+      "ts": 1797989597000
     },
     {
-      "title": "비트코인, 4만8000달러 돌파… 24시간 새 7% 급등",
-      "link": "https://www.blockmedia.co.kr/archives/1182550?utm_source=general&utm_medium=rss",
+      "title": "비트코인 고점·약세장 예견한 렉트 캐피털 “2027년 바닥 다진다”…4만6000달러 주목",
+      "link": "https://www.blockmedia.co.kr/archives/1182621?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797976595000
+      "ts": 1797987384000
     },
     {
-      "title": "피터 시프, 세일러에 경고 “나중에 파산 피하려면 지금 비트코인 팔아라”",
-      "link": "https://www.blockmedia.co.kr/archives/1182543?utm_source=general&utm_medium=rss",
+      "title": "[개장시황] 코스피, 美 증시 약세에도 1%대 상승…삼전·닉스 동반 강세",
+      "link": "https://www.blockmedia.co.kr/archives/1182623?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797976280000
+      "ts": 1797984746000
     },
     {
-      "title": "앤트로픽 AI “지캐시, 가장 정교한 암호 기술”… ZEC 20% 급등",
-      "link": "https://www.blockmedia.co.kr/archives/1182521?utm_source=general&utm_medium=rss",
+      "title": "히바치, 기관용 외환시장 진출 본격화",
+      "link": "https://www.blockmedia.co.kr/archives/1182613?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797974544000
+      "ts": 1797984600000
     },
     {
-      "title": "[뉴욕증시 마감] 미 PCE 앞두고 칩 수출 규제 부담…나스닥 1.08%↓",
-      "link": "https://www.blockmedia.co.kr/archives/1182532?utm_source=general&utm_medium=rss",
+      "title": "[코인시황] 비트코인, 앤트로픽 양자 보안 연구 공개에 7% 급등…한때 4.9만달러 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1182595?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797973997000
+      "ts": 1797981099000
     },
     {
-      "title": "[뉴욕 코인시황/ 마감] 미 PCE 대기 속 비트코인 5.2%↑…숏 청산 2.58억달러",
-      "link": "https://www.blockmedia.co.kr/archives/1182524?utm_source=general&utm_medium=rss",
+      "title": "2017년 비트코인 고점 맞힌 마크 다우 “비트코인도 결국 소음과 투기일 뿐”",
+      "link": "https://www.blockmedia.co.kr/archives/1182546?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1797973334000
+      "ts": 1797980755000
     },
     {
       "title": "SEC wants this to be the Best Crypto Christmas Ever™",
