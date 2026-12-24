@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:55:44.622Z",
+  "updated": "2026-12-24T08:04:41.895Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 10
   },
   "nasdaq": {
-    "price": 28152,
-    "chg": 2.85
+    "price": 28178.25,
+    "chg": 2.95
   },
   "kospi": {
-    "close": 5275.06,
-    "chg": 2.36,
+    "close": 5246.43,
+    "chg": 1.8,
     "date": "12/24 마감"
   },
-  "altseason": 47,
+  "altseason": 45,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "바이낸스, 비트코인 50만개 대거 이동… ‘양자 해킹 리스크’ 60%P 줄였다",
-      "link": "https://www.blockmedia.co.kr/archives/1183204?utm_source=general&utm_medium=rss",
+      "title": "토큰화 美 국채 발행량 1년 새 55% ‘껑충’… 보유자 수도 48% 급증",
+      "link": "https://www.blockmedia.co.kr/archives/1183259?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798076508000
+      "ts": 1798096459000
     },
     {
-      "title": "“15조 평가손실 났는데 2600억 보수?”… 톰 리 비트마인 이사장 ‘보수 잔치’ 논란",
-      "link": "https://www.blockmedia.co.kr/archives/1183203?utm_source=general&utm_medium=rss",
+      "title": "‘웹3 회의론’ 카일 사마니, 한 달 새 147만SOL 처분 정황",
+      "link": "https://www.blockmedia.co.kr/archives/1183317?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798073896000
+      "ts": 1798095607000
     },
     {
-      "title": "“AI 담보 가치 부풀려졌다”… 월가 구루 엘-에리언의 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1183166?utm_source=general&utm_medium=rss",
+      "title": "로빈후드, 테네프 CEO에 ‘머스크식’ 파격 보상… “주가 10배 뛰면 24조원”",
+      "link": "https://www.blockmedia.co.kr/archives/1183258?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798070299000
+      "ts": 1798092522000
     },
     {
-      "title": "“이젠 아무도 직접 코딩하지 않는다”…AI에 본업 뺏긴 개발자들의 정체성 위기",
-      "link": "https://www.blockmedia.co.kr/archives/1183156?utm_source=general&utm_medium=rss",
+      "title": "美 비트코인 현물 ETF 하루 만에 순유입… 블랙록 IBIT가 이끌었다",
+      "link": "https://www.blockmedia.co.kr/archives/1183326?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798067063000
+      "ts": 1798090903000
     },
     {
-      "title": "[개장 전 시그널] 현대차, 24일 무기한 선물 0.67% 상승…시초가 방향 적중률 79%",
-      "link": "https://www.blockmedia.co.kr/archives/1183165?utm_source=general&utm_medium=rss",
+      "title": "美 이더리움 현물 ETF, 하루 새 1372만달러 순유출… 블랙록 상품만 이탈",
+      "link": "https://www.blockmedia.co.kr/archives/1183322?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798066027000
+      "ts": 1798090653000
     },
     {
-      "title": "[개장 전 시그널] 삼성전자, 24일 무기한 선물 1.70% 상승…시초가 방향 적중률 86%",
-      "link": "https://www.blockmedia.co.kr/archives/1183164?utm_source=general&utm_medium=rss",
+      "title": "’15조원 평가손실’ 비트마인…톰 리 “2500억원 보상, 5년간 성과 연동”",
+      "link": "https://www.blockmedia.co.kr/archives/1183291?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798065956000
+      "ts": 1798090216000
     },
     {
-      "title": "[개장 전 시그널] SK하이닉스, 24일 무기한 선물 2.52% 상승…시초가 방향 적중률 84%",
-      "link": "https://www.blockmedia.co.kr/archives/1183163?utm_source=general&utm_medium=rss",
+      "title": "운용자산 700조원 日 대형 운용사, 온도 파이낸스와 손잡고 ETF 토큰화 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1183257?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798065841000
+      "ts": 1798087068000
     },
     {
-      "title": "샘 올트먼 “AI 이미 인간 지능 넘어섰다…정부가 상한선 정해야”",
-      "link": "https://www.blockmedia.co.kr/archives/1183135?utm_source=general&utm_medium=rss",
+      "title": "아캄, 크로스체인 브리지 추적 기능 도입… “15개 네트워크 자금 이동 한눈에”",
+      "link": "https://www.blockmedia.co.kr/archives/1183205?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798064770000
+      "ts": 1798085470000
     },
     {
       "title": "Fintech Connect Highlights: A shift from technology to product",
