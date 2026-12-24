@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-23T21:42:55.303Z",
+  "updated": "2026-12-24T01:55:44.622Z",
   "fng": {
-    "value": 10,
+    "value": 13,
     "label": "Extreme Fear",
-    "ts": 1797984000000,
-    "prev": 12
+    "ts": 1798070400000,
+    "prev": 10
   },
   "nasdaq": {
-    "price": 28172,
-    "chg": 2.93
+    "price": 28152,
+    "chg": 2.85
   },
   "kospi": {
-    "close": 5223.44,
-    "chg": 3.65,
-    "date": "12/23 마감"
+    "close": 5275.06,
+    "chg": 2.36,
+    "date": "12/24 마감"
   },
-  "altseason": 57,
+  "altseason": 47,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "‘가성비 괴물’ 클로드 5.6 통했다… 앤트로픽 주가 10% 급등",
-      "link": "https://www.blockmedia.co.kr/archives/1183123?utm_source=general&utm_medium=rss",
+      "title": "바이낸스, 비트코인 50만개 대거 이동… ‘양자 해킹 리스크’ 60%P 줄였다",
+      "link": "https://www.blockmedia.co.kr/archives/1183204?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798061875000
+      "ts": 1798076508000
     },
     {
-      "title": "[뉴욕증시 마감] 근원물가 3년래 최고에도 반도체주 반등…다우 5만선 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1183130?utm_source=general&utm_medium=rss",
+      "title": "“15조 평가손실 났는데 2600억 보수?”… 톰 리 비트마인 이사장 ‘보수 잔치’ 논란",
+      "link": "https://www.blockmedia.co.kr/archives/1183203?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798060247000
+      "ts": 1798073896000
     },
     {
-      "title": "비트코인, 양자 공격 막으려다 결제 처리량 93% 급감?…앤트로픽의 경고",
-      "link": "https://www.blockmedia.co.kr/archives/1183118?utm_source=general&utm_medium=rss",
+      "title": "“AI 담보 가치 부풀려졌다”… 월가 구루 엘-에리언의 경고",
+      "link": "https://www.blockmedia.co.kr/archives/1183166?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798060161000
+      "ts": 1798070299000
     },
     {
-      "title": "[뉴욕 코인시황/마감] 미 근원물가 3.4%…비트코인 5만달러 문턱서 후퇴",
-      "link": "https://www.blockmedia.co.kr/archives/1183126?utm_source=general&utm_medium=rss",
+      "title": "“이젠 아무도 직접 코딩하지 않는다”…AI에 본업 뺏긴 개발자들의 정체성 위기",
+      "link": "https://www.blockmedia.co.kr/archives/1183156?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798059706000
+      "ts": 1798067063000
     },
     {
-      "title": "美 SEC·CFTC, 디지털자산 규제 ‘속도전’… 민주당 의회 장악에 ‘역풍’ 직면",
-      "link": "https://www.blockmedia.co.kr/archives/1183114?utm_source=general&utm_medium=rss",
+      "title": "[개장 전 시그널] 현대차, 24일 무기한 선물 0.67% 상승…시초가 방향 적중률 79%",
+      "link": "https://www.blockmedia.co.kr/archives/1183165?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798058324000
+      "ts": 1798066027000
     },
     {
-      "title": "SC, 7000명 감원 추진 속 디지털자산 은행 5위권 눈앞",
-      "link": "https://www.blockmedia.co.kr/archives/1183113?utm_source=general&utm_medium=rss",
+      "title": "[개장 전 시그널] 삼성전자, 24일 무기한 선물 1.70% 상승…시초가 방향 적중률 86%",
+      "link": "https://www.blockmedia.co.kr/archives/1183164?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798057416000
+      "ts": 1798065956000
     },
     {
-      "title": "지캐시 20% 급등⋯800달러 안착이 관건",
-      "link": "https://www.blockmedia.co.kr/archives/1183110?utm_source=general&utm_medium=rss",
+      "title": "[개장 전 시그널] SK하이닉스, 24일 무기한 선물 2.52% 상승…시초가 방향 적중률 84%",
+      "link": "https://www.blockmedia.co.kr/archives/1183163?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798056721000
+      "ts": 1798065841000
     },
     {
-      "title": "비트코인 ‘산타랠리’ 언급 140% 급증…16년간 상승 확률은 50%",
-      "link": "https://www.blockmedia.co.kr/archives/1183103?utm_source=general&utm_medium=rss",
+      "title": "샘 올트먼 “AI 이미 인간 지능 넘어섰다…정부가 상한선 정해야”",
+      "link": "https://www.blockmedia.co.kr/archives/1183135?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798053167000
+      "ts": 1798064770000
     },
     {
       "title": "Fintech Connect Highlights: A shift from technology to product",
