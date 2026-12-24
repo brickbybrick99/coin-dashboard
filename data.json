@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:04:41.895Z",
+  "updated": "2026-12-24T15:39:38.890Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 10
   },
   "nasdaq": {
-    "price": 28178.25,
-    "chg": 2.95
+    "price": 28344.5,
+    "chg": 0.59
   },
   "kospi": {
     "close": 5246.43,
     "chg": 1.8,
     "date": "12/24 마감"
   },
-  "altseason": 45,
+  "altseason": 43,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,70 @@
   },
   "news": [
     {
-      "title": "토큰화 美 국채 발행량 1년 새 55% ‘껑충’… 보유자 수도 48% 급증",
-      "link": "https://www.blockmedia.co.kr/archives/1183259?utm_source=general&utm_medium=rss",
+      "title": "[속보] 비트코인 4만9000달러 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1183507?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798096459000
+      "ts": 1798124987000
     },
     {
-      "title": "‘웹3 회의론’ 카일 사마니, 한 달 새 147만SOL 처분 정황",
-      "link": "https://www.blockmedia.co.kr/archives/1183317?utm_source=general&utm_medium=rss",
+      "title": "러시아 최대 은행 스베르방크, 비트코인·이더리움 거래 개시",
+      "link": "https://www.blockmedia.co.kr/archives/1183467?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798095607000
+      "ts": 1798120503000
     },
     {
-      "title": "로빈후드, 테네프 CEO에 ‘머스크식’ 파격 보상… “주가 10배 뛰면 24조원”",
-      "link": "https://www.blockmedia.co.kr/archives/1183258?utm_source=general&utm_medium=rss",
+      "title": "비트코인 4만8000달러 회복…미중 휴전 연장·양자 우려 완화",
+      "link": "https://www.blockmedia.co.kr/archives/1183457?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798092522000
+      "ts": 1798119472000
     },
     {
-      "title": "美 비트코인 현물 ETF 하루 만에 순유입… 블랙록 IBIT가 이끌었다",
-      "link": "https://www.blockmedia.co.kr/archives/1183326?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798090903000
+      "title": "Tokenization’s breakout year? RWA milestones of 2026",
+      "link": "https://coingeek.com/tokenization-breakout-year-rwa-milestones-of-2026/",
+      "source": "Coingeek",
+      "ts": 1798113600000
     },
     {
-      "title": "美 이더리움 현물 ETF, 하루 새 1372만달러 순유출… 블랙록 상품만 이탈",
-      "link": "https://www.blockmedia.co.kr/archives/1183322?utm_source=general&utm_medium=rss",
+      "title": "미래에셋, 디지털엑스 증자 철회⋯박현주의 디지털자산 야심에 변화 생겼나",
+      "link": "https://www.blockmedia.co.kr/archives/1183432?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798090653000
+      "ts": 1798112474000
     },
     {
-      "title": "’15조원 평가손실’ 비트마인…톰 리 “2500억원 보상, 5년간 성과 연동”",
-      "link": "https://www.blockmedia.co.kr/archives/1183291?utm_source=general&utm_medium=rss",
+      "title": "비트코인, 성탄절 90억달러 옵션 만기⋯시장 긴장",
+      "link": "https://www.blockmedia.co.kr/archives/1183425?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798090216000
+      "ts": 1798111088000
     },
     {
-      "title": "운용자산 700조원 日 대형 운용사, 온도 파이낸스와 손잡고 ETF 토큰화 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1183257?utm_source=general&utm_medium=rss",
+      "title": "비트코인 채굴 수익 지표, 4년 만의 최저치… “과거엔 한 달 뒤 반등”",
+      "link": "https://www.blockmedia.co.kr/archives/1183327?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798087068000
+      "ts": 1798108945000
     },
     {
-      "title": "아캄, 크로스체인 브리지 추적 기능 도입… “15개 네트워크 자금 이동 한눈에”",
-      "link": "https://www.blockmedia.co.kr/archives/1183205?utm_source=general&utm_medium=rss",
+      "title": "BitGo scores $100M off Galaxy following failed merger plans",
+      "link": "https://coingeek.com/bitgo-scores-100m-off-galaxy-following-failed-merger-plans/",
+      "source": "Coingeek",
+      "ts": 1798106400000
+    },
+    {
+      "title": "중국, 비트코인 채굴기 생산·수리까지 막는 규제안 발표",
+      "link": "https://www.blockmedia.co.kr/archives/1183301?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798085470000
+      "ts": 1798105200000
+    },
+    {
+      "title": "[퇴근길시황] 비트코인 4만8000달러 돌파…산타랠리, 성탄절 오후 5시가 분수령",
+      "link": "https://www.blockmedia.co.kr/archives/1183348?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798102809000
+    },
+    {
+      "title": "iGaming 2026: AI steals the spotlight, blockchain quietly advances",
+      "link": "https://coingeek.com/igaming-2026-ai-steals-the-spotlight-blockchain-quietly-advances/",
+      "source": "Coingeek",
+      "ts": 1798099200000
     },
     {
       "title": "Fintech Connect Highlights: A shift from technology to product",
@@ -109,24 +127,6 @@
       "link": "https://coingeek.com/sec-wants-this-to-be-the-best-crypto-christmas-ever/",
       "source": "Coingeek",
       "ts": 1797940800000
-    },
-    {
-      "title": "Crypto retail usage a work in progress; Block fined for shoddy AML",
-      "link": "https://coingeek.com/crypto-retail-usage-a-work-in-progress-block-fined-for-shoddy-aml/",
-      "source": "Coingeek",
-      "ts": 1797933600000
-    },
-    {
-      "title": "AI agents got hands in 2026, then everyone needed paperwork",
-      "link": "https://coingeek.com/ai-agents-got-hands-in-2026-then-everyone-needed-paperwork/",
-      "source": "Coingeek",
-      "ts": 1797926400000
-    },
-    {
-      "title": "EU digital euro to work offline as ECB weighs AI defenses",
-      "link": "https://coingeek.com/eu-digital-euro-to-work-offline-as-ecb-weighs-ai-defenses/",
-      "source": "Coingeek",
-      "ts": 1797919200000
     }
   ]
 }
