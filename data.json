@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T20:51:23.209Z",
+  "updated": "2026-12-25T00:58:25.179Z",
   "fng": {
-    "value": 13,
+    "value": 15,
     "label": "Extreme Fear",
-    "ts": 1798070400000,
-    "prev": 10
+    "ts": 1798156800000,
+    "prev": 13
   },
   "nasdaq": {
     "price": 28272.5,
@@ -33,6 +33,36 @@
   },
   "news": [
     {
+      "title": "[속보] 비트코인 49K 재돌파…산타 랠리 시동거나?",
+      "link": "https://www.blockmedia.co.kr/archives/1183630?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798158084000
+    },
+    {
+      "title": "UAE, 트럼프 일가 월드리버티·디지털자산 은행 지분 모두 정리(재종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1183595?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798149246000
+    },
+    {
+      "title": "‘빅쇼트’ 마이클 버리, 영국 주택시장 회복에 베팅",
+      "link": "https://www.blockmedia.co.kr/archives/1183593?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798148155000
+    },
+    {
+      "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
+      "link": "https://www.blockmedia.co.kr/archives/1183588?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798147286000
+    },
+    {
+      "title": "하이퍼리퀴드 제프 얀, 디지털자산 올해의 인물",
+      "link": "https://www.blockmedia.co.kr/archives/1183582?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798145985000
+    },
+    {
       "title": "미국 비트코인 과세 특례 종료…매도 순서 따라 손익 달라져",
       "link": "https://www.blockmedia.co.kr/archives/1183578?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
@@ -49,36 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1183572?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798142754000
-    },
-    {
-      "title": "암스트롱 “AI 불안 해법은 탈중앙화”…올트먼과 시각차",
-      "link": "https://www.blockmedia.co.kr/archives/1183568?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798142501000
-    },
-    {
-      "title": "트럼프, 대중국 AI칩 규제 서명 예고…희토류 보복 우려",
-      "link": "https://www.blockmedia.co.kr/archives/1183564?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798141647000
-    },
-    {
-      "title": "비트코인 45%·금 16% 하락…S&P500만 웃었다",
-      "link": "https://www.blockmedia.co.kr/archives/1183562?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798140964000
-    },
-    {
-      "title": "영국, 납세정보 미제출 시 비트코인 거래·출금 제한 가능성",
-      "link": "https://www.blockmedia.co.kr/archives/1183541?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798139827000
-    },
-    {
-      "title": "약세장서 빛난 블록체인 5선…하이퍼리퀴드 1위·지캐시 2위",
-      "link": "https://www.blockmedia.co.kr/archives/1183532?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798139747000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
