@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:58:25.179Z",
+  "updated": "2026-12-25T07:24:39.373Z",
   "fng": {
     "value": 15,
     "label": "Extreme Fear",
@@ -33,6 +33,42 @@
   },
   "news": [
     {
+      "title": "[디지털자산 2027년 전망⑤] 주식·채권·금까지 블록체인 위에 ‘모든 것을 거래하는 시장’ 온다",
+      "link": "https://www.blockmedia.co.kr/archives/1183628?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798178866000
+    },
+    {
+      "title": "[디지털자산 2027년 전망④] 스테이블코인 1월18일을 주목하라…보유에서 결제로",
+      "link": "https://www.blockmedia.co.kr/archives/1183620?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798177062000
+    },
+    {
+      "title": "[디지털자산 2027년 전망③] 이더리움·솔라나, 기술 혁신 숙제",
+      "link": "https://www.blockmedia.co.kr/archives/1183615?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798175461000
+    },
+    {
+      "title": "[디지털자산 2027년 전망②] 비트코인 바닥은 어디? 금리·양자 공포 해소가 관건",
+      "link": "https://www.blockmedia.co.kr/archives/1183611?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798173208000
+    },
+    {
+      "title": "[디지털자산 2027년 전망①] 돈 버는 코인이 살아남는다⋯시장을 지배할 핵심 테마",
+      "link": "https://www.blockmedia.co.kr/archives/1183598?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798172028000
+    },
+    {
+      "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1183647?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798161165000
+    },
+    {
       "title": "[속보] 비트코인 49K 재돌파…산타 랠리 시동거나?",
       "link": "https://www.blockmedia.co.kr/archives/1183630?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
@@ -43,42 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1183595?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798149246000
-    },
-    {
-      "title": "‘빅쇼트’ 마이클 버리, 영국 주택시장 회복에 베팅",
-      "link": "https://www.blockmedia.co.kr/archives/1183593?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798148155000
-    },
-    {
-      "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
-      "link": "https://www.blockmedia.co.kr/archives/1183588?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798147286000
-    },
-    {
-      "title": "하이퍼리퀴드 제프 얀, 디지털자산 올해의 인물",
-      "link": "https://www.blockmedia.co.kr/archives/1183582?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798145985000
-    },
-    {
-      "title": "미국 비트코인 과세 특례 종료…매도 순서 따라 손익 달라져",
-      "link": "https://www.blockmedia.co.kr/archives/1183578?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798144813000
-    },
-    {
-      "title": "데이터로 본 2026년 디지털자산 시장의 5가지 변화",
-      "link": "https://www.blockmedia.co.kr/archives/1183574?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798143692000
-    },
-    {
-      "title": "[속보] 비트코인 4만8000달러대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1183572?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798142754000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
