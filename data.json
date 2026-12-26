@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:20:36.051Z",
+  "updated": "2026-12-26T06:22:01.880Z",
   "fng": {
     "value": 15,
     "label": "Extreme Fear",
@@ -33,52 +33,52 @@
   },
   "news": [
     {
+      "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
+      "link": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798258766000
+    },
+    {
+      "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
+      "link": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798250142000
+    },
+    {
+      "title": "리플이 관리하는 XRP 308억개 소각 제안⋯탈중앙 전환-재산권 침해 논란(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798247499000
+    },
+    {
+      "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
+      "link": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798246743000
+    },
+    {
+      "title": "[속보] XRP 탈중앙화 전환 vs 재산권 침해 논란",
+      "link": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798246424000
+    },
+    {
+      "title": "[속보] XRP 308억개 소각, 리플 동의 없이 검증인 투표로 가능",
+      "link": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798246040000
+    },
+    {
+      "title": "[속보] “엑스알피 308억개 소각하자” 파격 제안 나왔다",
+      "link": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798245613000
+    },
+    {
       "title": "비트코인 5만달러선 등락, ‘산타 랠리로 바닥 확인’ 찬반 의견 팽팽",
       "link": "https://www.blockmedia.co.kr/archives/1183810?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798242372000
-    },
-    {
-      "title": "AI 시대, 누가 누구를 어떻게 통제하나? 2027년 새해 추천 도서 리스트",
-      "link": "https://www.blockmedia.co.kr/archives/1183808?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798241458000
-    },
-    {
-      "title": "[속보]비트코인 5만 달러 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1183801?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798236651000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
-      "link": "https://www.blockmedia.co.kr/archives/1183796?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798230454000
-    },
-    {
-      "title": "코인베이스 “회사 자금 일부 탈취, 고객 자산 안전” 8000만달러 이상 거래, 시스템 해킹은 부인",
-      "link": "https://www.blockmedia.co.kr/archives/1183762?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798204103000
-    },
-    {
-      "title": "“비트코인 5만달러 뚫었다” 의미 있는 반등⋯22일 만에 민(MIN) 밴드 돌파",
-      "link": "https://www.blockmedia.co.kr/archives/1183731?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798193798000
-    },
-    {
-      "title": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원",
-      "link": "https://www.blockmedia.co.kr/archives/1183728?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798192680000
-    },
-    {
-      "title": "엑스알피 가격 회복…미결제약정 하루새 8000만달러 급증",
-      "link": "https://www.blockmedia.co.kr/archives/1183723?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798191993000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
