@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:22:01.880Z",
+  "updated": "2026-12-26T13:32:01.124Z",
   "fng": {
     "value": 15,
     "label": "Extreme Fear",
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "미 군함 쿠바 앞바다 출현⋯연내 공습 확률 18%",
+      "link": "https://www.blockmedia.co.kr/archives/1183893?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798282146000
+    },
     {
       "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
       "link": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798245613000
-    },
-    {
-      "title": "비트코인 5만달러선 등락, ‘산타 랠리로 바닥 확인’ 찬반 의견 팽팽",
-      "link": "https://www.blockmedia.co.kr/archives/1183810?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798242372000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
