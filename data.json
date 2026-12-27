@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:29:45.966Z",
+  "updated": "2026-12-27T07:38:27.220Z",
   "fng": {
     "value": 16,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 15
   },
   "nasdaq": {
-    "price": 28272.5,
-    "chg": 0.34
+    "price": 28246.5,
+    "chg": 0.24
   },
   "kospi": {
     "close": 5246.43,
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "“사토시의 이름을 찾아서” 코인베이스 임원, 디지털지문까지 뒤졌다",
-      "link": "https://www.blockmedia.co.kr/archives/1183967?utm_source=general&utm_medium=rss",
+      "title": "엔비디아, 내년 고대역폭메모리 수요 비중 43%로 하락 전망",
+      "link": "https://www.blockmedia.co.kr/archives/1183995?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798331658000
+      "ts": 1798356638000
     },
     {
-      "title": "엔비디아, 고점 대비 41% 급락…오픈AI·앤트로픽에 도전장",
-      "link": "https://www.blockmedia.co.kr/archives/1183965?utm_source=general&utm_medium=rss",
+      "title": "‘빅쇼트’ 버리 “닷컴버블 붕괴 재현 땐 주도주보다 하락주가 유리”",
+      "link": "https://www.blockmedia.co.kr/archives/1183992?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798322453000
+      "ts": 1798354808000
     },
     {
-      "title": "EU 미카 시행 2년…등록 백서 10건 중 1건 오류",
-      "link": "https://www.blockmedia.co.kr/archives/1183963?utm_source=general&utm_medium=rss",
+      "title": "부테린 “초인공지능 위험 줄이려면 AI 개발 속도 조절해야”",
+      "link": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798321757000
+      "ts": 1798353033000
     },
     {
-      "title": "비트코인 범죄 탐지 AI, 오류 수정 후 성능 66% 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1183959?utm_source=general&utm_medium=rss",
+      "title": "비트코인 고래, 한 달 새 이더리움 19만개로 갈아타…83% 예치",
+      "link": "https://www.blockmedia.co.kr/archives/1183986?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798321336000
+      "ts": 1798351217000
     },
     {
-      "title": "스트래티지, BTC 평가손실 224억달러…1월 주가 변수 3가지",
-      "link": "https://www.blockmedia.co.kr/archives/1183955?utm_source=general&utm_medium=rss",
+      "title": "창펑자오 “비트코인, 업그레이드 멈추면 AI·양자컴퓨터에 사라질 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1183982?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798320197000
+      "ts": 1798349403000
     },
     {
-      "title": "리플은 은행 됐지만 XRP는 79% 폭락…엇갈린 운명",
-      "link": "https://www.blockmedia.co.kr/archives/1183953?utm_source=general&utm_medium=rss",
+      "title": "일론 머스크 “그록 4.8, 구글 제미나이 네온 성능 앞서”",
+      "link": "https://www.blockmedia.co.kr/archives/1183979?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798319443000
+      "ts": 1798347929000
     },
     {
-      "title": "[뉴욕 코인시황] 비트코인 5만달러 앞 주춤…현물 매수세 부진",
-      "link": "https://www.blockmedia.co.kr/archives/1183950?utm_source=general&utm_medium=rss",
+      "title": "한은, 내년 예금토큰 실거래 50만명으로 확대…AI 사이버공격 대응도 강화",
+      "link": "https://www.blockmedia.co.kr/archives/1183976?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798318223000
+      "ts": 1798345815000
     },
     {
-      "title": "비트코인 19%↓·하이퍼리퀴드 11%↑…내년 호재 5가지",
-      "link": "https://www.blockmedia.co.kr/archives/1183948?utm_source=general&utm_medium=rss",
+      "title": "비트코인, 상승 사이클 복귀냐 얼음처럼 녹느냐",
+      "link": "https://www.blockmedia.co.kr/archives/1183971?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798316105000
+      "ts": 1798341473000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
