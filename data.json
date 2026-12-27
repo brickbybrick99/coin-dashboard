@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:18:42.894Z",
+  "updated": "2026-12-27T23:03:27.161Z",
   "fng": {
     "value": 16,
     "label": "Extreme Fear",
@@ -32,6 +32,12 @@
     }
   },
   "news": [
+    {
+      "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798412252000
+    },
     {
       "title": "토스, 해킹 당했다…임직원 개인정보 유출",
       "link": "https://www.blockmedia.co.kr/archives/1184014?utm_source=general&utm_medium=rss",
@@ -73,12 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798353033000
-    },
-    {
-      "title": "비트코인 고래, 한 달 새 이더리움 19만개로 갈아타…83% 예치",
-      "link": "https://www.blockmedia.co.kr/archives/1183986?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798351217000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
