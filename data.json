@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-27T23:03:27.161Z",
+  "updated": "2026-12-28T02:49:47.685Z",
   "fng": {
-    "value": 16,
+    "value": 13,
     "label": "Extreme Fear",
-    "ts": 1798329600000,
-    "prev": 15
+    "ts": 1798416000000,
+    "prev": 16
   },
   "nasdaq": {
-    "price": 28246.5,
-    "chg": 0.24
+    "price": 28139,
+    "chg": -0.14
   },
   "kospi": {
-    "close": 5246.43,
-    "chg": 1.8,
-    "date": "12/24 마감"
+    "close": 5186.62,
+    "chg": 0.7,
+    "date": "12/28 마감"
   },
-  "altseason": 43,
+  "altseason": 39,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,30 @@
     }
   },
   "news": [
+    {
+      "title": "비트코인 채굴 난이도 17년 만에 첫 연간 하락⋯채굴업체들 AI로 사업 전환 영향 (종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1184089?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798425936000
+    },
+    {
+      "title": "바이낸스 내 이더리움 비중 10개월 만 최고 수준…한 달 새 21.6%↑",
+      "link": "https://www.blockmedia.co.kr/archives/1184080?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798425041000
+    },
+    {
+      "title": "팩트블록·ADI 재단, 한국-UAE 디지털 금융 협력…스테이블코인 결제·RWA 사업 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1184072?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798423205000
+    },
+    {
+      "title": "비트코인 49K선 등락, 반도체 관련주 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1184061?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798418903000
+    },
     {
       "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
       "link": "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss",
@@ -55,30 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1184004?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798360259000
-    },
-    {
-      "title": "내년 디지털자산 거래정보 교환 본격화…OKX 창업자 “과세 투명성 높아질 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1183999?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798358407000
-    },
-    {
-      "title": "엔비디아, 내년 고대역폭메모리 수요 비중 43%로 하락 전망",
-      "link": "https://www.blockmedia.co.kr/archives/1183995?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798356638000
-    },
-    {
-      "title": "‘빅쇼트’ 버리 “닷컴버블 붕괴 재현 땐 주도주보다 하락주가 유리”",
-      "link": "https://www.blockmedia.co.kr/archives/1183992?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798354808000
-    },
-    {
-      "title": "부테린 “초인공지능 위험 줄이려면 AI 개발 속도 조절해야”",
-      "link": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798353033000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
