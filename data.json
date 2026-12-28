@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:49:47.685Z",
+  "updated": "2026-12-28T10:38:06.776Z",
   "fng": {
     "value": 13,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 16
   },
   "nasdaq": {
-    "price": 28139,
-    "chg": -0.14
+    "price": 27989.5,
+    "chg": 0.63
   },
   "kospi": {
-    "close": 5186.62,
-    "chg": 0.7,
+    "close": 5139.09,
+    "chg": -0.22,
     "date": "12/28 마감"
   },
   "altseason": 39,
@@ -33,52 +33,64 @@
   },
   "news": [
     {
-      "title": "비트코인 채굴 난이도 17년 만에 첫 연간 하락⋯채굴업체들 AI로 사업 전환 영향 (종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1184089?utm_source=general&utm_medium=rss",
+      "title": "테라·루나 피해금 분배 또 미뤄지나⋯ 청산관리인, 법인 해산 연장 요청",
+      "link": "https://www.blockmedia.co.kr/archives/1184128?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798425936000
+      "ts": 1798453829000
     },
     {
-      "title": "바이낸스 내 이더리움 비중 10개월 만 최고 수준…한 달 새 21.6%↑",
-      "link": "https://www.blockmedia.co.kr/archives/1184080?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798425041000
+      "title": "UAE ‘spy sheikh’ walks away from Trump crypto project",
+      "link": "https://coingeek.com/uae-spy-sheikh-walks-away-from-trump-crypto-project/",
+      "source": "Coingeek",
+      "ts": 1798452000000
     },
     {
-      "title": "팩트블록·ADI 재단, 한국-UAE 디지털 금융 협력…스테이블코인 결제·RWA 사업 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1184072?utm_source=general&utm_medium=rss",
+      "title": "[퇴근길시황] 반도체주 급락에 코스피 2%↓…비트코인 47K 후퇴 속 쿠바 공습 변수",
+      "link": "https://www.blockmedia.co.kr/archives/1184231?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798423205000
+      "ts": 1798448776000
     },
     {
-      "title": "비트코인 49K선 등락, 반도체 관련주 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1184061?utm_source=general&utm_medium=rss",
+      "title": "트럼프 쿠바 기습 공격에 불확실성 확대…비트코인·증시 ‘확전 리스크’",
+      "link": "https://www.blockmedia.co.kr/archives/1184214?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798418903000
+      "ts": 1798446384000
     },
     {
-      "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798412252000
+      "title": "Agentic commerce: Will bots transact on-chain in 2027?",
+      "link": "https://coingeek.com/agentic-commerce-will-bots-transact-on-chain-in-2027/",
+      "source": "Coingeek",
+      "ts": 1798444800000
     },
     {
-      "title": "토스, 해킹 당했다…임직원 개인정보 유출",
-      "link": "https://www.blockmedia.co.kr/archives/1184014?utm_source=general&utm_medium=rss",
+      "title": "트럼프, 결국 쿠바 때렸다…“미군 정밀타격→공격용 무기 모두 파괴” [종합]",
+      "link": "https://www.blockmedia.co.kr/archives/1184207?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798368813000
+      "ts": 1798444281000
     },
     {
-      "title": "XRP 강제 소각 69% 찬성, 갈링하우스 과거 인터뷰 소환",
-      "link": "https://www.blockmedia.co.kr/archives/1184011?utm_source=general&utm_medium=rss",
+      "title": "트럼프 “미군, 쿠바 정밀 타격”…하바나 군사시설 파괴 주장",
+      "link": "https://www.blockmedia.co.kr/archives/1184196?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798367318000
+      "ts": 1798442453000
     },
     {
-      "title": "바이낸스 허이 “타인 계정 사용·KYC 정보 매매 시 영구 차단”",
-      "link": "https://www.blockmedia.co.kr/archives/1184004?utm_source=general&utm_medium=rss",
+      "title": "수이 기반 디앱 줄줄이 사업 철수⋯예치자산 94% 급감 ‘터보스’ 문 닫는다",
+      "link": "https://www.blockmedia.co.kr/archives/1184133?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798360259000
+      "ts": 1798441206000
+    },
+    {
+      "title": "대출 갚으려 이더리움 대량 매도한 고래, 1800만달러 ‘폭풍 매수’",
+      "link": "https://www.blockmedia.co.kr/archives/1184145?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798437655000
+    },
+    {
+      "title": "[2026 결산] 비트코인 15만~25만달러 전망 줄줄이 빗나가⋯주요 리서치 성적표는",
+      "link": "https://www.blockmedia.co.kr/archives/1184118?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798437601000
     },
     {
       "title": "Tokenization’s breakout year? RWA milestones of 2026",
@@ -115,18 +127,6 @@
       "link": "https://coingeek.com/ai-in-asean-lessons-from-2026-on-the-future-of-work/",
       "source": "Coingeek",
       "ts": 1798012800000
-    },
-    {
-      "title": "Crypto hacks hit record $9.62B in 2026: CertiK",
-      "link": "https://coingeek.com/crypto-hacks-hit-record-9-62b-in-2026-certik/",
-      "source": "Coingeek",
-      "ts": 1798005600000
-    },
-    {
-      "title": "SEC wants this to be the Best Crypto Christmas Ever™",
-      "link": "https://coingeek.com/sec-wants-this-to-be-the-best-crypto-christmas-ever/",
-      "source": "Coingeek",
-      "ts": 1797940800000
     }
   ]
 }
