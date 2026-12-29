@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:38:57.639Z",
+  "updated": "2026-12-29T19:07:41.399Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28087.75,
-    "chg": -0.19
+    "price": 28029.5,
+    "chg": -0.4
   },
   "kospi": {
     "close": 5238.44,
@@ -33,16 +33,58 @@
   },
   "news": [
     {
-      "title": "평단가보다 35% 낮은데…’네버 셀’ 스트래티지, 비트코인 대신 우선주 샀다",
-      "link": "https://www.blockmedia.co.kr/archives/1184535?utm_source=general&utm_medium=rss",
+      "title": "카자흐스탄, 비트코인 전략 채굴 개시…국가 비축 본격화",
+      "link": "https://www.blockmedia.co.kr/archives/1184767?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798543826000
+      "ts": 1798571117000
     },
     {
-      "title": "50조원 몰렸던 비트코인 ETF, 올해 10조원 빠졌다…출시 후 첫 연간 순유출",
-      "link": "https://www.blockmedia.co.kr/archives/1184489?utm_source=general&utm_medium=rss",
+      "title": "나스닥, 제미니 지분 95% 손실 매각…윙클보스 형제가 인수",
+      "link": "https://www.blockmedia.co.kr/archives/1184865?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798540241000
+      "ts": 1798571107000
+    },
+    {
+      "title": "브라질 거래소 또 해킹 의혹…400만달러 유출",
+      "link": "https://www.blockmedia.co.kr/archives/1184763?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798570999000
+    },
+    {
+      "title": "디지털자산 약세장에 사업 철수 잇따라…아르테미스도 합류",
+      "link": "https://www.blockmedia.co.kr/archives/1184744?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798570861000
+    },
+    {
+      "title": "클로드 ‘스파이웨어’ 논란, PC 넘어 스마트폰까지(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1184859?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798570097000
+    },
+    {
+      "title": "미 국채금리 상승에 나스닥 약세…비트코인 4.8만달러 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1184856?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798569141000
+    },
+    {
+      "title": "스페이스X, 엔비디아 반도체 특혜 논란에도 주가 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1184832?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798564542000
+    },
+    {
+      "title": "지캐시, 양자내성 기술 ‘히노키’ 공개…11% 상승해 870달러 돌파",
+      "link": "https://www.blockmedia.co.kr/archives/1184815?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798562620000
+    },
+    {
+      "title": "Why proving one fact shouldn’t expose all the rest",
+      "link": "https://coingeek.com/why-proving-one-fact-shouldnt-expose-all-the-rest/",
+      "source": "Coingeek",
+      "ts": 1798545600000
     },
     {
       "title": "US rush to clarify stablecoin rules as GENIUS deadline looms",
@@ -51,46 +93,10 @@
       "ts": 1798538400000
     },
     {
-      "title": "[퇴근길시황] 배당락 변수에도 코스피 1.93% 반등⋯비트코인 4만8000달러 회복",
-      "link": "https://www.blockmedia.co.kr/archives/1184677?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798534953000
-    },
-    {
-      "title": "서틱, 블록체인 78개 양자내성 전환 현황 공개⋯상장심사도 달라진다",
-      "link": "https://www.blockmedia.co.kr/archives/1184577?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798533050000
-    },
-    {
-      "title": "이더리움, 양자내성 합의체계 대규모 실증 돌입",
-      "link": "https://www.blockmedia.co.kr/archives/1184607?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798531217000
-    },
-    {
       "title": "What you could actually do with BSV in 2026",
       "link": "https://coingeek.com/what-you-could-actually-do-with-bsv-in-2026/",
       "source": "Coingeek",
       "ts": 1798531200000
-    },
-    {
-      "title": "미국 비트코인 ETF, 3거래일 연속 순유입…블랙록·피델리티가 쌍끌이",
-      "link": "https://www.blockmedia.co.kr/archives/1184638?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798530480000
-    },
-    {
-      "title": "[2026 결산] 입법 표류에 역대급 해킹까지…디지털자산 시장의 혹독한 한 해",
-      "link": "https://www.blockmedia.co.kr/archives/1184575?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798528847000
-    },
-    {
-      "title": "에이브, 켈프다오 해킹 수습에 4만ETH 투입…8개월 만에 부실채권 해소 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1184600?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798527655000
     },
     {
       "title": "Top 5 personal 2026 highlights: Harnessing tech for better world",
@@ -121,12 +127,6 @@
       "link": "https://coingeek.com/bitgo-scores-100m-off-galaxy-following-failed-merger-plans/",
       "source": "Coingeek",
       "ts": 1798106400000
-    },
-    {
-      "title": "iGaming 2026: AI steals the spotlight, blockchain quietly advances",
-      "link": "https://coingeek.com/igaming-2026-ai-steals-the-spotlight-blockchain-quietly-advances/",
-      "source": "Coingeek",
-      "ts": 1798099200000
     }
   ]
 }
