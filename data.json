@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:40:50.613Z",
+  "updated": "2026-12-29T11:38:57.639Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 13
   },
   "nasdaq": {
-    "price": 28237,
-    "chg": 1.52
+    "price": 28087.75,
+    "chg": -0.19
   },
   "kospi": {
-    "close": 5224.04,
-    "chg": -1.25,
+    "close": 5238.44,
+    "chg": -0.98,
     "date": "12/29 마감"
   },
   "altseason": 45,
@@ -33,52 +33,64 @@
   },
   "news": [
     {
-      "title": "코인베이스 해커, 크라켄·쿠코인도 노렸다⋯19개월간 340차례 사전 테스트",
-      "link": "https://www.blockmedia.co.kr/archives/1184531?utm_source=general&utm_medium=rss",
+      "title": "평단가보다 35% 낮은데…’네버 셀’ 스트래티지, 비트코인 대신 우선주 샀다",
+      "link": "https://www.blockmedia.co.kr/archives/1184535?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798515046000
+      "ts": 1798543826000
     },
     {
-      "title": "금도 비트코인도 안전자산 아니었다…2026년 깨진 투자 공식",
-      "link": "https://www.blockmedia.co.kr/archives/1184507?utm_source=general&utm_medium=rss",
+      "title": "50조원 몰렸던 비트코인 ETF, 올해 10조원 빠졌다…출시 후 첫 연간 순유출",
+      "link": "https://www.blockmedia.co.kr/archives/1184489?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798509674000
+      "ts": 1798540241000
     },
     {
-      "title": "[개장시황] 코스피, 저가 매수세에 1%대 반등…5200선 눈앞",
-      "link": "https://www.blockmedia.co.kr/archives/1184467?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798503271000
+      "title": "US rush to clarify stablecoin rules as GENIUS deadline looms",
+      "link": "https://coingeek.com/us-rush-to-clarify-stablecoin-rules-as-genius-deadline-looms/",
+      "source": "Coingeek",
+      "ts": 1798538400000
     },
     {
-      "title": "[코인시황] 비트코인, 美 반도체 수출 규제·쿠바 공습에 4.8만달러대로 밀려",
-      "link": "https://www.blockmedia.co.kr/archives/1184455?utm_source=general&utm_medium=rss",
+      "title": "[퇴근길시황] 배당락 변수에도 코스피 1.93% 반등⋯비트코인 4만8000달러 회복",
+      "link": "https://www.blockmedia.co.kr/archives/1184677?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798499955000
+      "ts": 1798534953000
     },
     {
-      "title": "[개장 전 시그널] SK하이닉스, 29일 무기한 선물 0.95% 상승…시초가 방향 적중률 84%",
-      "link": "https://www.blockmedia.co.kr/archives/1184438?utm_source=general&utm_medium=rss",
+      "title": "서틱, 블록체인 78개 양자내성 전환 현황 공개⋯상장심사도 달라진다",
+      "link": "https://www.blockmedia.co.kr/archives/1184577?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798498361000
+      "ts": 1798533050000
     },
     {
-      "title": "[개장 전 시그널] 삼성전자, 29일 무기한 선물 1.31% 하락…시초가 방향 적중률 86%",
-      "link": "https://www.blockmedia.co.kr/archives/1184439?utm_source=general&utm_medium=rss",
+      "title": "이더리움, 양자내성 합의체계 대규모 실증 돌입",
+      "link": "https://www.blockmedia.co.kr/archives/1184607?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798498318000
+      "ts": 1798531217000
     },
     {
-      "title": "미 SEC, 증권계좌서 비트코인·토큰화 주식 거래 확대 추진",
-      "link": "https://www.blockmedia.co.kr/archives/1184430?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798494553000
+      "title": "What you could actually do with BSV in 2026",
+      "link": "https://coingeek.com/what-you-could-actually-do-with-bsv-in-2026/",
+      "source": "Coingeek",
+      "ts": 1798531200000
     },
     {
-      "title": "[뉴욕 금·채권·달러] 美 쿠바 공습에 달러 강세…금 3600달러 하회",
-      "link": "https://www.blockmedia.co.kr/archives/1184428?utm_source=general&utm_medium=rss",
+      "title": "미국 비트코인 ETF, 3거래일 연속 순유입…블랙록·피델리티가 쌍끌이",
+      "link": "https://www.blockmedia.co.kr/archives/1184638?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798493997000
+      "ts": 1798530480000
+    },
+    {
+      "title": "[2026 결산] 입법 표류에 역대급 해킹까지…디지털자산 시장의 혹독한 한 해",
+      "link": "https://www.blockmedia.co.kr/archives/1184575?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798528847000
+    },
+    {
+      "title": "에이브, 켈프다오 해킹 수습에 4만ETH 투입…8개월 만에 부실채권 해소 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1184600?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798527655000
     },
     {
       "title": "Top 5 personal 2026 highlights: Harnessing tech for better world",
@@ -115,18 +127,6 @@
       "link": "https://coingeek.com/igaming-2026-ai-steals-the-spotlight-blockchain-quietly-advances/",
       "source": "Coingeek",
       "ts": 1798099200000
-    },
-    {
-      "title": "Fintech Connect Highlights: A shift from technology to product",
-      "link": "https://coingeek.com/fintech-connect-highlights-a-shift-from-technology-to-product-video/",
-      "source": "Coingeek",
-      "ts": 1798027200000
-    },
-    {
-      "title": "Coinbase: We got crypto all wrong but we’re totally on track now",
-      "link": "https://coingeek.com/coinbase-we-got-crypto-all-wrong-but-were-totally-on-track-now/",
-      "source": "Coingeek",
-      "ts": 1798020000000
     }
   ]
 }
