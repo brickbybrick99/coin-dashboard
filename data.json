@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-28T21:09:03.911Z",
+  "updated": "2026-12-29T03:40:50.613Z",
   "fng": {
-    "value": 13,
+    "value": 12,
     "label": "Extreme Fear",
-    "ts": 1798416000000,
-    "prev": 16
+    "ts": 1798502400000,
+    "prev": 13
   },
   "nasdaq": {
-    "price": 28204.75,
-    "chg": 1.4
+    "price": 28237,
+    "chg": 1.52
   },
   "kospi": {
-    "close": 5139.09,
-    "chg": -0.22,
-    "date": "12/28 마감"
+    "close": 5224.04,
+    "chg": -1.25,
+    "date": "12/29 마감"
   },
-  "altseason": 37,
+  "altseason": 45,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "[뉴욕 코인시황/마감] 美 쿠바 공습에 비트코인 4만8500달러대…XRP 5.56%↓",
-      "link": "https://www.blockmedia.co.kr/archives/1184420?utm_source=general&utm_medium=rss",
+      "title": "코인베이스 해커, 크라켄·쿠코인도 노렸다⋯19개월간 340차례 사전 테스트",
+      "link": "https://www.blockmedia.co.kr/archives/1184531?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798490954000
+      "ts": 1798515046000
     },
     {
-      "title": "미 AI 반도체 규제에 중 보복 예고…희토류·AI 부품 정조준(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1184411?utm_source=general&utm_medium=rss",
+      "title": "금도 비트코인도 안전자산 아니었다…2026년 깨진 투자 공식",
+      "link": "https://www.blockmedia.co.kr/archives/1184507?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798485810000
+      "ts": 1798509674000
     },
     {
-      "title": "잭엑스비티, 기업 협박 해킹조직 추적…피해액 1억달러",
-      "link": "https://www.blockmedia.co.kr/archives/1184401?utm_source=general&utm_medium=rss",
+      "title": "[개장시황] 코스피, 저가 매수세에 1%대 반등…5200선 눈앞",
+      "link": "https://www.blockmedia.co.kr/archives/1184467?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798485468000
+      "ts": 1798503271000
     },
     {
-      "title": "비트코인 양자 논쟁…‘사토시 후보’ 13년 전 경고 재조명",
-      "link": "https://www.blockmedia.co.kr/archives/1184388?utm_source=general&utm_medium=rss",
+      "title": "[코인시황] 비트코인, 美 반도체 수출 규제·쿠바 공습에 4.8만달러대로 밀려",
+      "link": "https://www.blockmedia.co.kr/archives/1184455?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798485302000
+      "ts": 1798499955000
     },
     {
-      "title": "트럼프, 쿠바 공습 배경은…67년 공산정권 교체 겨냥",
-      "link": "https://www.blockmedia.co.kr/archives/1184383?utm_source=general&utm_medium=rss",
+      "title": "[개장 전 시그널] SK하이닉스, 29일 무기한 선물 0.95% 상승…시초가 방향 적중률 84%",
+      "link": "https://www.blockmedia.co.kr/archives/1184438?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798485127000
+      "ts": 1798498361000
     },
     {
-      "title": "중국 대형은행, AI 해킹에 내년 보안 예산 최대 15%↑-로이터",
-      "link": "https://www.blockmedia.co.kr/archives/1184365?utm_source=general&utm_medium=rss",
+      "title": "[개장 전 시그널] 삼성전자, 29일 무기한 선물 1.31% 하락…시초가 방향 적중률 86%",
+      "link": "https://www.blockmedia.co.kr/archives/1184439?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798485040000
+      "ts": 1798498318000
     },
     {
-      "title": "베트남, 첫 코인거래소 인가…무허가 거래 6개월 뒤 처벌",
-      "link": "https://www.blockmedia.co.kr/archives/1184352?utm_source=general&utm_medium=rss",
+      "title": "미 SEC, 증권계좌서 비트코인·토큰화 주식 거래 확대 추진",
+      "link": "https://www.blockmedia.co.kr/archives/1184430?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798484879000
+      "ts": 1798494553000
     },
     {
-      "title": "저스틴 선 부친, 트론 지분 2.23억달러 매각…경영권 유지",
-      "link": "https://www.blockmedia.co.kr/archives/1184337?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 금·채권·달러] 美 쿠바 공습에 달러 강세…금 3600달러 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1184428?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798484742000
+      "ts": 1798493997000
     },
     {
       "title": "Top 5 personal 2026 highlights: Harnessing tech for better world",
