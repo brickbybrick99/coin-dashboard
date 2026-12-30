@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29T19:07:41.399Z",
+  "updated": "2026-12-30T00:32:29.807Z",
   "fng": {
-    "value": 12,
+    "value": 10,
     "label": "Extreme Fear",
-    "ts": 1798502400000,
-    "prev": 13
+    "ts": 1798588800000,
+    "prev": 12
   },
   "nasdaq": {
-    "price": 28029.5,
-    "chg": -0.4
+    "price": 27996.25,
+    "chg": -0.52
   },
   "kospi": {
-    "close": 5238.44,
-    "chg": -0.98,
-    "date": "12/29 마감"
+    "close": 5150,
+    "chg": -0.45,
+    "date": "12/30 마감"
   },
   "altseason": 45,
   "rates": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "카자흐스탄, 비트코인 전략 채굴 개시…국가 비축 본격화",
-      "link": "https://www.blockmedia.co.kr/archives/1184767?utm_source=general&utm_medium=rss",
+      "title": "[개장시황] 폐장일 코스피, 美 반도체주 약세에 5200선 내줘…하이닉스 3%대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1184922?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798571117000
+      "ts": 1798589505000
     },
     {
-      "title": "나스닥, 제미니 지분 95% 손실 매각…윙클보스 형제가 인수",
-      "link": "https://www.blockmedia.co.kr/archives/1184865?utm_source=general&utm_medium=rss",
+      "title": "[코인시황] 비트코인, 美 국채금리 급등에 4.8만달러대 약세…추가 하락 가능성도",
+      "link": "https://www.blockmedia.co.kr/archives/1184910?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798571107000
+      "ts": 1798586310000
     },
     {
-      "title": "브라질 거래소 또 해킹 의혹…400만달러 유출",
-      "link": "https://www.blockmedia.co.kr/archives/1184763?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 금·채권·달러] 미 국채금리 5.1% 상승…강달러에도 달러·원 1331원대",
+      "link": "https://www.blockmedia.co.kr/archives/1184898?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798570999000
+      "ts": 1798581346000
     },
     {
-      "title": "디지털자산 약세장에 사업 철수 잇따라…아르테미스도 합류",
-      "link": "https://www.blockmedia.co.kr/archives/1184744?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕증시 마감] 기술주 부진에 나스닥 0.61%↓…산타랠리 기대 약화",
+      "link": "https://www.blockmedia.co.kr/archives/1184893?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798570861000
+      "ts": 1798578911000
     },
     {
-      "title": "클로드 ‘스파이웨어’ 논란, PC 넘어 스마트폰까지(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1184859?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 코인시황/마감] 미 국채금리 상승에…비트코인 1.4%↓·4만7000달러대",
+      "link": "https://www.blockmedia.co.kr/archives/1184888?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798570097000
+      "ts": 1798577985000
     },
     {
-      "title": "미 국채금리 상승에 나스닥 약세…비트코인 4.8만달러 하회",
-      "link": "https://www.blockmedia.co.kr/archives/1184856?utm_source=general&utm_medium=rss",
+      "title": "젠슨 황 리스크에 엔비디아 지배력 약화…구글·AMD 부상",
+      "link": "https://www.blockmedia.co.kr/archives/1184877?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798569141000
+      "ts": 1798575861000
     },
     {
-      "title": "스페이스X, 엔비디아 반도체 특혜 논란에도 주가 상승",
-      "link": "https://www.blockmedia.co.kr/archives/1184832?utm_source=general&utm_medium=rss",
+      "title": "미 법원, 코인베이스·칼시 주식 무기한선물 제동",
+      "link": "https://www.blockmedia.co.kr/archives/1184873?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798564542000
+      "ts": 1798573309000
     },
     {
-      "title": "지캐시, 양자내성 기술 ‘히노키’ 공개…11% 상승해 870달러 돌파",
-      "link": "https://www.blockmedia.co.kr/archives/1184815?utm_source=general&utm_medium=rss",
+      "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
+      "link": "https://www.blockmedia.co.kr/archives/1184869?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798562620000
+      "ts": 1798572300000
     },
     {
       "title": "Why proving one fact shouldn’t expose all the rest",
