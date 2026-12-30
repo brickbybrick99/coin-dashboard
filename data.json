@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:16:12.845Z",
+  "updated": "2026-12-30T15:23:07.957Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,8 +7,8 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 28100.25,
-    "chg": -0.15
+    "price": 28076.75,
+    "chg": -0.23
   },
   "kospi": {
     "close": 5177.8,
@@ -33,52 +33,64 @@
   },
   "news": [
     {
-      "title": "[마감시황] 코스피, 5100선에서 한 해 마무리…삼전·닉스 2%대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1185166?utm_source=general&utm_medium=rss",
+      "title": "[속보] 비트코인 4만9000달러대 회복",
+      "link": "https://www.blockmedia.co.kr/archives/1185304?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798612851000
+      "ts": 1798642609000
     },
     {
-      "title": "이더리움, 내달 7일부터 슬래싱 일시 중단…AI발 대규모 검증자 공격 차단",
-      "link": "https://www.blockmedia.co.kr/archives/1185109?utm_source=general&utm_medium=rss",
+      "title": "올해 디지털자산 해킹 90억달러…북한 70억달러 탈취",
+      "link": "https://www.blockmedia.co.kr/archives/1185287?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798610425000
+      "ts": 1798639000000
     },
     {
-      "title": "유에스디에이아이, 1억1300만달러 GPU 담보대출 에스크로 예치⋯기관 대출기관 2곳 추가 참여",
-      "link": "https://www.blockmedia.co.kr/archives/1185123?utm_source=general&utm_medium=rss",
+      "title": "150달러 채굴기로 비트코인 ‘잭팟’…1만8000년 확률 뚫었다",
+      "link": "https://www.blockmedia.co.kr/archives/1185283?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798609241000
+      "ts": 1798638216000
     },
     {
-      "title": "두나무, 네이버와 기업결합 불허에 장중 한때 30% 급락…관련주도 약세",
-      "link": "https://www.blockmedia.co.kr/archives/1185120?utm_source=general&utm_medium=rss",
+      "title": "지캐시, ETF·양자 보안 호재에 16% 급등…1000달러 눈앞(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1185278?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798608759000
+      "ts": 1798637321000
     },
     {
-      "title": "미국 상원 은행위에 엘사예드 합류⋯’크립토 회의론자’ 브라운도 복귀",
-      "link": "https://www.blockmedia.co.kr/archives/1185098?utm_source=general&utm_medium=rss",
+      "title": "EU, 세금정보 미제출 시 디지털자산 거래·출금 제한",
+      "link": "https://www.blockmedia.co.kr/archives/1185274?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798606814000
+      "ts": 1798636124000
     },
     {
-      "title": "트럼프 글 17초 먼저 보는 데 월 1억…美 법원 “위헌 소지” 판단",
-      "link": "https://www.blockmedia.co.kr/archives/1185050?utm_source=general&utm_medium=rss",
+      "title": "바이낸스 월간 비트코인 유입량, 13개월 만 최대…매도 압력 높아지나",
+      "link": "https://www.blockmedia.co.kr/archives/1185165?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798606334000
+      "ts": 1798633847000
     },
     {
-      "title": "두나무·네이버, 기업결합 불허에 주식교환 계약 다시 논의한다",
-      "link": "https://www.blockmedia.co.kr/archives/1185091?utm_source=general&utm_medium=rss",
+      "title": "“매수세 식었나” 코인베이스 비트코인 프리미엄 98일째…역대 최장 기록",
+      "link": "https://www.blockmedia.co.kr/archives/1185112?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798605328000
+      "ts": 1798630209000
     },
     {
-      "title": "코인베이스, 크리스마스 해킹 피해액 8750만달러 공식 발표",
-      "link": "https://www.blockmedia.co.kr/archives/1185090?utm_source=general&utm_medium=rss",
+      "title": "비트코인 급등락은 월가에 달렸다?…블랙록 ETF 옵션, 거래소 4곳 맞먹어",
+      "link": "https://www.blockmedia.co.kr/archives/1185061?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798605050000
+      "ts": 1798626657000
+    },
+    {
+      "title": "Reputation overtakes identity as new test of trust",
+      "link": "https://coingeek.com/reputation-overtakes-identity-as-new-test-of-trust/",
+      "source": "Coingeek",
+      "ts": 1798624800000
+    },
+    {
+      "title": "The year in clicks: CoinGeek’s 2026 rewind",
+      "link": "https://coingeek.com/the-year-in-clicks-coingeeks-2026-rewind/",
+      "source": "Coingeek",
+      "ts": 1798617600000
     },
     {
       "title": "Why proving one fact shouldn’t expose all the rest",
@@ -115,18 +127,6 @@
       "link": "https://coingeek.com/agentic-commerce-will-bots-transact-on-chain-in-2027/",
       "source": "Coingeek",
       "ts": 1798444800000
-    },
-    {
-      "title": "Tokenization’s breakout year? RWA milestones of 2026",
-      "link": "https://coingeek.com/tokenization-breakout-year-rwa-milestones-of-2026/",
-      "source": "Coingeek",
-      "ts": 1798113600000
-    },
-    {
-      "title": "BitGo scores $100M off Galaxy following failed merger plans",
-      "link": "https://coingeek.com/bitgo-scores-100m-off-galaxy-following-failed-merger-plans/",
-      "source": "Coingeek",
-      "ts": 1798106400000
     }
   ]
 }
