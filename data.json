@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:32:29.807Z",
+  "updated": "2026-12-30T07:16:12.845Z",
   "fng": {
     "value": 10,
     "label": "Extreme Fear",
@@ -7,12 +7,12 @@
     "prev": 12
   },
   "nasdaq": {
-    "price": 27996.25,
-    "chg": -0.52
+    "price": 28100.25,
+    "chg": -0.15
   },
   "kospi": {
-    "close": 5150,
-    "chg": -0.45,
+    "close": 5177.8,
+    "chg": 0.08,
     "date": "12/30 마감"
   },
   "altseason": 45,
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "[개장시황] 폐장일 코스피, 美 반도체주 약세에 5200선 내줘…하이닉스 3%대 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1184922?utm_source=general&utm_medium=rss",
+      "title": "[마감시황] 코스피, 5100선에서 한 해 마무리…삼전·닉스 2%대 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1185166?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798589505000
+      "ts": 1798612851000
     },
     {
-      "title": "[코인시황] 비트코인, 美 국채금리 급등에 4.8만달러대 약세…추가 하락 가능성도",
-      "link": "https://www.blockmedia.co.kr/archives/1184910?utm_source=general&utm_medium=rss",
+      "title": "이더리움, 내달 7일부터 슬래싱 일시 중단…AI발 대규모 검증자 공격 차단",
+      "link": "https://www.blockmedia.co.kr/archives/1185109?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798586310000
+      "ts": 1798610425000
     },
     {
-      "title": "[뉴욕 금·채권·달러] 미 국채금리 5.1% 상승…강달러에도 달러·원 1331원대",
-      "link": "https://www.blockmedia.co.kr/archives/1184898?utm_source=general&utm_medium=rss",
+      "title": "유에스디에이아이, 1억1300만달러 GPU 담보대출 에스크로 예치⋯기관 대출기관 2곳 추가 참여",
+      "link": "https://www.blockmedia.co.kr/archives/1185123?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798581346000
+      "ts": 1798609241000
     },
     {
-      "title": "[뉴욕증시 마감] 기술주 부진에 나스닥 0.61%↓…산타랠리 기대 약화",
-      "link": "https://www.blockmedia.co.kr/archives/1184893?utm_source=general&utm_medium=rss",
+      "title": "두나무, 네이버와 기업결합 불허에 장중 한때 30% 급락…관련주도 약세",
+      "link": "https://www.blockmedia.co.kr/archives/1185120?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798578911000
+      "ts": 1798608759000
     },
     {
-      "title": "[뉴욕 코인시황/마감] 미 국채금리 상승에…비트코인 1.4%↓·4만7000달러대",
-      "link": "https://www.blockmedia.co.kr/archives/1184888?utm_source=general&utm_medium=rss",
+      "title": "미국 상원 은행위에 엘사예드 합류⋯’크립토 회의론자’ 브라운도 복귀",
+      "link": "https://www.blockmedia.co.kr/archives/1185098?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798577985000
+      "ts": 1798606814000
     },
     {
-      "title": "젠슨 황 리스크에 엔비디아 지배력 약화…구글·AMD 부상",
-      "link": "https://www.blockmedia.co.kr/archives/1184877?utm_source=general&utm_medium=rss",
+      "title": "트럼프 글 17초 먼저 보는 데 월 1억…美 법원 “위헌 소지” 판단",
+      "link": "https://www.blockmedia.co.kr/archives/1185050?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798575861000
+      "ts": 1798606334000
     },
     {
-      "title": "미 법원, 코인베이스·칼시 주식 무기한선물 제동",
-      "link": "https://www.blockmedia.co.kr/archives/1184873?utm_source=general&utm_medium=rss",
+      "title": "두나무·네이버, 기업결합 불허에 주식교환 계약 다시 논의한다",
+      "link": "https://www.blockmedia.co.kr/archives/1185091?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798573309000
+      "ts": 1798605328000
     },
     {
-      "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
-      "link": "https://www.blockmedia.co.kr/archives/1184869?utm_source=general&utm_medium=rss",
+      "title": "코인베이스, 크리스마스 해킹 피해액 8750만달러 공식 발표",
+      "link": "https://www.blockmedia.co.kr/archives/1185090?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798572300000
+      "ts": 1798605050000
     },
     {
       "title": "Why proving one fact shouldn’t expose all the rest",
