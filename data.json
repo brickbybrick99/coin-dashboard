@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:54:05.330Z",
+  "updated": "2026-12-31T22:25:50.632Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 10
   },
   "nasdaq": {
-    "price": 27434.25,
-    "chg": -2.66
+    "price": 27471,
+    "chg": -2.53
   },
   "kospi": {
     "close": 5177.8,
     "chg": 0.08,
     "date": "12/30 마감"
   },
-  "altseason": 41,
+  "altseason": 39,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,22 +33,52 @@
   },
   "news": [
     {
-      "title": "비트코인 5만달러 회복에도 활성 주소 8년 만에 최저",
-      "link": "https://www.blockmedia.co.kr/archives/1185731?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승",
+      "link": "https://www.blockmedia.co.kr/archives/1185852?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798726154000
+      "ts": 1798753894000
     },
     {
-      "title": "비트코인, 미 이란 공습 검토에도 5만달러선 유지(종합)",
-      "link": "https://www.blockmedia.co.kr/archives/1185724?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1185845?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798725477000
+      "ts": 1798751585000
     },
     {
-      "title": "비트코인 거래 순서 따라 양도차익 ‘4배’ 차이",
-      "link": "https://www.blockmedia.co.kr/archives/1185720?utm_source=general&utm_medium=rss",
+      "title": "[뉴욕 코인시황/마감] 비트코인 5만달러 돌파 후 반락…양자 대책에 숏스퀴즈",
+      "link": "https://www.blockmedia.co.kr/archives/1185842?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798724479000
+      "ts": 1798751199000
+    },
+    {
+      "title": "미 FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인",
+      "link": "https://www.blockmedia.co.kr/archives/1185835?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798748558000
+    },
+    {
+      "title": "2027 디지털자산 업계 5대 과제…실생활 활용·양자 보안 강화",
+      "link": "https://www.blockmedia.co.kr/archives/1185830?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798747771000
+    },
+    {
+      "title": "앤트로픽, 상장 28일 만에 37%↑…미 대형 IPO 최고 기록",
+      "link": "https://www.blockmedia.co.kr/archives/1185828?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798745921000
+    },
+    {
+      "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
+      "link": "https://www.blockmedia.co.kr/archives/1185818?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798744926000
+    },
+    {
+      "title": "미국, 이란 연계 4억7500만달러 압류…테러 피해자 보상",
+      "link": "https://www.blockmedia.co.kr/archives/1185824?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798744888000
     },
     {
       "title": "Doom or boom: An open letter to Deneen, Tang and Weyl",
@@ -57,40 +87,10 @@
       "ts": 1798722798000
     },
     {
-      "title": "2026년 디지털자산 승자는 ‘바이백·프라이버시’⋯펀더멘털이 갈랐다",
-      "link": "https://www.blockmedia.co.kr/archives/1185499?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798720200000
-    },
-    {
       "title": "Coinbase suffers $87 million hack, court quashes stock perps product",
       "link": "https://coingeek.com/coinbase-suffers-87-million-hack-court-quashes-stock-perps-product/",
       "source": "Coingeek",
       "ts": 1798719430000
-    },
-    {
-      "title": "비트코인, 올해는 진짜 바닥?⋯크립토퀀트 “내년 최대 9만9000달러 전망”",
-      "link": "https://www.blockmedia.co.kr/archives/1185491?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798716649000
-    },
-    {
-      "title": "미국 신규 알트코인 ETF도 ‘양극화’⋯지캐시 한 종목이 92% 독식",
-      "link": "https://www.blockmedia.co.kr/archives/1185536?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798713056000
-    },
-    {
-      "title": "[퇴근길시황] 롤러코스터 같았던 2026년…코스피 23% 상승, 비트코인 42% 하락",
-      "link": "https://www.blockmedia.co.kr/archives/1185657?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798709290000
-    },
-    {
-      "title": "비트코인 1만2888개 움직였다…캄보디아서 붙잡힌 25세 남성 정체",
-      "link": "https://www.blockmedia.co.kr/archives/1185621?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798705834000
     },
     {
       "title": "Reputation overtakes identity as new test of trust",
