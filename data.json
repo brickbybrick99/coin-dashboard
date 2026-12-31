@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-30T21:31:35.317Z",
+  "updated": "2026-12-31T01:55:52.990Z",
   "fng": {
-    "value": 10,
+    "value": 19,
     "label": "Extreme Fear",
-    "ts": 1798588800000,
-    "prev": 12
+    "ts": 1798675200000,
+    "prev": 10
   },
   "nasdaq": {
-    "price": 27793,
-    "chg": -1.24
+    "price": 27825.5,
+    "chg": -1.13
   },
   "kospi": {
     "close": 5177.8,
     "chg": 0.08,
     "date": "12/30 마감"
   },
-  "altseason": 45,
+  "altseason": 41,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,30 @@
     }
   },
   "news": [
+    {
+      "title": "비탈릭 “지갑 주소 그대로 양자내성 전환”…이더리움, 검증자부터 암호체계 바꾼다",
+      "link": "https://www.blockmedia.co.kr/archives/1185493?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798681508000
+    },
+    {
+      "title": "[코인시황] 비트코인, 美 연준 매파 기조에도 반등…5만달러 근접",
+      "link": "https://www.blockmedia.co.kr/archives/1185446?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798673343000
+    },
+    {
+      "title": "[뉴욕 금·채권·달러] 연준 추가 인상 시사…달러 22개월 최고·금 5주 최저",
+      "link": "https://www.blockmedia.co.kr/archives/1185430?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798667431000
+    },
+    {
+      "title": "[뉴욕증시 마감] 연준 긴축 경고에 나스닥 0.83%↓…다우 5만선 하회",
+      "link": "https://www.blockmedia.co.kr/archives/1185424?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798666851000
+    },
     {
       "title": "[뉴욕 코인시황/마감] 연준 추가 긴축 신호에도 비트코인 반등…지캐시 12%↑",
       "link": "https://www.blockmedia.co.kr/archives/1185417?utm_source=general&utm_medium=rss",
@@ -55,30 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1185384?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798658246000
-    },
-    {
-      "title": "[연준 의사록] 미 연준 추가 긴축 시사…다우 5만 하회·비트코인 4.8만달러",
-      "link": "https://www.blockmedia.co.kr/archives/1185397?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798658144000
-    },
-    {
-      "title": "하이퍼리퀴드 고래, 비트코인 매수 포지션 6500만달러로 확대",
-      "link": "https://www.blockmedia.co.kr/archives/1185381?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798658128000
-    },
-    {
-      "title": "스페이스X, 그록에 클로드 무단 학습…적발 후 중단",
-      "link": "https://www.blockmedia.co.kr/archives/1185359?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798657945000
-    },
-    {
-      "title": "규제자냐 응원단장이냐…미 CFTC, 예측시장 옹호 논란",
-      "link": "https://www.blockmedia.co.kr/archives/1185373?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798657944000
     },
     {
       "title": "Reputation overtakes identity as new test of trust",
