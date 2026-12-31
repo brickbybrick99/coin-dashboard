@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:55:52.990Z",
+  "updated": "2026-12-31T08:50:14.046Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 10
   },
   "nasdaq": {
-    "price": 27825.5,
-    "chg": -1.13
+    "price": 27709.25,
+    "chg": -1.69
   },
   "kospi": {
     "close": 5177.8,
     "chg": 0.08,
     "date": "12/30 마감"
   },
-  "altseason": 41,
+  "altseason": 43,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "비탈릭 “지갑 주소 그대로 양자내성 전환”…이더리움, 검증자부터 암호체계 바꾼다",
-      "link": "https://www.blockmedia.co.kr/archives/1185493?utm_source=general&utm_medium=rss",
+      "title": "비트코인 1만2888개 움직였다…캄보디아서 붙잡힌 25세 남성 정체",
+      "link": "https://www.blockmedia.co.kr/archives/1185621?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798681508000
+      "ts": 1798705834000
     },
     {
-      "title": "[코인시황] 비트코인, 美 연준 매파 기조에도 반등…5만달러 근접",
-      "link": "https://www.blockmedia.co.kr/archives/1185446?utm_source=general&utm_medium=rss",
+      "title": "비트코인, 선물 매수세 부진 속 4만~5만달러대 ‘버티기’…과거와 차이점은",
+      "link": "https://www.blockmedia.co.kr/archives/1185608?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798673343000
+      "ts": 1798704038000
     },
     {
-      "title": "[뉴욕 금·채권·달러] 연준 추가 인상 시사…달러 22개월 최고·금 5주 최저",
-      "link": "https://www.blockmedia.co.kr/archives/1185430?utm_source=general&utm_medium=rss",
+      "title": "24억원 오송금에 ‘덜미’⋯비텐서 해커, 신퓨처스 사건 해커와 동일인 의혹",
+      "link": "https://www.blockmedia.co.kr/archives/1185592?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798667431000
+      "ts": 1798702231000
     },
     {
-      "title": "[뉴욕증시 마감] 연준 긴축 경고에 나스닥 0.83%↓…다우 5만선 하회",
-      "link": "https://www.blockmedia.co.kr/archives/1185424?utm_source=general&utm_medium=rss",
+      "title": "기관 자금 돌아왔다…비트코인·이더리움 ETF 나란히 ‘순유입’",
+      "link": "https://www.blockmedia.co.kr/archives/1185603?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798666851000
+      "ts": 1798700425000
     },
     {
-      "title": "[뉴욕 코인시황/마감] 연준 추가 긴축 신호에도 비트코인 반등…지캐시 12%↑",
-      "link": "https://www.blockmedia.co.kr/archives/1185417?utm_source=general&utm_medium=rss",
+      "title": "“세계 경제, 내년 온체인으로 이동⋯비트코인은 단순 투자자산 아냐”",
+      "link": "https://www.blockmedia.co.kr/archives/1185581?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798663567000
+      "ts": 1798698648000
     },
     {
-      "title": "익명의 깃허브 이용자, 60년 수학 난제 해결 주장…클로드 활용설",
-      "link": "https://www.blockmedia.co.kr/archives/1185405?utm_source=general&utm_medium=rss",
+      "title": "이란, 거래소 허가제 도입…디지털자산 규제 권한 중앙은행에 일임",
+      "link": "https://www.blockmedia.co.kr/archives/1185565?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798660056000
+      "ts": 1798696815000
     },
     {
-      "title": "트럼프 대통령, 전쟁·암살 베팅 금지법 서명",
-      "link": "https://www.blockmedia.co.kr/archives/1185401?utm_source=general&utm_medium=rss",
+      "title": "지캐시 공동창업자 벤사손 “지캐시 기존 암호체계 언제든 뚫릴 수 있어”",
+      "link": "https://www.blockmedia.co.kr/archives/1185560?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798658655000
+      "ts": 1798694420000
     },
     {
-      "title": "미 뉴욕주, 스테이블코인 규제 정비…지니어스법 시행 대비",
-      "link": "https://www.blockmedia.co.kr/archives/1185384?utm_source=general&utm_medium=rss",
+      "title": "[양자내성 전쟁⑤] 美 정부, 양자내성 전환 2차 권고…비트코인은 이견 좁히고 이더리움은 일정 재편",
+      "link": "https://www.blockmedia.co.kr/archives/1185506?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798658246000
+      "ts": 1798693249000
     },
     {
       "title": "Reputation overtakes identity as new test of trust",
