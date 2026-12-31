@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:50:14.046Z",
+  "updated": "2026-12-31T16:54:05.330Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -7,15 +7,15 @@
     "prev": 10
   },
   "nasdaq": {
-    "price": 27709.25,
-    "chg": -1.69
+    "price": 27434.25,
+    "chg": -2.66
   },
   "kospi": {
     "close": 5177.8,
     "chg": 0.08,
     "date": "12/30 마감"
   },
-  "altseason": 43,
+  "altseason": 41,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -33,52 +33,64 @@
   },
   "news": [
     {
+      "title": "비트코인 5만달러 회복에도 활성 주소 8년 만에 최저",
+      "link": "https://www.blockmedia.co.kr/archives/1185731?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798726154000
+    },
+    {
+      "title": "비트코인, 미 이란 공습 검토에도 5만달러선 유지(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1185724?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798725477000
+    },
+    {
+      "title": "비트코인 거래 순서 따라 양도차익 ‘4배’ 차이",
+      "link": "https://www.blockmedia.co.kr/archives/1185720?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798724479000
+    },
+    {
+      "title": "Doom or boom: An open letter to Deneen, Tang and Weyl",
+      "link": "https://coingeek.com/doom-or-boom-an-open-letter-to-deneen-tang-and-weyl/",
+      "source": "Coingeek",
+      "ts": 1798722798000
+    },
+    {
+      "title": "2026년 디지털자산 승자는 ‘바이백·프라이버시’⋯펀더멘털이 갈랐다",
+      "link": "https://www.blockmedia.co.kr/archives/1185499?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798720200000
+    },
+    {
+      "title": "Coinbase suffers $87 million hack, court quashes stock perps product",
+      "link": "https://coingeek.com/coinbase-suffers-87-million-hack-court-quashes-stock-perps-product/",
+      "source": "Coingeek",
+      "ts": 1798719430000
+    },
+    {
+      "title": "비트코인, 올해는 진짜 바닥?⋯크립토퀀트 “내년 최대 9만9000달러 전망”",
+      "link": "https://www.blockmedia.co.kr/archives/1185491?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798716649000
+    },
+    {
+      "title": "미국 신규 알트코인 ETF도 ‘양극화’⋯지캐시 한 종목이 92% 독식",
+      "link": "https://www.blockmedia.co.kr/archives/1185536?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798713056000
+    },
+    {
+      "title": "[퇴근길시황] 롤러코스터 같았던 2026년…코스피 23% 상승, 비트코인 42% 하락",
+      "link": "https://www.blockmedia.co.kr/archives/1185657?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798709290000
+    },
+    {
       "title": "비트코인 1만2888개 움직였다…캄보디아서 붙잡힌 25세 남성 정체",
       "link": "https://www.blockmedia.co.kr/archives/1185621?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798705834000
-    },
-    {
-      "title": "비트코인, 선물 매수세 부진 속 4만~5만달러대 ‘버티기’…과거와 차이점은",
-      "link": "https://www.blockmedia.co.kr/archives/1185608?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798704038000
-    },
-    {
-      "title": "24억원 오송금에 ‘덜미’⋯비텐서 해커, 신퓨처스 사건 해커와 동일인 의혹",
-      "link": "https://www.blockmedia.co.kr/archives/1185592?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798702231000
-    },
-    {
-      "title": "기관 자금 돌아왔다…비트코인·이더리움 ETF 나란히 ‘순유입’",
-      "link": "https://www.blockmedia.co.kr/archives/1185603?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798700425000
-    },
-    {
-      "title": "“세계 경제, 내년 온체인으로 이동⋯비트코인은 단순 투자자산 아냐”",
-      "link": "https://www.blockmedia.co.kr/archives/1185581?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798698648000
-    },
-    {
-      "title": "이란, 거래소 허가제 도입…디지털자산 규제 권한 중앙은행에 일임",
-      "link": "https://www.blockmedia.co.kr/archives/1185565?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798696815000
-    },
-    {
-      "title": "지캐시 공동창업자 벤사손 “지캐시 기존 암호체계 언제든 뚫릴 수 있어”",
-      "link": "https://www.blockmedia.co.kr/archives/1185560?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798694420000
-    },
-    {
-      "title": "[양자내성 전쟁⑤] 美 정부, 양자내성 전환 2차 권고…비트코인은 이견 좁히고 이더리움은 일정 재편",
-      "link": "https://www.blockmedia.co.kr/archives/1185506?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798693249000
     },
     {
       "title": "Reputation overtakes identity as new test of trust",
@@ -115,18 +127,6 @@
       "link": "https://coingeek.com/top-5-personal-2026-highlights-harnessing-tech-for-better-world/",
       "source": "Coingeek",
       "ts": 1798459200000
-    },
-    {
-      "title": "UAE ‘spy sheikh’ walks away from Trump crypto project",
-      "link": "https://coingeek.com/uae-spy-sheikh-walks-away-from-trump-crypto-project/",
-      "source": "Coingeek",
-      "ts": 1798452000000
-    },
-    {
-      "title": "Agentic commerce: Will bots transact on-chain in 2027?",
-      "link": "https://coingeek.com/agentic-commerce-will-bots-transact-on-chain-in-2027/",
-      "source": "Coingeek",
-      "ts": 1798444800000
     }
   ]
 }
