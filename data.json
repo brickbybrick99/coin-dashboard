@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:59:02.773Z",
+  "updated": "2027-01-01T10:45:31.875Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
@@ -15,7 +15,7 @@
     "chg": 0.08,
     "date": "12/30 마감"
   },
-  "altseason": 35,
+  "altseason": 37,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,24 @@
     }
   },
   "news": [
+    {
+      "title": "엑스알피 2027년 전망 1.20~21.50달러, 전문가 편차 여전히 커",
+      "link": "https://www.blockmedia.co.kr/archives/1185957?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798799853000
+    },
+    {
+      "title": "템플턴의 14가지 예측, “사토시 정체 밝혀진다”",
+      "link": "https://www.blockmedia.co.kr/archives/1185941?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798786400000
+    },
+    {
+      "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망",
+      "link": "https://www.blockmedia.co.kr/archives/1185898?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798774733000
+    },
     {
       "title": "미국 경제 견조하지만 위험 상존…인플레가 최대 변수",
       "link": "https://www.blockmedia.co.kr/archives/1185896?utm_source=general&utm_medium=rss",
@@ -61,24 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1185852?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798753894000
-    },
-    {
-      "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
-      "link": "https://www.blockmedia.co.kr/archives/1185845?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798751585000
-    },
-    {
-      "title": "[뉴욕 코인시황/마감] 비트코인 5만달러 돌파 후 반락…양자 대책에 숏스퀴즈",
-      "link": "https://www.blockmedia.co.kr/archives/1185842?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798751199000
-    },
-    {
-      "title": "미 FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인",
-      "link": "https://www.blockmedia.co.kr/archives/1185835?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798748558000
     },
     {
       "title": "Doom or boom: An open letter to Deneen, Tang and Weyl",
