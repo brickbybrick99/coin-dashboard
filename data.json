@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T22:25:50.632Z",
+  "updated": "2027-01-01T02:59:02.773Z",
   "fng": {
     "value": 19,
     "label": "Extreme Fear",
-    "ts": 1798675200000,
-    "prev": 10
+    "ts": 1798761600000,
+    "prev": 19
   },
   "nasdaq": {
     "price": 27471,
@@ -15,7 +15,7 @@
     "chg": 0.08,
     "date": "12/30 마감"
   },
-  "altseason": 39,
+  "altseason": 35,
   "rates": {
     "updatedAt": "2026-12-21",
     "us": {
@@ -32,6 +32,30 @@
     }
   },
   "news": [
+    {
+      "title": "미국 경제 견조하지만 위험 상존…인플레가 최대 변수",
+      "link": "https://www.blockmedia.co.kr/archives/1185896?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798770066000
+    },
+    {
+      "title": "“침체와 과열 공존하는 2027년… ‘상방 블랙스완’과 채권 ‘숨구멍’으로 생존하라”",
+      "link": "https://www.blockmedia.co.kr/archives/1185884?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798764905000
+    },
+    {
+      "title": "2027년 시장을 놀라게 할 10가지 사건",
+      "link": "https://www.blockmedia.co.kr/archives/1185864?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798762777000
+    },
+    {
+      "title": "“캐나다 정부, 비상 현금 챙겨라” 은행으로 달려간 사람들",
+      "link": "https://www.blockmedia.co.kr/archives/1185861?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798760480000
+    },
     {
       "title": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승",
       "link": "https://www.blockmedia.co.kr/archives/1185852?utm_source=general&utm_medium=rss",
@@ -55,30 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1185835?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798748558000
-    },
-    {
-      "title": "2027 디지털자산 업계 5대 과제…실생활 활용·양자 보안 강화",
-      "link": "https://www.blockmedia.co.kr/archives/1185830?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798747771000
-    },
-    {
-      "title": "앤트로픽, 상장 28일 만에 37%↑…미 대형 IPO 최고 기록",
-      "link": "https://www.blockmedia.co.kr/archives/1185828?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798745921000
-    },
-    {
-      "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
-      "link": "https://www.blockmedia.co.kr/archives/1185818?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798744926000
-    },
-    {
-      "title": "미국, 이란 연계 4억7500만달러 압류…테러 피해자 보상",
-      "link": "https://www.blockmedia.co.kr/archives/1185824?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798744888000
     },
     {
       "title": "Doom or boom: An open letter to Deneen, Tang and Weyl",
