@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:58:40.832Z",
+  "updated": "2027-01-02T13:07:20.506Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -33,6 +33,24 @@
   },
   "news": [
     {
+      "title": "사토시 시대 비트코인 지갑, 2027년 연초부터 활동 재개",
+      "link": "https://www.blockmedia.co.kr/archives/1186165?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798894980000
+    },
+    {
+      "title": "“비트코인 분할매수가 정답이다” 3가지 투자전략 시뮬레이션",
+      "link": "https://www.blockmedia.co.kr/archives/1186163?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798890931000
+    },
+    {
+      "title": "헤이즈, 이란전에 HYPE VVV 등 알트코인 매각⋯“미 단기국채로 대기”",
+      "link": "https://www.blockmedia.co.kr/archives/1186149?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798876360000
+    },
+    {
       "title": "이란 공습 재개, 유가 다시 100달러 우려⋯증시 전망도 불투명",
       "link": "https://www.blockmedia.co.kr/archives/1186138?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
@@ -61,24 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1186103?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798851474000
-    },
-    {
-      "title": "美·이스라엘 이란 공습 재개⋯비트코인 4만7000달러선 위태",
-      "link": "https://www.blockmedia.co.kr/archives/1186077?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798847959000
-    },
-    {
-      "title": "[속보] 이란, 이스라엘 향해 미사일 발사",
-      "link": "https://www.blockmedia.co.kr/archives/1186075?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798847278000
-    },
-    {
-      "title": "[속보] 민주당 원내대표, “이란 전쟁 종식 위한 ‘구속력 있는 법안’ 낼 것”",
-      "link": "https://www.blockmedia.co.kr/archives/1186073?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798847024000
     },
     {
       "title": "Doom or boom: An open letter to Deneen, Tang and Weyl",
