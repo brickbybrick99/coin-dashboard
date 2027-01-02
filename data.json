@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T18:39:49.633Z",
+  "updated": "2027-01-02T00:09:59.630Z",
   "fng": {
-    "value": 19,
+    "value": 12,
     "label": "Extreme Fear",
-    "ts": 1798761600000,
+    "ts": 1798848000000,
     "prev": 19
   },
   "nasdaq": {
@@ -33,52 +33,52 @@
   },
   "news": [
     {
-      "title": "“비트코인 4월을 기대하라” MVRV가 가리키는 가격은?",
-      "link": "https://www.blockmedia.co.kr/archives/1185989?utm_source=general&utm_medium=rss",
+      "title": "美·이스라엘 이란 공습 재개⋯비트코인 4만7000달러선 위태",
+      "link": "https://www.blockmedia.co.kr/archives/1186077?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798809868000
+      "ts": 1798847959000
     },
     {
-      "title": "비트코인 2027년 전망, 1만~14만달러…극단적 약세론 극복이 과제",
-      "link": "https://www.blockmedia.co.kr/archives/1185979?utm_source=general&utm_medium=rss",
+      "title": "[속보] 이란, 이스라엘 향해 미사일 발사",
+      "link": "https://www.blockmedia.co.kr/archives/1186075?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798806094000
+      "ts": 1798847278000
     },
     {
-      "title": "엑스알피 2027년 전망 1.20~21.50달러, 전문가 편차 여전히 커",
-      "link": "https://www.blockmedia.co.kr/archives/1185957?utm_source=general&utm_medium=rss",
+      "title": "[속보] 민주당 원내대표, “이란 전쟁 종식 위한 ‘구속력 있는 법안’ 낼 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1186073?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798799853000
+      "ts": 1798847024000
     },
     {
-      "title": "템플턴의 14가지 예측, “사토시 정체 밝혀진다”",
-      "link": "https://www.blockmedia.co.kr/archives/1185941?utm_source=general&utm_medium=rss",
+      "title": "[속보] 美, 이란 최고지도자 겨냥–NYT",
+      "link": "https://www.blockmedia.co.kr/archives/1186069?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798786400000
+      "ts": 1798846800000
     },
     {
-      "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망",
-      "link": "https://www.blockmedia.co.kr/archives/1185898?utm_source=general&utm_medium=rss",
+      "title": "[속보] 트럼프, “이란 핵 막기 위해 폭격…역내 에너지 시설 공격 땐 보복”",
+      "link": "https://www.blockmedia.co.kr/archives/1186066?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798774733000
+      "ts": 1798846579000
     },
     {
-      "title": "미국 경제 견조하지만 위험 상존…인플레가 최대 변수",
-      "link": "https://www.blockmedia.co.kr/archives/1185896?utm_source=general&utm_medium=rss",
+      "title": "美·이스라엘, 이란 공습 재개⋯테헤란·마슈하드서 폭발(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1186062?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798770066000
+      "ts": 1798845785000
     },
     {
-      "title": "“침체와 과열 공존하는 2027년… ‘상방 블랙스완’과 채권 ‘숨구멍’으로 생존하라”",
-      "link": "https://www.blockmedia.co.kr/archives/1185884?utm_source=general&utm_medium=rss",
+      "title": "미국·이스라엘, 이란 공습 재개-악시오스(상보)",
+      "link": "https://www.blockmedia.co.kr/archives/1186060?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798764905000
+      "ts": 1798845070000
     },
     {
-      "title": "2027년 시장을 놀라게 할 10가지 사건",
-      "link": "https://www.blockmedia.co.kr/archives/1185864?utm_source=general&utm_medium=rss",
+      "title": "[속보] 미국, 이란 공격 중…공습 재개",
+      "link": "https://www.blockmedia.co.kr/archives/1186054?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
-      "ts": 1798762777000
+      "ts": 1798844256000
     },
     {
       "title": "Doom or boom: An open letter to Deneen, Tang and Weyl",
