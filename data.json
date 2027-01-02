@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:09:59.630Z",
+  "updated": "2027-01-02T05:58:40.832Z",
   "fng": {
     "value": 12,
     "label": "Extreme Fear",
@@ -33,6 +33,36 @@
   },
   "news": [
     {
+      "title": "이란 공습 재개, 유가 다시 100달러 우려⋯증시 전망도 불투명",
+      "link": "https://www.blockmedia.co.kr/archives/1186138?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798867071000
+    },
+    {
+      "title": "이란 전쟁 재개, 폴리마켓 62개 계정 44만달러 수익",
+      "link": "https://www.blockmedia.co.kr/archives/1186132?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798865835000
+    },
+    {
+      "title": "비트코인 4만7000달러 붕괴⋯미·이스라엘 공습에 이란 “보복 개시”(종합)",
+      "link": "https://www.blockmedia.co.kr/archives/1186111?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798852980000
+    },
+    {
+      "title": "[속보] 비트코인 47K 밑으로, CNN “이란 공습 3~7일 지속될 것”",
+      "link": "https://www.blockmedia.co.kr/archives/1186109?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798851943000
+    },
+    {
+      "title": "[속보] 美 민주당 일각, “트럼프 탄핵해야” 슈머 상원의원 “전쟁 즉시 끝내야, 헌법적 수단 총동원”",
+      "link": "https://www.blockmedia.co.kr/archives/1186103?utm_source=general&utm_medium=rss",
+      "source": "블록미디어",
+      "ts": 1798851474000
+    },
+    {
       "title": "美·이스라엘 이란 공습 재개⋯비트코인 4만7000달러선 위태",
       "link": "https://www.blockmedia.co.kr/archives/1186077?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
@@ -49,36 +79,6 @@
       "link": "https://www.blockmedia.co.kr/archives/1186073?utm_source=general&utm_medium=rss",
       "source": "블록미디어",
       "ts": 1798847024000
-    },
-    {
-      "title": "[속보] 美, 이란 최고지도자 겨냥–NYT",
-      "link": "https://www.blockmedia.co.kr/archives/1186069?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798846800000
-    },
-    {
-      "title": "[속보] 트럼프, “이란 핵 막기 위해 폭격…역내 에너지 시설 공격 땐 보복”",
-      "link": "https://www.blockmedia.co.kr/archives/1186066?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798846579000
-    },
-    {
-      "title": "美·이스라엘, 이란 공습 재개⋯테헤란·마슈하드서 폭발(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1186062?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798845785000
-    },
-    {
-      "title": "미국·이스라엘, 이란 공습 재개-악시오스(상보)",
-      "link": "https://www.blockmedia.co.kr/archives/1186060?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798845070000
-    },
-    {
-      "title": "[속보] 미국, 이란 공격 중…공습 재개",
-      "link": "https://www.blockmedia.co.kr/archives/1186054?utm_source=general&utm_medium=rss",
-      "source": "블록미디어",
-      "ts": 1798844256000
     },
     {
       "title": "Doom or boom: An open letter to Deneen, Tang and Weyl",
